@@ -169,6 +169,7 @@ info = f'''
     <div class="lnk"><span>Alle Karten online</span><a href="https://{SITE}">{esc(SITE)}</a></div>
   </div>
   <p class="small">Dieses Heft ist eine kritische Einordnung und kein Angebot der AfD. Weitergeben und Ausdrucken ausdrücklich erwünscht.</p>
+  <p class="small">Verantwortlich: Marie-Lilien Funk, c/o Online-Impressum 14457, Europaring 90, 53757 Sankt Augustin</p>
   {foot(last_n)}
 </section>'''
 
