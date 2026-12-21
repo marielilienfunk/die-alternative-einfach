@@ -82,7 +82,7 @@ how = f'''
   <p class="lead">Die AfD hat ihre Pläne auf 177 Seiten in schwieriger Sprache aufgeschrieben. Wir haben sie übersetzt: Was will die Partei, und was hieße das für dich? Damit niemand sagt, das sei erfunden, steht auf jeder Seite auch das Original – mit Seitenzahl.</p>
   <div class="steps">
     <div class="step"><b>1</b><div class="demo d1"><h5>Was will die AfD?</h5><p>Die Forderung in einfachen Worten.</p></div><p>Erst lesen, worum es geht.</p></div>
-    <div class="step"><b>2</b><div class="demo d2"><h5>Was heißt das für dich?</h5><p>Was sich für dich, deine Familie oder Freunde ändern würde.</p></div><p>Dann überlegen, wen es trifft.</p></div>
+    <div class="step"><b>2</b><div class="demo d2"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Was sich für dich, deine Familie oder Freunde ändern würde.</p></div><p>Dann überlegen, wen es trifft.</p></div>
     <div class="step"><b>3</b><div class="demo d3"><h5>So steht’s im Programm · S. 101</h5><p>„… heißt <mark>Remigration</mark> …“</p></div><p>Zum Schluss selbst prüfen: Das steht wirklich so drin.</p></div>
   </div>
   <div class="legend"><h5>Zeichenerklärung</h5>
@@ -142,7 +142,7 @@ for i, d in enumerate(CARDS):
   </div>
   <div class="two">
     <div class="box simple"><h5>Was will die AfD?</h5><p>{esc(d["simple"])}</p></div>
-    <div class="box you"><h5>Was heißt das für dich?</h5><p>{esc(d["you"])}</p></div>
+    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>{esc(d["you"])}</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">{sp}</span></div>
@@ -261,6 +261,7 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .two{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
 .box{border-radius:6mm;padding:5.5mm 6mm}
 .box h5{font-size:10.5pt;margin:0 0 2.2mm;letter-spacing:-.01em}
+.box h5 .tag,.demo h5 .tag{display:inline-block;vertical-align:1pt;margin-left:1.5mm;font-size:7pt;font-weight:500;letter-spacing:0;background:rgba(255,255,255,.65);border-radius:99px;padding:.5mm 2.2mm}
 .box p{margin:0;font-size:10.5pt;line-height:1.5}
 .simple{background:var(--soft);color:#333}
 .you{background:var(--bg)}

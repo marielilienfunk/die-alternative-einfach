@@ -2,8 +2,8 @@
  {
   "cat": "migration",
   "icon": "suitcase",
-  "title": "Viele Geflüchtete sollen Deutschland wieder verlassen.",
-  "simple": "Die AfD nennt ihren Plan „Remigration“. Wer vor Krieg geflohen ist, soll zurück, sobald die AfD das Heimatland wieder für sicher hält – zum Beispiel Syrien. Das gilt auch für Menschen, die schon viele Jahre hier leben.",
+  "title": "Fluchtgrund weg? Dann sollen Geflüchtete zurück.",
+  "simple": "Die AfD nennt ihren Plan „Remigration“. Wer vor Krieg geflohen ist, soll zurück, sobald der Fluchtgrund aus Sicht der AfD entfallen ist – das sieht sie zum Beispiel für Syrien so. Der Schutz sei „zeitlich begrenzt“ und begründe keinen Anspruch, dauerhaft zu bleiben.",
   "you": "Vielleicht kennst du jemanden, der aus Syrien geflohen ist. Nach diesem Plan könnte er oder sie das Recht verlieren, hierzubleiben. Eine Ausnahme für Menschen, die gut eingelebt sind, steht nicht im Programm.",
   "quote": [
    "Unser Maßnahmenkatalog zur Umkehr dieses migrationspolitischen Staatsversagens heißt Remigration",
@@ -19,7 +19,7 @@
  {
   "cat": "migration",
   "icon": "idcard",
-  "title": "Hier geboren heißt nicht mehr automatisch: deutsch.",
+  "title": "In Deutschland geboren heißt nicht mehr automatisch: deutsch.",
   "simple": "Heute wird ein Kind ausländischer Eltern, das in Deutschland geboren wird, oft automatisch Deutsch (wenn ein Elternteil schon lange hier lebt). Die AfD will das abschaffen. Deutsch soll man vor allem durch deutsche Eltern sein.",
   "you": "Bekommt jemand aus deiner Familie ein Kind und haben beide Eltern keinen deutschen Pass, wäre das Baby kein Deutscher und keine Deutsche – auch wenn es hier geboren ist. Einbürgern ginge frühestens nach 10 Jahren, und nur, wenn ein Amt es will. Ein Recht darauf gäbe es nicht mehr.",
   "quote": [
@@ -34,9 +34,9 @@
  {
   "cat": "migration",
   "icon": "umbrella",
-  "title": "Asyl soll kein Grundrecht mehr sein.",
-  "simple": "Heute steht im Grundgesetz: Wer verfolgt wird, hat ein Recht auf Asyl in Deutschland. Die AfD will dieses persönliche Recht abschaffen und durch eine Regel ersetzen, die man leichter ändern kann. Außerdem sollen Menschen ihren Asylantrag außerhalb Deutschlands stellen.",
-  "you": "Familien, die mit ihren Kindern vor Krieg oder Verfolgung fliehen – so wie vielleicht jemand in deiner Klasse oder jemand, der zu dir kommt und sich um dich und deinen Haushalt kümmert –, hätten keinen im Grundgesetz garantierten Anspruch mehr auf Schutz.",
+  "title": "Asyl: kein persönliches Recht mehr im Grundgesetz.",
+  "simple": "Heute steht im Grundgesetz: Wer politisch verfolgt wird, hat ein Recht auf Asyl in Deutschland. Die AfD will dieses persönliche Recht in eine allgemeine Garantie oder ein einfaches Gesetz umwandeln – also in eine Regel, auf die man sich nicht mehr selbst berufen kann oder die man leichter ändern kann. Außerdem sollen Menschen ihren Asylantrag außerhalb Deutschlands stellen.",
+  "you": "Familien, die vor politischer Verfolgung fliehen – so wie vielleicht jemand in deiner Klasse oder jemand, der zu dir kommt und sich um dich und deinen Haushalt kümmert –, hätten keinen im Grundgesetz garantierten Anspruch mehr auf Schutz.",
   "quote": [
    "Umwandlung des individuellen Asylrechts hin zu einer institutionellen Garantie oder einer einfachgesetzlichen Regelung",
    "Wir werden uns dafür einsetzen, dass Asylverfahren und Anträge auf subsidiären Schutz zukünftig außerhalb Deutschlands gestellt und bearbeitet werden"
@@ -50,7 +50,7 @@
  {
   "cat": "migration",
   "icon": "boat",
-  "title": "Kein Geld mehr für Rettungsschiffe im Mittelmeer.",
+  "title": "Rettungsschiffe im Mittelmeer: kein Geld mehr vom Staat.",
   "simple": "Viele Menschen versuchen, in kleinen Booten über das Mittelmeer nach Europa zu kommen. Freiwillige retten mit Schiffen Menschen, die sonst ertrinken würden. Die AfD will die staatliche Förderung dafür sofort stoppen. Gerettete sollen nach Nordafrika gebracht werden.",
   "you": "Für dich ändert sich direkt wenig. Es geht um die Frage, ob Deutschland mithilft, Menschen vor dem Ertrinken zu retten.",
   "quote": [
@@ -65,9 +65,9 @@
  {
   "cat": "migration",
   "icon": "chefhat",
-  "title": "Mitten in der Ausbildung abgeschoben werden – das soll wieder möglich sein.",
+  "title": "Asyl abgelehnt, aber in der Ausbildung? Dann soll trotzdem abgeschoben werden.",
   "simple": "Heute gilt: Wer als Geflüchtete oder Geflüchteter kein Asyl bekommt, aber eine Ausbildung macht oder fest arbeitet, darf oft bleiben. Die AfD will diese Regeln abschaffen. Menschen im Asylverfahren sollen außerdem keine normale Arbeit mehr annehmen dürfen – nur Pflicht-Arbeit für die Allgemeinheit.",
-  "you": "Der junge Mann, der beim Bäcker um die Ecke lernt, oder die Auszubildende in der Autowerkstatt könnte mitten in der Ausbildung abgeschoben werden. Dem Betrieb fehlt dann jemand – und Fachkräfte fehlen ohnehin.",
+  "you": "Ein junger Mann ohne Bleiberecht, der beim Bäcker um die Ecke lernt, oder eine Auszubildende in der Autowerkstatt, deren Asylantrag abgelehnt wurde, könnten mitten in der Ausbildung abgeschoben werden. Dem Betrieb fehlt dann jemand – und Fachkräfte fehlen ohnehin.",
   "quote": [
    "Abschaffung aller Bleiberechtsregelungen für ausreisepflichtige Personen, insbesondere auch der Ausbildungs- und Beschäftigungsduldung und des Chancenaufenthaltsrechts",
    "Keine Arbeitserlaubnis außerhalb verpflichtender gemeinnütziger Arbeitsgelegenheiten mehr für Asylantragsteller und abgelehnte Asylbewerber"
@@ -80,7 +80,7 @@
  {
   "cat": "geld",
   "icon": "wallet",
-  "title": "Ohne deutschen Pass: Hilfe vom Staat erst nach 10 Jahren Arbeit.",
+  "title": "Ohne deutschen Pass: Bürgergeld erst nach 10 Jahren Arbeit.",
   "simple": "Bürgergeld ist Geld vom Staat für Menschen, die keine Arbeit haben und kein Geld mehr. Wer keinen deutschen Pass hat, soll es nur bekommen, wenn er vorher 10 Jahre lang gearbeitet hat – und dann höchstens ein Jahr lang.",
   "you": "Stell dir vor, die Frau deines Sohnes – die Mutter deiner Enkel – hat keinen deutschen Pass, arbeitet 6 Jahre hier, zahlt Steuern und verliert dann den Job. Ist das Arbeitslosengeld aufgebraucht, gäbe es für eure Familie kein Bürgergeld.",
   "quote": [
@@ -94,9 +94,9 @@
  {
   "cat": "geld",
   "icon": "clipboard",
-  "title": "Wer länger arbeitslos ist, soll Pflicht-Arbeit machen.",
+  "title": "Wer arbeiten kann und 6 Monate Bürgergeld bekommt, soll gemeinnützig arbeiten.",
   "simple": "Wer arbeiten könnte, aber nach 6 Monaten immer noch Bürgergeld bekommt, soll „gemeinnützige Arbeit“ machen müssen – also Arbeit für die Allgemeinheit, die man sich nicht aussucht.",
-  "you": "Findet zum Beispiel ein Elternteil von dir nach einer Kündigung ein halbes Jahr lang keinen neuen Job, müsste er oder sie Arbeit machen, die das Amt vorgibt – statt sich weiter einen passenden Job zu suchen.",
+  "you": "Rutscht zum Beispiel ein Elternteil von dir nach dem Arbeitslosengeld ins Bürgergeld und findet dort ein halbes Jahr lang keinen neuen Job, müsste er oder sie gemeinnützige Arbeit machen, die das Amt vorgibt – auch wenn er oder sie weiter einen passenden Job sucht.",
   "quote": [
    "erwerbsfähige Bürgergeldempfänger, die nach 6 Monaten noch immer im Leistungsbezug sind, zu gemeinnütziger Arbeit heranziehen"
   ],
@@ -107,7 +107,7 @@
  {
   "cat": "geld",
   "icon": "banknote",
-  "title": "Zurück zu einer eigenen deutschen Währung, z. B. der D-Mark.",
+  "title": "Raus aus dem Euro – wieder eigenes deutsches Geld.",
   "simple": "Die AfD will wieder eigenes deutsches Geld einführen – statt nur den Euro. Sie schreibt selbst, dass der Wechsel Belastungen bringen würde.",
   "you": "Dein Erspartes, deine Rente, die Preise im Supermarkt, der Urlaub im Ausland: alles müsste umgestellt werden. Wie viel das neue Geld wert wäre, weiß vorher niemand.",
   "quote": [
@@ -122,7 +122,7 @@
  {
   "cat": "geld",
   "icon": "gem",
-  "title": "Wer sehr viel erbt, soll keine Steuer mehr zahlen.",
+  "title": "Weg mit der Erbschaftsteuer – auch bei Millionen-Erbschaften.",
   "simple": "Wenn jemand stirbt und sehr viel Geld, Häuser oder Firmen vererbt, zahlen die Erben heute Steuern. Kinder zahlen aber erst, wenn sie von einem Elternteil mehr als 400.000 € erben. Die AfD will diese Steuer ganz abschaffen – und auch die Steuer auf große Vermögen.",
   "you": "Die Abschaffung hilft vor allem sehr reichen Familien. Den Bundesländern würden Milliarden fehlen – und die bezahlen zum Beispiel die Polizei, Lehrerinnen und Lehrer und die Hochschulen.",
   "quote": [
@@ -135,9 +135,9 @@
  {
   "cat": "geld",
   "icon": "key",
-  "title": "Die Mietpreisbremse soll weg.",
+  "title": "Die AfD will keine Mietpreisbremse.",
   "simple": "In vielen Städten sind Wohnungen sehr teuer. Die Mietpreisbremse sorgt dafür, dass Vermieter bei einer neuen Vermietung nicht beliebig viel verlangen dürfen. Die AfD lehnt sie ab. Statt neue Sozialwohnungen zu bauen, will sie lieber mehr Wohngeld zahlen.",
-  "you": "Sucht zum Beispiel dein Enkel seine erste eigene Wohnung oder willst du selbst in eine kleinere ziehen, könnte die Miete höher sein – weil es in teuren Städten keine Grenze mehr gibt.",
+  "you": "Sucht zum Beispiel dein Enkel seine erste eigene Wohnung oder willst du selbst in eine kleinere ziehen, könnte die Miete höher sein – weil die Preisgrenze für neue Mietverträge in teuren Städten wegfällt.",
   "quote": [
    "Der bisherige soziale Wohnungsbau ist gescheitert, er kann nur einen Bruchteil der Berechtigten erreichen.",
    "Die AfD steht für ein ausgewogenes Mietrecht und lehnt staatliche Überregulierungen sowie Investitionshemmnisse wie die Mietpreisbremse oder den Mietendeckel ab."
@@ -150,7 +150,7 @@
  {
   "cat": "geld",
   "icon": "coins",
-  "title": "100 Euro im Monat fürs Sparen – aber nur für deutsche Babys.",
+  "title": "100 Euro im Monat fürs Baby – aber nur mit deutschem Pass.",
   "simple": "Die AfD will für jedes neugeborene Kind ein Sparkonto für die Rente anlegen. Der Staat zahlt bis zum 18. Geburtstag jeden Monat 100 Euro ein. Das gilt aber nur für Kinder mit deutschem Pass. An das Geld kommt man erst mit 65.",
   "you": "Für dich gilt das nicht mehr – nur für Neugeborene. Aber: Zwei Babys, die am selben Tag im selben Krankenhaus geboren werden, würden unterschiedlich behandelt. Eins bekommt über 21.000 Euro angespart, das andere nichts – nur wegen des Passes.",
   "quote": [
@@ -165,7 +165,7 @@
  {
   "cat": "klima",
   "icon": "thermo",
-  "title": "Die AfD bezweifelt, dass Menschen den Klimawandel verursachen.",
+  "title": "Menschengemachter Klimawandel? Für die AfD „ungeklärt“.",
   "simple": "Fast alle Klimaforscherinnen und Klimaforscher der Welt sagen: Der Mensch macht die Erde wärmer – vor allem durch Kohle, Öl und Gas. Die AfD sagt, das sei „ungeklärt“. Sie will aus dem Pariser Klimaabkommen aussteigen. Das ist das Versprechen fast aller Länder, die Erderwärmung zu bremsen.",
   "you": "Hitzesommer, Dürre und Überschwemmungen treffen schon heute alle – Ältere leiden besonders unter Hitze, die Jungen werden es noch jahrzehntelang spüren. Die AfD lehnt aber jede Politik ab, die mit Klimaschutz begründet wird. Deutschland würde also nichts mehr dagegen tun.",
   "quote": [
@@ -184,7 +184,7 @@
   "icon": "factory",
   "title": "Mehr Kohle, wieder Atomkraft, wieder Gas aus Russland.",
   "simple": "Kohlekraftwerke sollen weiterlaufen, es sollen sogar mehr werden. Alte Atomkraftwerke sollen wieder angeschaltet werden. Die Gasleitung Nord Stream aus Russland soll wieder benutzt werden. Neue Windräder und Solarfelder auf Feldern und in Wäldern sollen sofort gestoppt werden.",
-  "you": "Mehr Kohle bedeutet mehr CO₂ und schmutzigere Luft – schlecht vor allem für Menschen mit Asthma, Herz- oder Lungenkrankheiten. Und Deutschland würde wieder abhängig von Gas aus Russland – dem Land, das die Ukraine angegriffen hat.",
+  "you": "Mehr Kohle bedeutet mehr CO₂ und schmutzigere Luft – schlecht vor allem für Menschen mit Asthma, Herz- oder Lungenkrankheiten. Und Deutschland könnte wieder abhängig werden von Gas aus Russland – dem Land, das die Ukraine angegriffen hat.",
   "quote": [
    "Die verbliebene und noch intakte Leitung von Nord Stream 2 (Strang B) soll so schnell wie möglich in Betrieb genommen werden.",
    "Den geplanten Ausstieg aus der Braunkohleverstromung wird es mit der AfD nicht geben. Neben dem kurzfristig notwendigen Ausbau von Kohlekraftwerken planen wir den Wiedereinstieg in die Kernenergie.",
@@ -200,7 +200,7 @@
  {
   "cat": "klima",
   "icon": "wind",
-  "title": "Keine neuen Windräder mehr.",
+  "title": "Windkraft: kein weiterer Ausbau.",
   "simple": "Windräder und Solaranlagen machen Strom ohne Abgase, die das Klima aufheizen. Die AfD will keine neuen Windräder mehr bauen. Sie schreibt, Windkraft schade Tieren mehr als jede andere Energie. Auch Solaranlagen auf Feldern lehnt sie ab.",
   "you": "Der Strom käme dann mehr aus Kohle und Gas. Das heizt das Klima weiter auf – mit Folgen, die du in deinem Leben noch spüren wirst: mehr Hitze, Dürre und Unwetter.",
   "quote": [
@@ -216,8 +216,8 @@
  {
   "cat": "welt",
   "icon": "unlock",
-  "title": "Die Strafen gegen Russland sollen sofort aufhören.",
-  "simple": "Weil Russland 2022 die Ukraine überfallen hat, haben Deutschland und die EU Russland bestraft – zum Beispiel mit Handelsverboten. Das nennt man Sanktionen. Die AfD will sie sofort aufheben, damit wieder billiges Gas aus Russland kommt.",
+  "title": "Die Wirtschafts-Strafen gegen Russland sollen sofort enden.",
+  "simple": "Weil Russland 2022 die Ukraine überfallen hat, haben Deutschland und die EU Russland bestraft – zum Beispiel mit Handelsverboten. Das nennt man Sanktionen. Die AfD will sie sofort aufheben. Sie nennt Russland einen „zuverlässigen Lieferanten“ günstiger Energie.",
   "you": "Für Russland hätte der Angriffskrieg dann weniger Folgen. Deutschland würde dabei gegen die gemeinsame Linie seiner Partner in Europa handeln.",
   "quote": [
    "Zur Wiederherstellung des ungestörten Handels mit Russland gehören die sofortige Aufhebung der Wirtschaftssanktionen gegen Russland sowie die Instandsetzung der Nord Stream-Leitungen."
@@ -230,8 +230,8 @@
   "cat": "welt",
   "icon": "stars",
   "title": "Die EU, wie wir sie kennen, soll es nicht mehr geben.",
-  "simple": "Die AfD will die Europäische Union durch einen neuen, viel lockereren „Bund europäischer Nationen“ ersetzen. Zusammenarbeiten soll man nur noch bei vier Dingen: Handel, Außengrenzen, Verteidigung und Kultur. Alles andere entscheidet jedes Land wieder allein.",
-  "you": "Heute regelt die EU zum Beispiel das Austauschprogramm Erasmus für Schüler, Azubis und Studierende, dass Handy-Roaming im EU-Urlaub nichts extra kostet und viele Regeln zum Verbraucherschutz. Das gehört nicht zu den vier Bereichen, in denen die AfD noch zusammenarbeiten will. Ob es so etwas dann noch gibt, wäre also offen.",
+  "simple": "Die AfD will die Europäische Union durch einen neuen, viel lockereren „Bund europäischer Nationen“ ersetzen. Als gemeinsame Aufgaben nennt sie vier Bereiche: einen gemeinsamen Markt, den Schutz der Außengrenzen, Sicherheit und die „Bewahrung der europäischen Kulturen“. Alles andere entscheidet jedes Land wieder allein.",
+  "you": "Heute regelt die EU zum Beispiel das Austauschprogramm Erasmus für Schüler, Azubis und Studierende, dass Handy-Roaming im EU-Urlaub nichts extra kostet und viele Regeln zum Verbraucherschutz. Ob es das im neuen „Bund“ noch gäbe, lässt das Programm offen.",
   "quote": [
    "Daher streben wir einen „Bund europäischer Nationen“ an, eine neu zu gründende europäische Wirtschafts- und Interessengemeinschaft, in der die Souveränität der Mitgliedstaaten gewahrt ist und nur dort zusammengearbeitet wird, wo echte gemeinsame Interessen bestehen. Alle anderen Bereiche gehen zurück in die Zuständigkeit der Nationalstaaten."
   ],
@@ -249,7 +249,7 @@
   "quote": [
    "Der behördlich organisierte Verfassungsschutz ist zum Regierungsschutz degeneriert und wird in seiner jetzigen Form seinen ursprünglichen Aufgaben nicht mehr gerecht. Er ist grundsätzlich zu reformieren."
   ],
-  "note": "Der Verfassungsschutz beobachtet die AfD als rechtsextremistischen Verdachtsfall. Das Oberverwaltungsgericht Münster hat das im Mai 2024 bestätigt.",
+  "note": "Der Verfassungsschutz beobachtet die AfD als rechtsextremistischen Verdachtsfall; das Oberverwaltungsgericht Münster hat das im Mai 2024 bestätigt. Eine Einstufung als „gesichert rechtsextremistisch“ (Mai 2025) hat das Verwaltungsgericht Köln im Februar 2026 vorerst gestoppt – das Hauptverfahren läuft noch.",
   "marks": [
    "zum Regierungsschutz degeneriert",
    "grundsätzlich zu reformieren"
@@ -260,7 +260,7 @@
   "icon": "ballot",
   "title": "Volksabstimmungen wie in der Schweiz.",
   "simple": "Heute entscheidet über Bundesgesetze der Bundestag. Die AfD will, dass alle Wahlberechtigten direkt über Gesetze abstimmen können – wie in der Schweiz. Ohne Volksabstimmung soll auch das Grundgesetz nicht mehr geändert werden dürfen.",
-  "you": "Alle ab 18 könnten nicht nur wählen, sondern auch direkt über Gesetze abstimmen – und Gesetze des Bundestags wieder kippen. Als „Lehre“ nennt die AfD dabei ausdrücklich den Brexit: 2016 haben die Menschen in Großbritannien selbst abgestimmt, ob ihr Land in der EU bleibt – und es ist ausgetreten.",
+  "you": "Alle ab 18 könnten nicht nur wählen, sondern auch direkt über Gesetze abstimmen – und Gesetze des Bundestags wieder kippen. Als „Lehre“ nennt die AfD dabei die Wiedervereinigung, das Nein zur EU-Verfassung in Frankreich und den Niederlanden – und den Brexit, nach dem Großbritannien die EU verlassen hat.",
   "quote": [
    "Wir fordern Volksentscheide nach Schweizer Vorbild auch für Deutschland.",
    "Das ist die Lehre aus der Wiedervereinigung, aus der Ablehnung des „EU-Verfassungsvertrags“ durch das französische und das niederländische Volk und der Entscheidung der Bürger des Vereinigten Königreichs, aus der Europäischen Union auszutreten.",
@@ -302,7 +302,7 @@
  {
   "cat": "schule",
   "icon": "access",
-  "title": "Kinder mit Behinderung sollen wieder eher auf eigene Schulen.",
+  "title": "Kinder mit Förderbedarf sollen in der Regel wieder auf Förderschulen.",
   "simple": "Heute lernen viele Kinder mit und ohne Behinderung zusammen in einer Klasse. Das heißt Inklusion. Die AfD will, dass Kinder, die besondere Förderung brauchen, normalerweise wieder auf eine Förderschule gehen.",
   "you": "Ein Kind, das zum Beispiel im Rollstuhl sitzt oder Lernschwierigkeiten hat – vielleicht dein Enkel, das Nachbarskind oder jemand aus deiner Klasse –, würde dann wahrscheinlich auf eine eigene Schule gehen, getrennt von den anderen.",
   "quote": [
@@ -317,8 +317,8 @@
   "cat": "schule",
   "icon": "paragraph",
   "title": "Keine extra Kinderrechte im Grundgesetz.",
-  "simple": "Viele wollen die Rechte von Kindern extra ins Grundgesetz schreiben, das wichtigste Gesetz in Deutschland. Die AfD ist dagegen. Sie findet sogar: Wenn Kinder in der Schule über ihre Rechte aufgeklärt werden, werden sie gegen ihre Eltern „ausgespielt“.",
-  "you": "Es geht um die Rechte von Kindern, zum Beispiel gehört zu werden, wenn etwas über sie entschieden wird. Die AfD möchte stattdessen, dass die Rechte der Eltern Vorrang haben.",
+  "simple": "Viele wollen die Rechte von Kindern extra ins Grundgesetz schreiben, das wichtigste Gesetz in Deutschland. Die AfD ist dagegen. Sie schreibt sogar von einem „als Kinderrechte-Aufklärung getarnten Ausspielen“ der Kinder gegen ihre Eltern.",
+  "you": "Es geht um die Rechte von Kindern, zum Beispiel gehört zu werden, wenn etwas über sie entschieden wird. Die AfD sieht darin vor allem „Durchgriffsrechte des Staates“ gegen die Erziehungsrechte der Eltern.",
   "quote": [
    "Durch Trans-Gender-Hype, Frühsexualisierung und ein als Kinderrechte-Aufklärung getarntes Ausspielen der Jugendlichen und Kinder gegen ihre Eltern wird der Zusammenhalt in den Familien gefährdet.",
    "Kinderrechte sollen nicht ins Grundgesetz aufgenommen werden, da Kinder bereits Träger aller Grundrechte sind. Letztlich stellen „Kinderrechte“ auch Durchgriffsrechte des Staates gegen die Erziehungsrechte der Eltern dar."
@@ -331,7 +331,7 @@
  {
   "cat": "frauen",
   "icon": "stairs",
-  "title": "Frauenquote und Gleichstellungsgesetze sollen weg.",
+  "title": "Weg mit Frauenquoten – und mit Gleichstellungsbeauftragten an Hochschulen.",
   "simple": "Damit Frauen im Beruf die gleichen Chancen haben, gibt es Regeln – zum Beispiel, dass in den Chefetagen großer Firmen auch Frauen sitzen müssen. Die AfD nennt solche Quoten „willkürlich“ und will die Gesetze dafür aufheben. An Hochschulen sollen außerdem die Gleichstellungsbeauftragten abgeschafft werden: Das sind die Ansprechpersonen, wenn jemand wegen des Geschlechts benachteiligt wird.",
   "you": "Wirst du, deine Tochter oder deine Kollegin im Job als Frau unfair behandelt, gäbe es weniger Regeln, die schützen – und weniger Menschen, deren Aufgabe es ist, zu helfen.",
   "quote": [
@@ -349,7 +349,7 @@
  {
   "cat": "frauen",
   "icon": "homeeuro",
-  "title": "Geld fürs Zuhausebleiben – statt mehr Kita-Plätze.",
+  "title": "Geld fürs Zuhausebleiben – dann braucht es weniger Kita-Plätze.",
   "simple": "Die AfD will Eltern ein „Betreuungsgehalt“ zahlen, wenn sie ihr Kind bis zum 3. Geburtstag selbst zu Hause betreuen. Ihr Ziel: Eine Familie soll von einem einzigen Gehalt leben können. Die AfD schreibt selbst, dass dann weniger Kita-Plätze gebraucht werden.",
   "you": "Das klingt erst mal nach mehr Geld. Aber meistens bleiben die Mütter zu Hause. Wer jahrelang nicht im Beruf ist, verdient danach oft weniger und bekommt später weniger Rente – das merken viele Frauen heute im Alter.",
   "quote": [
@@ -380,9 +380,9 @@
  {
   "cat": "frauen",
   "icon": "stetho",
-  "title": "Schwangere sollen bei der Beratung Ultraschallbilder gezeigt bekommen.",
+  "title": "Abtreibung überlegt? In der Pflicht-Beratung sollen Ultraschallbilder gezeigt werden.",
   "simple": "Wer schwanger ist und überlegt, das Kind nicht zu bekommen, muss vorher zu einer Pflicht-Beratung. Die AfD will, dass dort Ultraschallbilder des Kindes gezeigt werden. Die Beratung soll dem „Schutz des ungeborenen Lebens“ dienen.",
-  "you": "Wird deine Tochter, Enkelin, Freundin – oder du selbst – ungewollt schwanger, würde die Pflicht-Beratung stärker in Richtung „Kind bekommen“ lenken, statt neutral zu unterstützen.",
+  "you": "Wird deine Tochter, Enkelin, Freundin – oder du selbst – ungewollt schwanger, würden in der Pflicht-Beratung Ultraschallbilder gezeigt. Das kann zusätzlich Druck machen – obwohl die Beratung laut Gesetz ergebnisoffen sein soll.",
   "quote": [
    "Während der Schwangerschaftskonfliktberatung sollen den Müttern Ultraschallaufnahmen des Kindes gezeigt werden, damit sie sich über den Entwicklungsstand des Kindes im Klaren sind.",
    "Wir lehnen alle Bestrebungen ab, Abtreibungen zu einem Menschenrecht zu erklären."
@@ -408,9 +408,9 @@
  {
   "cat": "queer",
   "icon": "shieldheart",
-  "title": "Weniger Schutz vor Diskriminierung.",
-  "simple": "In Deutschland gibt es ein Gesetz gegen Benachteiligung, das AGG. Es verbietet zum Beispiel, dass dir jemand eine Wohnung oder einen Job verweigert, weil du schwul oder lesbisch bist – oder eine Frau, Schwarz oder behindert. Die AfD lehnt solche „Antidiskriminierungsgesetze“ ab. Jeder soll frei entscheiden dürfen, mit wem er Verträge macht.",
-  "you": "Will ein Vermieter deinem schwulen Enkel, deiner lesbischen Kollegin oder dir selbst keine Wohnung geben, weil ihr homosexuell seid, könnte man sich ohne solche Gesetze kaum dagegen wehren.",
+  "title": "Gesetze gegen Diskriminierung? Will die AfD nicht.",
+  "simple": "In Deutschland gibt es ein Gesetz gegen Benachteiligung, das AGG. Es verbietet zum Beispiel, dass dir jemand einen Job verweigert, weil du schwul oder lesbisch bist – oder eine Frau, Schwarz oder behindert. Die AfD lehnt solche „Antidiskriminierungsgesetze“ ab. Jeder soll frei entscheiden dürfen, mit wem er Verträge macht.",
+  "you": "Will ein Arbeitgeber deinen schwulen Enkel, deine lesbische Kollegin oder dich selbst nicht einstellen, weil ihr homosexuell seid, könnte man sich ohne solche Gesetze kaum dagegen wehren.",
   "quote": [
    "Deshalb lehnen wir sog. „Antidiskriminierungsgesetze“ ab. Zentraler Grundwert einer freiheitlichen Zivilrechtsordnung ist die Vertragsabschlussfreiheit, also die Freiheit jedes Einzelnen, selbst darüber zu entscheiden, ob er mit anderen Bürgern in rechtliche Beziehungen treten will oder nicht."
   ],
@@ -423,7 +423,7 @@
  {
   "cat": "queer",
   "icon": "bookheart",
-  "title": "Lernen, dass es verschiedene Arten zu lieben gibt? Für die AfD „Indoktrination“.",
+  "title": "Lernen über sexuelle Vielfalt? Laut AfD „verunsichert“ das Kinder.",
   "simple": "In vielen Schulen lernt man: Manche Jungen lieben Jungen, manche Mädchen lieben Mädchen – und das ist okay. Fachleute nennen das „Sexualpädagogik der Vielfalt“. Die AfD schreibt, sie würde Kinder „verunsichern“ und in ihrer Entwicklung stören. Staatliches Geld für das, was sie „Frühsexualisierung“ und „Genderideologie“ nennt, soll gestrichen werden.",
   "you": "Ist ein Kind schwul, lesbisch oder sich noch unsicher – vielleicht du selbst, dein Kind oder dein Enkel –, würde es in der Schule wahrscheinlich weniger darüber hören und seltener erfahren, dass das ganz normal ist.",
   "quote": [
@@ -439,7 +439,7 @@
  {
   "cat": "queer",
   "icon": "file",
-  "title": "Das Selbstbestimmungsgesetz soll komplett weg.",
+  "title": "Geschlecht im Ausweis ändern: Der einfache Weg übers Amt soll weg.",
   "simple": "Seit November 2024 können trans, inter und nicht-binäre Menschen ihren Vornamen und ihr Geschlecht im Ausweis beim Standesamt ändern lassen – ohne Gericht und ohne Gutachten. Die AfD will dieses Gesetz „vollumfänglich“ zurücknehmen. Für sie gibt es nur zwei Geschlechter.",
   "you": "Bist du trans oder nicht-binär, wäre der einfache Weg zum richtigen Namen im Ausweis wieder weg. Vor dem neuen Gesetz brauchte man dafür ein Gerichtsverfahren und zwei Gutachten. Ob genau das wieder gelten soll, sagt die AfD nicht.",
   "quote": [
@@ -454,9 +454,9 @@
  {
   "cat": "queer",
   "icon": "trans",
-  "title": "Trans-Jugendliche sollen bis 18 keine Behandlung bekommen.",
-  "simple": "Manche Jugendliche spüren: Ich bin nicht das Geschlecht, das bei meiner Geburt eingetragen wurde. Man sagt dann, sie sind trans. Die AfD will Medikamente, die die Pubertät pausieren, verbieten. Behandlungen soll es erst ab 18 geben. Sie spricht von einem „Trans-Kult“.",
-  "you": "Ein trans Jugendlicher – vielleicht du selbst, dein Kind oder Enkelkind – müsste bis 18 warten, auch wenn Ärztinnen, Ärzte und Eltern eine Behandlung für richtig halten.",
+  "title": "Trans-Jugendliche: Pubertätsblocker verbieten, Hormone erst ab 18.",
+  "simple": "Manche Jugendliche spüren: Ich bin nicht das Geschlecht, das bei meiner Geburt eingetragen wurde. Man sagt dann, sie sind trans. Die AfD will Medikamente, die die Pubertät pausieren, verbieten. Hormone oder andere Behandlungen zur Geschlechtsangleichung soll es erst ab 18 geben – vorher nur psychologische Gespräche. Sie spricht von einem „Trans-Kult“.",
+  "you": "Ein trans Jugendlicher – vielleicht du selbst, dein Kind oder Enkelkind – müsste mit Hormonen oder anderen geschlechtsangleichenden Behandlungen bis 18 warten, auch wenn Ärztinnen, Ärzte und Eltern sie für richtig halten.",
   "quote": [
    "Deshalb werden wir Pubertätsblocker und nicht medizinisch indizierte Eingriffe zur Änderung des Geschlechts verbieten.",
    "Kinder und Jugendliche werden durch einen Trans-Kult in Kita, Schule, Medien, im Internet und durch Gleichaltrige manipuliert.",
@@ -486,8 +486,8 @@
  {
   "cat": "religion",
   "icon": "dome",
-  "title": "Keine Minarette, kein Gebetsruf.",
-  "simple": "Ein Minarett ist der Turm einer Moschee. Der Muezzinruf ist der Gebetsruf – so ähnlich wie bei Kirchen die Glocken. Die AfD will beides verbieten. Ihre Überschrift dazu: Sie will sich der „weiteren Ausbreitung des Islam“ entgegenstellen.",
+  "title": "Keine neuen Minarette, kein Gebetsruf.",
+  "simple": "Ein Minarett ist der Turm einer Moschee. Der Muezzinruf ist der Gebetsruf – so ähnlich wie bei Kirchen die Glocken. Die AfD will den Bau von Minaretten und den Gebetsruf verbieten. Ihre Überschrift dazu: Sie will sich der „weiteren Ausbreitung des Islam“ entgegenstellen.",
   "you": "Für Musliminnen und Muslime – vielleicht deine Nachbarn, Kollegen oder Freundinnen – würden strengere Regeln gelten als für Christen. Im Grundgesetz steht aber: Jede Religion darf frei ausgeübt werden.",
   "quote": [
    "Einer weiteren Ausbreitung des Islam treten wir entgegen",
@@ -534,7 +534,7 @@
  {
   "cat": "gesundheit",
   "icon": "cannabis",
-  "title": "Kiffen soll für Erwachsene wieder verboten werden.",
+  "title": "Die Freigabe von Cannabis soll wieder weg.",
   "simple": "Seit April 2024 dürfen Erwachsene in Deutschland Cannabis besitzen und in kleinen Mengen selbst anbauen. Für Jugendliche unter 18 bleibt es verboten. Die AfD will die Freigabe sofort zurücknehmen – nur als Medizin soll es erlaubt bleiben.",
   "you": "Wer erwachsen ist und kifft, könnte sich wieder strafbar machen – egal ob mit 25 oder mit 70. Unter 18 ist Cannabis sowieso verboten.",
   "quote": [
@@ -549,7 +549,7 @@
   "icon": "globe",
   "title": "Notfalls raus aus der Weltgesundheitsorganisation.",
   "simple": "Die WHO ist die Gesundheits-Organisation der Vereinten Nationen. Sie hilft zum Beispiel, Seuchen zu bekämpfen und Impfstoffe weltweit zu verteilen. Die AfD will, dass die WHO anders bezahlt wird. Klappt das nicht, soll Deutschland austreten.",
-  "you": "Bei der nächsten Pandemie wäre Deutschland nicht mehr Teil der weltweiten Zusammenarbeit gegen die Krankheit.",
+  "you": "Bei der nächsten Pandemie wäre Deutschland nicht mehr Teil der WHO – der Organisation, über die fast alle Länder der Welt gegen Krankheiten zusammenarbeiten.",
   "quote": [
    "Sollte diese Reform nicht möglich sein, sprechen wir uns für einen Austritt Deutschlands aus der WHO aus."
   ],
@@ -560,9 +560,9 @@
  {
   "cat": "medien",
   "icon": "tv",
-  "title": "Kein Rundfunkbeitrag mehr – und ARD & ZDF stark verkleinert.",
+  "title": "Kein Rundfunkbeitrag mehr – und kleinere Sender bei ARD & ZDF.",
   "simple": "Die AfD will den Rundfunkbeitrag abschaffen. Der öffentlich-rechtliche Rundfunk (ARD, ZDF, Deutschlandfunk) soll stark verkleinert werden. Sie wirft ihm „Manipulation“ vor.",
-  "you": "Dein Haushalt würde rund 18 € im Monat sparen. Aber ob es Sendungen wie die Tagesschau, den Tatort, die Sendung mit der Maus oder logo! so noch gibt, wäre unsicher. Übrig bleiben soll nur eine „Grundversorgung“.",
+  "you": "Dein Haushalt würde rund 18 € im Monat sparen. Aber ob es Sendungen wie den Tatort, die Sendung mit der Maus oder große Sportübertragungen so noch gibt, wäre unsicher. Übrig bleiben soll nur eine „Grundversorgung“.",
   "quote": [
    "So sind die Grunderwerbsteuer für Selbstnutzer, die Grundsteuer und der Rundfunkbeitrag (GEZ) aufzuheben",
    "Der strukturell, personell und finanziell eng mit den etablierten Parteien vernetzte Apparat nutzt diese Macht entgegen den Anforderungen des Medienstaatsvertrags gezielt zur Meinungsmache bis hin zur Manipulation.",
@@ -577,8 +577,8 @@
  {
   "cat": "medien",
   "icon": "phone",
-  "title": "Weniger Regeln gegen Hass und Lügen im Netz.",
-  "simple": "Es gibt Gesetze, die Plattformen wie TikTok oder Instagram verpflichten, strafbare Hass-Posts schnell zu löschen. Und es gibt Faktenchecker, die prüfen, ob Behauptungen im Netz stimmen. Die AfD nennt das „Zensur“. Sie will solche Regeln abschaffen, und Faktenchecker sollen kein Geld vom Staat bekommen.",
+  "title": "Kein Staatsgeld für Faktenchecker und weg mit „Zensurvorschriften“ im Netz.",
+  "simple": "Plattformen wie TikTok oder Instagram löschen oder kennzeichnen heute Hass-Posts und Falschmeldungen – teils, weil Gesetze es verlangen. Die AfD nennt solche Regeln „Zensur“ und will sie abschaffen. Das Löschen von „Hate Speech“ verstoße gegen die Meinungsfreiheit, soweit es über strafbare Beleidigungen hinausgeht. Faktenprüfer sollen kein Geld vom Staat bekommen.",
   "you": "In deinem Feed – und in Nachrichten, die Freunde oder Familie weiterleiten – könnten mehr Hass-Kommentare und Falschmeldungen stehen bleiben. Und es wäre schwerer herauszufinden, was stimmt.",
   "quote": [
    "Staatliche Zensurvorschriften und staatlich aufgezwungene Abkommen mit privaten Unternehmen, die Zensurmaßnahmen durchführen, werden wir umgehend abschaffen.",
@@ -592,14 +592,14 @@
  {
   "cat": "medien",
   "icon": "candle",
-  "title": "Nicht mehr so viel an die dunklen Zeiten erinnern.",
+  "title": "Nur an die dunklen Kapitel erinnern? Der AfD reicht das nicht.",
   "simple": "In Deutschland wird viel an die Verbrechen der Nazi-Zeit erinnert – in der Schule, mit Gedenktagen und Denkmälern. Damit so etwas nie wieder passiert. Die AfD schreibt, die Erinnerung dürfe sich nicht nur auf die „Tiefpunkte“ konzentrieren. Sie ist auch gegen das Umbenennen von Straßen und gegen die pauschale Rückgabe von Gegenständen aus der Kolonialzeit.",
   "you": "Im Geschichtsunterricht und an Gedenktagen könnte es weniger um die Verbrechen der Vergangenheit gehen – und mehr um Stolz auf die Nation.",
   "quote": [
    "Die deutsche Geschichte ist in ihrer Gänze zu würdigen. Die offizielle Erinnerungskultur darf sich nicht nur auf die Tiefpunkte unserer Geschichte konzentrieren, sie muss auch die Höhepunkte im Blick haben. Ein Volk ohne Nationalbewusstsein kann auf die Dauer nicht bestehen.",
    "Wir wenden uns gegen die zunehmend aggressiven Versuche einer ideologisch geprägten, moralisierenden Umdeutung der Geschichte, die sich an der Schleifung von Denkmälern und Umbenennung von Straßen festmacht."
   ],
-  "note": "Der AfD-Politiker Björn Höcke nannte das Holocaust-Mahnmal in Berlin 2017 ein „Denkmal der Schande“ und forderte eine „erinnerungspolitische Wende um 180 Grad“.",
+  "note": "Der AfD-Politiker Björn Höcke sagte 2017 über das Holocaust-Mahnmal in Berlin: „Wir Deutschen […] sind das einzige Volk der Welt, das sich ein Denkmal der Schande in das Herz seiner Hauptstadt gepflanzt hat.“ Er forderte eine „erinnerungspolitische Wende um 180 Grad“.",
   "marks": [
    "Tiefpunkte",
    "Nationalbewusstsein",
