@@ -124,6 +124,8 @@
   .reveal[hidden]{display:none}
   .you p.simple{font-size:14px;line-height:1.5;color:#333;font-weight:400}
   .you{margin-top:12px;background:#fff;border-radius:18px;padding:14px 16px 15px}
+  .you p+p{margin-top:8px}
+  .note .pb{display:block;height:6px}
   .you p{margin:0;font-size:14.5px;line-height:1.42;color:#111;font-weight:500}
   .you .tag{display:inline-block;font-size:11px;font-weight:600;color:#6b6b6b;background:var(--soft);border-radius:999px;padding:2px 9px;margin-bottom:8px}
   .panel{position:relative;background:var(--bg);height:190px;display:grid;place-items:center}
@@ -326,8 +328,8 @@ CARDS.forEach((d, i) => {
             <button class="more m-simple" type="button" data-t="simple" aria-expanded="false" aria-controls="s-${i}"><i aria-hidden="true">+</i><span>Mehr</span></button>
             <button class="more m-you you-btn" type="button" data-t="you" aria-expanded="false" aria-controls="y-${i}"><i aria-hidden="true">+</i><span>Was heißt das für dich?</span></button>
           </div>
-          <div class="reveal r-simple" id="s-${i}" hidden><div><div class="you"><p class="simple">${esc(d.simple)}</p></div></div></div>
-          <div class="reveal r-you" id="y-${i}" hidden><div><div class="you"><span class="tag">Unsere Einschätzung</span><p>${esc(d.you)}</p></div></div></div>
+          <div class="reveal r-simple" id="s-${i}" hidden><div><div class="you"><p class="simple">${esc(d.simple).split("\n\n").join('</p><p class="simple">')}</p></div></div></div>
+          <div class="reveal r-you" id="y-${i}" hidden><div><div class="you"><span class="tag">Unsere Einschätzung</span><p>${esc(d.you).split("\n\n").join("</p><p>")}</p></div></div></div>
           <span class="flip-btn" aria-hidden="true">Aufdecken: So steht’s im Programm<span class="fc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg></span></span>
         </div>
       </div>
@@ -335,7 +337,7 @@ CARDS.forEach((d, i) => {
         <div class="top"><span class="pill">${pages}</span><span class="back-btn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Zurückdrehen</span></div>
         <h4>Aufgedeckt · Originaltext AfD-Wahlprogramm 2025</h4>
         <div class="quote">${quote}</div>
-        ${d.note ? `<div class="note"><b>Hintergrund:</b> ${esc(d.note)}</div>` : ""}
+        ${d.note ? `<div class="note"><b>Hintergrund:</b> ${esc(d.note).split("\n\n").join('<span class="pb"></span>')}</div>` : ""}
         <div class="src"><span>Wörtlich zitiert</span><a href="${PDF}#page=${d.pdfpage}" target="_blank" rel="noopener">Im PDF prüfen ↗</a></div>
       </div>
     </div>`;

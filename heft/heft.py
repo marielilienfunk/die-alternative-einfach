@@ -16,6 +16,8 @@ SITE = "afd-einfach-erklaert.vercel.app"
 esc = lambda s: html.escape(s, quote=False)
 
 
+PB = '<span class="pb"></span>'
+PP = "</p><p>"
 def icon(n, cls="ico"):
     return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">{ICONS[n]}</svg>'
 
@@ -129,7 +131,7 @@ for i, d in enumerate(CARDS):
     name, bg = CATS[d["cat"]]
     sp = "S. " + ", ".join(map(str, d["page"]))
     quote = '<span class="gap">[…]</span>'.join(f"<p>{marked(d, q)}</p>" for q in d["quote"])
-    note = f'<div class="note"><b>Hintergrund:</b> {esc(d["note"])}</div>' if d.get("note") else ""
+    note = f'<div class="note"><b>Hintergrund:</b> {esc(d["note"]).replace(chr(10)*2, PB)}</div>' if d.get("note") else ""
     n = first_card_page + i
     size = len(d["simple"]) + len(d["you"]) + len(" ".join(d["quote"])) + len(d.get("note", ""))
     long = " long" if size > 1050 else ""
@@ -141,8 +143,8 @@ for i, d in enumerate(CARDS):
     <h2>{esc(d["title"])}</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>{esc(d["simple"])}</p></div>
-    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>{esc(d["you"])}</p></div>
+    <div class="box simple"><h5>Was will die AfD?</h5><p>{esc(d["simple"]).replace(chr(10)*2, PP)}</p></div>
+    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>{esc(d["you"]).replace(chr(10)*2, PP)}</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">{sp}</span></div>
@@ -261,6 +263,8 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .card.long h2{font-size:25pt}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
 .box{border-radius:6mm;padding:5.5mm 6mm}
+.box p+p{margin-top:2mm}
+.note .pb{display:block;height:1.5mm}
 .box h5{font-size:10.5pt;margin:0 0 2.2mm;letter-spacing:-.01em}
 .box h5 .tag,.demo h5 .tag{display:inline-block;vertical-align:1pt;margin-left:1.5mm;font-size:7pt;font-weight:500;letter-spacing:0;background:rgba(255,255,255,.65);border-radius:99px;padding:.5mm 2.2mm}
 .box p{margin:0;font-size:10.5pt;line-height:1.5}

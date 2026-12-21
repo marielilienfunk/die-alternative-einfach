@@ -166,14 +166,14 @@
  {
   "cat": "klima",
   "icon": "thermo",
-  "title": "Menschengemachter Klimawandel? Für die AfD „ungeklärt“.",
-  "simple": "Fast alle Klimaforscherinnen und Klimaforscher der Welt sagen: Der Mensch macht die Erde wärmer – vor allem durch Kohle, Öl und Gas. Die AfD sagt, das sei „ungeklärt“. Sie will aus dem Pariser Klimaabkommen aussteigen. Das ist das Versprechen fast aller Länder, die Erderwärmung zu bremsen.",
-  "you": "Hitzesommer, Dürre und Überschwemmungen treffen schon heute alle – Ältere leiden besonders unter Hitze, die Jungen werden es noch jahrzehntelang spüren. Die AfD lehnt aber jede Politik ab, die mit Klimaschutz begründet wird. Maßnahmen, damit weniger CO₂ in die Luft kommt, gäbe es dann kaum noch.",
+  "title": "Wie viel Einfluss hat der Mensch auf den Klimawandel? Für die AfD ist das ungeklärt.",
+  "simple": "Der Weltklimarat sagt: Der Mensch erwärmt die Erde, vor allem durch die Nutzung von Kohle, Öl und Gas. Die AfD hält die Frage, wie groß der Anteil des Menschen am Klimawandel ist, für wissenschaftlich ungeklärt.\n\nSie lehnt politische Maßnahmen ab, die sie als angeblichen Klimaschutz bezeichnet, und will aus dem Pariser Klimaabkommen aussteigen. Darin haben sich viele Länder darauf geeinigt, die Erderwärmung zu begrenzen.",
+  "you": "Hitzesommer, Dürren und Überschwemmungen treffen schon heute viele Menschen. Ältere Menschen leiden besonders unter großer Hitze.\n\nWenn Deutschland Maßnahmen zum Klimaschutz zurücknimmt, könnte es schwieriger werden, den Ausstoß von klimaschädlichen Gasen zu senken und die Erderwärmung zu bremsen.",
   "quote": [
    "Die Frage nach dem Anteil des Menschen an diesem ist wissenschaftlich ungeklärt.",
    "Die AfD lehnt daher jede Politik und jede Steuer ab, die sich auf angeblichen Klimaschutz beruft, denn das Klima kann der Mensch nicht schützen. Wir wollen zudem aus dem Pariser Klimaabkommen aussteigen."
   ],
-  "note": "Faktencheck: Der Weltklimarat (IPCC) schreibt 2021, es sei „eindeutig“, dass der Mensch Atmosphäre, Ozeane und Land erwärmt hat.",
+  "note": "Der Weltklimarat IPCC stellte 2021 fest, dass der menschliche Einfluss die Atmosphäre, die Meere und das Land eindeutig erwärmt hat.",
   "marks": [
    "wissenschaftlich ungeklärt",
    "das Klima kann der Mensch nicht schützen",
@@ -245,12 +245,12 @@
   "cat": "demokratie",
   "icon": "eye",
   "title": "Den Verfassungsschutz umbauen, der die AfD selbst beobachtet.",
-  "simple": "Der Verfassungsschutz ist eine Behörde. Sie passt auf, dass niemand unsere Demokratie abschaffen will – zum Beispiel Extremisten. Die AfD schreibt, er sei zum „Regierungsschutz degeneriert“, und will ihn grundsätzlich umbauen.",
-  "you": "Kann eine Partei die Behörde umbauen, die sie selbst beobachtet, wird es schwerer, Gefahren für die Demokratie früh zu erkennen. Das betrifft alle – auch dich.",
+  "simple": "Der Verfassungsschutz ist eine Behörde, die unter anderem untersucht, ob Gruppen oder Parteien unsere demokratische Grundordnung gefährden.\n\nDie AfD kritisiert die Arbeit dieser Behörde und will sie grundlegend verändern. Bis dahin sollen alle im Parlament vertretenen Fraktionen die Behörde kontrollieren können.",
+  "you": "Der Verfassungsschutz soll helfen, Gefahren für unsere Demokratie frühzeitig zu erkennen.\n\nJe nachdem, wie die von der AfD geforderte Reform umgesetzt würde, könnte diese Aufgabe erschwert werden. Entscheidend wäre, wie unabhängig die Behörde danach arbeiten könnte.\n\nDas betrifft alle Menschen, die in einer funktionierenden Demokratie leben möchten.",
   "quote": [
    "Der behördlich organisierte Verfassungsschutz ist zum Regierungsschutz degeneriert und wird in seiner jetzigen Form seinen ursprünglichen Aufgaben nicht mehr gerecht. Er ist grundsätzlich zu reformieren."
   ],
-  "note": "Der Verfassungsschutz beobachtet die AfD als rechtsextremistischen Verdachtsfall; das Oberverwaltungsgericht Münster hat das im Mai 2024 bestätigt. Eine Einstufung als „gesichert rechtsextremistisch“ (Mai 2025) hat das Verwaltungsgericht Köln im Februar 2026 vorerst gestoppt – das Hauptverfahren läuft noch.",
+  "note": "Das Oberverwaltungsgericht Münster bestätigte im Mai 2024, dass die AfD als rechtsextremistischer Verdachtsfall beobachtet werden darf. Das Bundesverwaltungsgericht wies die Beschwerden gegen die Nichtzulassung der Revision 2025 zurück.\n\nEine weitergehende Einstufung der Bundespartei als gesichert rechtsextremistisch wurde durch eine Eilentscheidung des Verwaltungsgerichts Köln im Februar 2026 vorläufig untersagt.",
   "marks": [
    "zum Regierungsschutz degeneriert",
    "grundsätzlich zu reformieren"
@@ -397,9 +397,9 @@
  {
   "cat": "queer",
   "icon": "users",
-  "title": "Familie heißt für die AfD: Vater, Mutter, Kinder.",
-  "simple": "Im Programm steht: Die Familie besteht aus Vater, Mutter und Kindern. Familien mit zwei Mamas oder zwei Papas kommen in dieser Beschreibung nicht vor. Die AfD will außerdem, dass Kinder in der Schule etwas über Ehe und Familienzusammenhalt lernen.",
-  "you": "Zwei Mütter oder zwei Väter mit Kindern sind in diesem Bild nicht gemeint.",
+  "title": "Vater, Mutter, Kinder: Das Familienbild der AfD.",
+  "simple": "Die AfD stellt die Familie aus Vater, Mutter und Kindern in den Mittelpunkt ihrer Familienpolitik.\n\nSie will laut Programm auch Alleinerziehende, Patchworkfamilien, Pflege- und Adoptivfamilien unterstützen. Familien mit zwei Mamas oder zwei Papas werden in diesem Abschnitt nicht ausdrücklich genannt.\n\nAußerdem sollen Kinder in der Schule etwas über Ehe, Partnerschaft und Familienzusammenhalt lernen.",
+  "you": "Wenn du in einer Familie mit zwei Mamas oder zwei Papas lebst oder solche Familien in deinem Umfeld kennst, findest du diese Familienform im beschriebenen Leitbild der AfD nicht ausdrücklich wieder.\n\nOb und wie gleichgeschlechtliche Elternpaare künftig gefördert würden, wird in diesem Abschnitt nicht genauer erklärt.",
   "quote": [
    "Die Familie, bestehend aus Vater, Mutter und Kindern, ist die Keimzelle der Gesellschaft."
   ],
@@ -410,9 +410,9 @@
  {
   "cat": "queer",
   "icon": "shieldheart",
-  "title": "Gesetze gegen Diskriminierung? Will die AfD nicht.",
-  "simple": "In Deutschland gibt es ein Gesetz gegen Benachteiligung, das AGG. Es verbietet zum Beispiel, dass dir jemand einen Job verweigert, weil du schwul oder lesbisch bist – oder eine Frau, Schwarz oder behindert. Die AfD lehnt solche „Antidiskriminierungsgesetze“ ab. Jeder soll frei entscheiden dürfen, mit wem er Verträge macht.",
-  "you": "Will ein Arbeitgeber deinen schwulen Enkel, deine lesbische Kollegin oder dich selbst nicht einstellen, weil ihr homosexuell seid, könnte man sich ohne solche Gesetze kaum dagegen wehren.",
+  "title": "Gesetze gegen Diskriminierung bei privaten Verträgen? Die AfD lehnt sie ab.",
+  "simple": "In Deutschland gibt es das Allgemeine Gleichbehandlungsgesetz, kurz AGG. Es schützt Menschen zum Beispiel bei der Arbeitssuche davor, wegen ihrer Herkunft, ihres Geschlechts, ihrer sexuellen Orientierung oder einer Behinderung benachteiligt zu werden.\n\nDie AfD lehnt solche Gesetze im privaten Rechtsverkehr ab. Sie findet, dass Menschen grundsätzlich selbst entscheiden dürfen sollen, mit wem sie Verträge abschließen.\n\nDie Pflicht des Staates, seine Bürger gleichzubehandeln, stellt die AfD in diesem Abschnitt nicht infrage.",
+  "you": "Stell dir vor, ein Arbeitgeber möchte deine Tochter, deinen schwulen Enkel oder einen Menschen mit Behinderung aus genau diesem Grund nicht einstellen.\n\nWürden die entsprechenden Schutzregeln abgeschafft, könnte es für diese Menschen schwieriger werden, sich rechtlich gegen eine solche Benachteiligung zu wehren.",
   "quote": [
    "Deshalb lehnen wir sog. „Antidiskriminierungsgesetze“ ab. Zentraler Grundwert einer freiheitlichen Zivilrechtsordnung ist die Vertragsabschlussfreiheit, also die Freiheit jedes Einzelnen, selbst darüber zu entscheiden, ob er mit anderen Bürgern in rechtliche Beziehungen treten will oder nicht."
   ],
@@ -456,9 +456,9 @@
  {
   "cat": "queer",
   "icon": "trans",
-  "title": "Trans-Jugendliche: Pubertätsblocker verbieten, Hormone erst ab 18.",
-  "simple": "Manche Jugendliche spüren: Ich bin nicht das Geschlecht, das bei meiner Geburt eingetragen wurde. Man sagt dann, sie sind trans. Die AfD will Medikamente, die die Pubertät pausieren, verbieten. Hormone oder andere Behandlungen zur Geschlechtsangleichung soll es erst ab 18 geben – vorher nur psychologische Gespräche. Sie spricht von einem „Trans-Kult“.",
-  "you": "Ein trans Jugendlicher – vielleicht du selbst, dein Kind oder Enkelkind – müsste mit Hormonen oder anderen geschlechtsangleichenden Behandlungen bis 18 warten, auch wenn Ärztinnen, Ärzte und Eltern sie für richtig halten.",
+  "title": "Trans-Jugendliche: Geschlechtsangleichende Behandlungen erst ab 18.",
+  "simple": "Manche Jugendliche merken, dass das Geschlecht, das bei ihrer Geburt eingetragen wurde, nicht zu ihrer eigenen Geschlechtsidentität passt. Diese Menschen können trans sein.\n\nDie AfD will den Einsatz von Pubertätsblockern zur Geschlechtsangleichung verbieten.\n\nMedizinische Behandlungen zur Geschlechtsangleichung sollen nach ihren Vorstellungen erst ab dem 18. Geburtstag stattfinden. Vorher sollen psychologische Beratungsgespräche erfolgen.",
+  "you": "Ist dein Kind, dein Enkelkind oder jemand aus deinem Freundeskreis trans, müsste diese Person bei Umsetzung der Forderung mit medizinischen Behandlungen zur Geschlechtsangleichung bis zur Volljährigkeit warten.\n\nDas würde auch dann gelten, wenn die behandelnden Ärzte und die Eltern eine frühere Behandlung befürworten.",
   "quote": [
    "Deshalb werden wir Pubertätsblocker und nicht medizinisch indizierte Eingriffe zur Änderung des Geschlechts verbieten.",
    "Kinder und Jugendliche werden durch einen Trans-Kult in Kita, Schule, Medien, im Internet und durch Gleichaltrige manipuliert.",
@@ -549,9 +549,9 @@
  {
   "cat": "gesundheit",
   "icon": "globe",
-  "title": "Notfalls raus aus der Weltgesundheitsorganisation.",
-  "simple": "Die WHO ist die Gesundheits-Organisation der Vereinten Nationen. Sie hilft zum Beispiel, Seuchen zu bekämpfen und Impfstoffe weltweit zu verteilen. Die AfD will, dass die WHO anders bezahlt wird. Klappt das nicht, soll Deutschland austreten.",
-  "you": "Bei der nächsten Pandemie wäre Deutschland nicht mehr Teil der WHO – der Organisation, über die fast alle Länder der Welt gegen Krankheiten zusammenarbeiten.",
+  "title": "Wenn sich die WHO nicht verändert, will die AfD raus.",
+  "simple": "Die WHO ist die Weltgesundheitsorganisation der Vereinten Nationen. Sie hilft Ländern dabei, gemeinsam Krankheiten und Seuchen zu bekämpfen.\n\nDie AfD will, dass die WHO anders finanziert wird. Sie soll ihr Geld hauptsächlich von ihren Mitgliedsländern statt von privaten Geldgebern bekommen.\n\nSollte die geforderte Reform nicht möglich sein, will die AfD, dass Deutschland aus der WHO austritt.",
+  "you": "Wenn Deutschland tatsächlich austritt, wäre es bei einer nächsten Pandemie nicht mehr Mitglied der Organisation, über die viele Länder bei der Bekämpfung von Krankheiten zusammenarbeiten.\n\nWie Deutschland dann mit anderen Ländern zusammenarbeiten würde, erklärt das Wahlprogramm nicht genauer.",
   "quote": [
    "Sollte diese Reform nicht möglich sein, sprechen wir uns für einen Austritt Deutschlands aus der WHO aus."
   ],
@@ -594,14 +594,14 @@
  {
   "cat": "medien",
   "icon": "candle",
-  "title": "Nur an die dunklen Kapitel erinnern? Der AfD reicht das nicht.",
-  "simple": "In Deutschland wird viel an die Verbrechen der Nazi-Zeit erinnert – in der Schule, mit Gedenktagen und Denkmälern. Damit so etwas nie wieder passiert. Die AfD schreibt, die Erinnerung dürfe sich nicht nur auf die „Tiefpunkte“ konzentrieren. Sie ist auch gegen das Umbenennen von Straßen und gegen die pauschale Rückgabe von Gegenständen aus der Kolonialzeit.",
-  "you": "Im Geschichtsunterricht und an Gedenktagen könnte es weniger um die Verbrechen der Vergangenheit gehen – und mehr um das, was die AfD „Nationalbewusstsein“ nennt.",
+  "title": "Die AfD will verändern, woran Deutschland sich erinnert.",
+  "simple": "In Deutschland wird viel an die Verbrechen der Nazi-Zeit erinnert – in Schulen, an Gedenktagen und durch Denkmäler. Damit solche Verbrechen nicht vergessen werden.\n\nDie AfD will, dass neben den „Tiefpunkten“ auch stärker an die „Höhepunkte“ der deutschen Geschichte erinnert wird. Sie lehnt Straßenumbenennungen und die Entfernung von Denkmälern ab, wenn sie darin eine politisch motivierte Umdeutung der Geschichte sieht.\n\nAußerdem ist sie gegen eine pauschale Rückgabe von Sammlungsgegenständen aus der Kolonialzeit.",
+  "you": "Im Geschichtsunterricht, in Museen und an Gedenktagen könnten sich die Schwerpunkte verändern. Die AfD schreibt dazu: „Ein Volk ohne Nationalbewusstsein kann auf die Dauer nicht bestehen.“\n\nWelche konkreten Änderungen daraus entstehen würden, steht nicht im Detail im Programm.",
   "quote": [
    "Die deutsche Geschichte ist in ihrer Gänze zu würdigen. Die offizielle Erinnerungskultur darf sich nicht nur auf die Tiefpunkte unserer Geschichte konzentrieren, sie muss auch die Höhepunkte im Blick haben. Ein Volk ohne Nationalbewusstsein kann auf die Dauer nicht bestehen.",
    "Wir wenden uns gegen die zunehmend aggressiven Versuche einer ideologisch geprägten, moralisierenden Umdeutung der Geschichte, die sich an der Schleifung von Denkmälern und Umbenennung von Straßen festmacht."
   ],
-  "note": "Der AfD-Politiker Björn Höcke sagte 2017 über das Holocaust-Mahnmal in Berlin: „Wir Deutschen […] sind das einzige Volk der Welt, das sich ein Denkmal der Schande in das Herz seiner Hauptstadt gepflanzt hat.“ Er forderte eine „erinnerungspolitische Wende um 180 Grad“.",
+  "note": "Der AfD-Politiker Björn Höcke forderte 2017 in einer Rede eine „erinnerungspolitische Wende um 180 Grad“. Seine Aussagen zum Berliner Holocaust-Mahnmal lösten heftige Kritik aus.",
   "marks": [
    "Tiefpunkte",
    "Nationalbewusstsein",
