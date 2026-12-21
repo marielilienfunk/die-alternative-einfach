@@ -55,7 +55,7 @@ cover = f'''
     <span>Strafen <mark>ab 12 Jahren</mark></span>
     <span>Zurück zur <mark>eigenen Währung</mark></span>
     <span>Raus aus dem <mark>Klimaabkommen</mark></span>
-    <span>Kein <mark>Kinderrecht</mark> im Grundgesetz</span>
+    <span><mark>Kinderrechte</mark> nicht ins Grundgesetz</span>
   </div>
   <svg class="paper" viewBox="0 0 {W:.0f} {H:.0f}" preserveAspectRatio="none">
     <defs>
