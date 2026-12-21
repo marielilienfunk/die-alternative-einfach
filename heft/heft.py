@@ -136,7 +136,7 @@ for i, d in enumerate(CARDS):
     n = first_card_page + i
     size = len(d["simple"]) + len(d["you"]) + len(" ".join(d["quote"])) + len(d.get("note", ""))
     size += int(0.6 * sum(len(s[0]) + len(s[1]) for s in d.get("sources", [])))
-    long = " long xlong" if size > 1400 else " long" if size > 1050 else ""
+    long = " long xlong xxlong" if size > 1650 else " long xlong" if size > 1400 else " long" if size > 1050 else ""
     pages.append(f'''
 <section class="pg card{long}" id="k{i}" style="--bg:{bg}">
   <div class="panel">
@@ -249,10 +249,10 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 /* Inhalt */
 .toc-h{font-size:26pt!important;margin:5mm 0 7mm!important}
 .toc .cols{display:grid;grid-template-columns:1fr 1fr;gap:9mm}
-.tg{margin-bottom:4.5mm;break-inside:avoid}
+.tg{margin-bottom:3.5mm;break-inside:avoid}
 .tg h6{display:flex;align-items:center;gap:2.2mm;font-size:10.5pt;margin:0 0 1.6mm;letter-spacing:-.01em}
 .dot{width:3.4mm;height:3.4mm;border-radius:50%;flex:none}
-.row{display:flex;justify-content:space-between;gap:4mm;font-size:8.5pt;line-height:1.28;padding:.9mm 0;border-top:.25mm solid #e6e6e6;text-decoration:none;color:#333}
+.row{display:flex;justify-content:space-between;gap:4mm;font-size:8.3pt;line-height:1.25;padding:.75mm 0;border-top:.25mm solid #e6e6e6;text-decoration:none;color:#333}
 .row i{font-style:normal;font-weight:600;color:#111}
 
 /* Kartenseite */
@@ -265,6 +265,10 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .card.long h2{font-size:25pt}
 .card.xlong .panel{height:52mm}
 .card.xlong h2{font-size:23pt}
+.card.xxlong .panel{height:42mm}
+.card.xxlong h2{font-size:22pt}
+.card.xxlong .box p{font-size:9.8pt}
+.card.xxlong .quote p{font-size:10pt}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
 .box{border-radius:6mm;padding:5.5mm 6mm}
 .box p+p{margin-top:2mm}
