@@ -12,7 +12,7 @@ ICONS = json.loads(re.search(r"const ICONS = (\{.*?\});\n", tpl).group(1))
 CATS = {k: (n, bg) for k, n, bg in re.findall(r'(\w+):\s*\{name:"([^"]+)",\s*bg:"(#[0-9a-f]+)"\}', tpl)}
 
 PDF = "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf"
-SITE = "afd-einfach-erklaert.vercel.app"
+SITE = "die-alternative-erklaert.de"
 esc = lambda s: html.escape(s, quote=False)
 
 
