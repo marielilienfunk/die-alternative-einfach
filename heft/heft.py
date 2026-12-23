@@ -96,7 +96,7 @@ how = f'''
 </section>'''
 
 # ---------- Inhalt ----------
-order = list(CATS)
+order = list(dict.fromkeys(d["cat"] for d in CARDS))  # Reihenfolge der Kartenseiten
 first_card_page = 4
 groups = []
 for k in order:
@@ -173,7 +173,7 @@ info = f'''
     <div class="lnk"><span>Alle Karten online</span><a href="https://{SITE}">{esc(SITE)}</a></div>
   </div>
   <p class="small">Dieses Heft ist eine kritische Einordnung und kein Angebot der AfD. Weitergeben und Ausdrucken ausdrücklich erwünscht.</p>
-  <p class="small">Verantwortlich: Marie-Lilien Funk, c/o Online-Impressum 14457, Europaring 90, 53757 Sankt Augustin</p>
+  <p class="small">Verantwortlich: Marie-Lilien Carla Helen Funk, c/o Online-Impressum 14457, Europaring 90, 53757 Sankt Augustin · <a href="mailto:die-alternative-erklaert@mail.online-impressum.de" style="color:inherit">die-alternative-erklaert@mail.online-impressum.de</a></p>
   {foot(last_n)}
 </section>'''
 
