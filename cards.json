@@ -104,7 +104,7 @@
   "cat": "geld",
   "icon": "wallet",
   "title": "Ohne deutschen Pass: Bürgergeld erst nach 10 Jahren Arbeit.",
-  "simple": "Bürgergeld (seit Juli 2026 heißt es Grundsicherung) ist Geld vom Staat für Menschen, die nicht genug zum Leben haben. Wer keinen deutschen Pass hat, soll es nur bekommen, wenn er vorher 10 Jahre lang gearbeitet hat – und dann höchstens ein Jahr lang.",
+  "simple": "Bürgergeld (seit Juli 2026 heißt es Grundsicherungsgeld) ist Geld vom Staat für Menschen, die nicht genug zum Leben haben. Wer keinen deutschen Pass hat, soll es nur bekommen, wenn er vorher 10 Jahre lang gearbeitet hat – und dann höchstens ein Jahr lang.",
   "you": "Stell dir vor, die Frau deines Sohnes – die Mutter deiner Enkel – hat keinen deutschen Pass, arbeitet 6 Jahre hier, zahlt Steuern und verliert dann den Job. Ist das Arbeitslosengeld aufgebraucht, bekäme sie kein Bürgergeld.",
   "quote": [
    "[…] eine sozialversicherungspflichtige Erwerbstätigkeit ohne „aufstockende“ Sozialleistungen von mindestens zehn Jahren in Deutschland zur Voraussetzung für den Bürgergeld-Bezug ausländischer Staatsangehöriger machen und ihren Bürgergeld-Bezug auf ein Jahr begrenzen […]"
@@ -402,7 +402,7 @@
   "cat": "frauen",
   "icon": "stairs",
   "title": "Weg mit Frauenquoten und mit Gleichstellungs­beauftragten an Hochschulen.",
-  "simple": "Damit Frauen im Beruf die gleichen Chancen haben, gibt es Regeln – zum Beispiel, dass in den Chefetagen großer Firmen auch Frauen sitzen müssen. Die AfD nennt solche Quoten „willkürlich“ und will die Gesetze dafür aufheben. An Hochschulen sollen außerdem die Gleichstellungsbeauftragten abgeschafft werden: Das sind die Ansprechpersonen, wenn jemand wegen des Geschlechts benachteiligt wird.",
+  "simple": "Damit Frauen im Beruf die gleichen Chancen haben, gibt es Regeln – zum Beispiel, dass in den Aufsichtsräten großer Firmen auch Frauen sitzen müssen. Die AfD nennt solche Quoten „willkürlich“ und will die Gesetze dafür aufheben. An Hochschulen sollen außerdem die Gleichstellungsbeauftragten abgeschafft werden: Das sind die Ansprechpersonen, wenn jemand wegen des Geschlechts benachteiligt wird.",
   "you": "Wirst du, deine Tochter oder deine Kollegin im Job als Frau unfair behandelt, gäbe es weniger Regeln, die schützen – und weniger Menschen, deren Aufgabe es ist, zu helfen.",
   "quote": [
    "Jedoch kann es in einem freiheitlichen Rechtsstaat niemals legitimes Ziel staatlichen Handelns sein, in willkürlich abgegrenzten gesellschaftlichen Teilbereichen eine ebenso willkürlich festgesetzte „Geschlechterquote“ zu erzwingen.",
@@ -531,8 +531,8 @@
  {
   "cat": "queer",
   "icon": "file",
-  "title": "Geschlecht im Ausweis ändern: Der einfache Weg übers Amt soll weg.",
-  "simple": "Seit November 2024 können trans, inter und nicht-binäre Menschen ihren Vornamen und ihr Geschlecht im Ausweis beim Standesamt ändern lassen – ohne Gericht und ohne Gutachten. Die AfD will dieses Gesetz „vollumfänglich“ zurücknehmen. Für sie gibt es nur zwei Geschlechter.",
+  "title": "Geschlechtseintrag ändern: Der einfache Weg übers Amt soll weg.",
+  "simple": "Seit November 2024 können trans, inter und nicht-binäre Menschen ihren Vornamen und ihren Geschlechtseintrag beim Standesamt ändern lassen – ohne Gericht und ohne Gutachten. Die AfD will dieses Gesetz „vollumfänglich“ zurücknehmen. Für sie gibt es nur zwei Geschlechter.",
   "you": "Bist du trans oder nicht-binär, wäre der einfache Weg zum richtigen Namen im Ausweis wieder weg. Vor dem neuen Gesetz brauchte man dafür ein Gerichtsverfahren und zwei Gutachten. Ob genau das wieder gelten soll, sagt die AfD nicht.",
   "quote": [
    "Das Selbstbestimmungsgesetz, welches am 01. November 2024 das Transsexuellengesetz von 1980 abgelöst hat, ist vollumfänglich zurückzunehmen.",
