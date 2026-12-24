@@ -155,6 +155,10 @@
   .src a{color:#fff;background:var(--afd);font-weight:600;text-decoration:none;white-space:nowrap;padding:8px 13px;border-radius:10px}
 
   /* About */
+  .legal{margin-top:28px;max-width:760px}
+  .about .legal h3{font-size:16px;letter-spacing:-.01em;margin:0 0 8px}
+  .legal p{font-size:13px;line-height:1.5;color:#555;margin:0 0 8px}
+  .qsrc{margin:12px 0 0;font-size:11.5px;line-height:1.4;color:#666}
   .about{background:var(--soft);padding:64px 56px}
   .about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
   .about .box{background:#fff;border-radius:22px;padding:24px}
@@ -252,7 +256,7 @@
     <div class="box">
       <h3>Was ist von uns?</h3>
       <p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Zusammenfassung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden.</p>
-      <p>Jede zitierte Stelle steht einzeln in Anführungszeichen, mit eigener Seitenzahl. Wo wir eine Stelle gekürzt haben, steht […]. Die gelben Markierungen sind von uns.</p>
+      <p>Jede zitierte Stelle steht einzeln in Anführungszeichen, mit eigener Seitenzahl. Wo wir eine Stelle gekürzt haben, steht […]. Die gelben Hervorhebungen sind von uns.</p>
     </div>
     <div class="box">
       <h3>Selbst nachlesen</h3>
@@ -261,6 +265,7 @@
       <p><a href="https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558919/alternative-fuer-deutschland/" target="_blank" rel="noopener">Die AfD erklärt von der Bundeszentrale für politische Bildung ↗</a></p>
     </div>
   </div>
+  <div class="legal"><h3>Rechtlicher Hinweis</h3><p>Diese Website ist ein unabhängiges, politisch-kritisches Informationsangebot und steht in keiner Verbindung zur Alternative für Deutschland (AfD).</p><p>Die Originalzitate dienen als Beleg und der inhaltlichen Auseinandersetzung mit dem Bundestagswahlprogramm 2025 im Sinne des § 51 UrhG. Auslassungen sind mit […] gekennzeichnet. Hervorhebungen stammen von uns.</p><p>Die vereinfachten Erklärungen und Einschätzungen sind unsere eigenen Darstellungen und Bewertungen. Prognosen beschreiben mögliche Folgen, wenn eine Forderung umgesetzt würde. Sie sagen nicht, dass etwas sicher eintritt.</p><p>Zum Nachprüfen steht bei jedem Zitat die Fundstelle im Originalprogramm. Stand der Texte: Dezember 2026.</p></div>
   <p class="small">Diese Seite ist eine kritische Einordnung und kein Angebot der AfD. · <a href="impressum.html" style="color:inherit">Impressum</a> · <a href="datenschutz.html" style="color:inherit">Datenschutz</a></p>
 </section>
 
@@ -339,7 +344,8 @@ CARDS.forEach((d, i) => {
         <h4>Aufgedeckt · Originaltext AfD-Wahlprogramm 2025</h4>
         <div class="quote">${quote}</div>
         ${d.note ? `<div class="note"><b>Hintergrund:</b> ${esc(d.note).split("\n\n").join('<span class="pb"></span>')}${d.sources ? `<span class="nsrc">Quelle: ${d.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])} ↗</a>`).join(" · ")}</span>` : ""}</div>` : ""}
-        <div class="src"><span>Wörtlich zitiert, Markierungen von uns</span><a href="${PDF}#page=${d.pdfpage}" target="_blank" rel="noopener">Im PDF prüfen ↗</a></div>
+        <p class="qsrc">Quelle: Alternative für Deutschland (AfD), Programm für die Wahl zum 21. Deutschen Bundestag, beschlossen am 11./12.01.2025 in Riesa, Herausgeber: AfD-Bundesverband. Hervorhebungen von uns.</p>
+        <div class="src"><span>Wörtlich zitiert</span><a href="${PDF}#page=${d.pdfpage}" target="_blank" rel="noopener">Im PDF prüfen ↗</a></div>
       </div>
     </div>`;
   const toggle = () => { const on = el.classList.toggle("flipped"); el.setAttribute("aria-pressed", on); };

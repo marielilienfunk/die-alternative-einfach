@@ -152,7 +152,7 @@ for i, d in enumerate(CARDS):
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">{sp}</span></div>
     <div class="quote">{quote}</div>
     {note}
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
+    <div class="src"><span>Wörtlich zitiert, Hervorhebungen von uns. Quelle: Alternative für Deutschland (AfD), Programm für die Wahl zum 21. Deutschen Bundestag, beschlossen am 11./12.01.2025 in Riesa, Herausgeber: AfD-Bundesverband. <a href="{PDF}#page={d["pdfpage"]}">Zum Original auf afd.de</a></span></div>
   </div>
   {foot(n)}
 </section>''')
@@ -172,6 +172,7 @@ info = f'''
     <div class="lnk"><span>Die AfD erklärt von der Bundeszentrale für politische Bildung</span><a href="{BPB}">{url(BPB)}</a></div>
     <div class="lnk"><span>Alle Karten online</span><a href="https://{SITE}">{esc(SITE)}</a></div>
   </div>
+  <div class="ibox legal"><h4>Rechtlicher Hinweis</h4><p>Dieses Heft ist ein unabhängiges, politisch-kritisches Informationsangebot und steht in keiner Verbindung zur Alternative für Deutschland (AfD).</p><p>Die Originalzitate dienen als Beleg und der inhaltlichen Auseinandersetzung mit dem Bundestagswahlprogramm 2025 im Sinne des § 51 UrhG. Auslassungen sind mit […] gekennzeichnet. Hervorhebungen stammen von uns.</p><p>Die vereinfachten Erklärungen und Einschätzungen sind unsere eigenen Darstellungen und Bewertungen. Prognosen beschreiben mögliche Folgen, wenn eine Forderung umgesetzt würde. Sie sagen nicht, dass etwas sicher eintritt.</p><p>Zum Nachprüfen steht bei jedem Zitat die Fundstelle im Originalprogramm. Stand der Texte: Dezember 2026.</p></div>
   <p class="small">Dieses Heft ist eine kritische Einordnung und kein Angebot der AfD. Weitergeben und Ausdrucken ausdrücklich erwünscht.</p>
   <p class="small">Verantwortlich: Marie-Lilien Carla Helen Funk, c/o Online-Impressum 14457, Europaring 90, 53757 Sankt Augustin · <a href="mailto:die-alternative-erklaert@mail.online-impressum.de" style="color:inherit">die-alternative-erklaert@mail.online-impressum.de</a></p>
   {foot(last_n)}
@@ -260,7 +261,7 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .ptop{position:absolute;top:7mm;left:8mm;right:8mm;display:flex;justify-content:space-between;align-items:center}
 .num{font-size:9pt;font-weight:600;letter-spacing:.02em}
 .panel .ico{position:absolute;right:10mm;top:18mm;width:26mm;height:26mm}
-.card h2{font-size:28pt;line-height:1.02;letter-spacing:-.045em;font-weight:600;margin:0;max-width:150mm}
+.card h2{font-size:28pt;line-height:1.02;letter-spacing:-.045em;font-weight:600;margin:0;max-width:132mm}
 .card.long .panel{height:64mm}
 .card.long h2{font-size:25pt}
 .card.xlong .panel{height:52mm}
@@ -290,7 +291,12 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .quote .qp{display:inline-block;color:#555;font-size:8pt;background:var(--soft);border-radius:99px;padding:.2mm 2.2mm;white-space:nowrap}
 .note{margin-top:3mm;font-size:9.5pt;line-height:1.45;background:#e3f4fc;border-radius:4mm;padding:3.5mm 4.5mm}
 .src{margin-top:3mm;font-size:7pt;color:var(--muted);font-weight:400;letter-spacing:.01em}
-.src a{color:#fff;background:var(--afd);font-weight:600;text-decoration:none;padding:1.8mm 3.5mm;border-radius:2.5mm}
+.src a{color:inherit;text-decoration:underline}
+.info .ibox{padding:5mm 7mm;margin-bottom:3mm}
+.info .small{margin:4mm 0 0}
+.info .ibox.legal{padding:4.5mm 7mm}
+.ibox.legal p{font-size:8.5pt;line-height:1.4;margin:0 0 1.2mm}
+.ibox.legal h4{font-size:11pt;margin:0 0 1.5mm}
 
 /* Schluss */
 .qs{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-bottom:8mm}

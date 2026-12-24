@@ -68,7 +68,7 @@
   "icon": "boat",
   "title": "Kein Geld mehr vom Staat für Rettungsschiffe im Mittelmeer.",
   "simple": "Viele Menschen versuchen, in kleinen Booten über das Mittelmeer nach Europa zu kommen. Freiwillige retten mit Schiffen Menschen, die sonst ertrinken würden. Die AfD will die staatliche Förderung dafür sofort stoppen. Gerettete sollen in die „Maghreb-Staaten“ gebracht werden. Das sind Länder in Nordafrika, zum Beispiel Marokko oder Tunesien.",
-  "you": "Für dich ändert sich direkt wenig. Es geht um die Frage, ob Deutschland mithilft, Menschen vor dem Ertrinken zu retten.",
+  "you": "Für dich würde sich direkt wohl wenig ändern. Es geht um die Frage, ob Deutschland mithilft, Menschen vor dem Ertrinken zu retten.",
   "quote": [
    "Wir werden die Förderung für die sogenannte zivile Seenotrettung im Mittelmeer sofort einstellen und mit den Maghreb-Staaten Abkommen abschließen, welche die Verbringung von geretteten Migranten in die betreffenden Staaten sicherstellen"
   ],
@@ -92,8 +92,8 @@
   "simple": "Heute gilt: Wer als Geflüchtete oder Geflüchteter kein Asyl bekommt, aber eine Ausbildung macht oder fest arbeitet, wird oft nicht abgeschoben. Die AfD will diese Regeln abschaffen. Menschen im Asylverfahren und abgelehnte Asylbewerber sollen außerdem keine normale Arbeit mehr annehmen dürfen – nur Pflicht-Arbeit für die Allgemeinheit.",
   "you": "Ein junger Mann ohne Bleiberecht, der beim Bäcker um die Ecke lernt, oder eine Auszubildende in der Autowerkstatt, deren Asylantrag abgelehnt wurde, könnten mitten in der Ausbildung abgeschoben werden. Dem Betrieb fehlt dann jemand – und Fachkräfte fehlen ohnehin.",
   "quote": [
-   "Abschaffung aller Bleiberechtsregelungen für ausreisepflichtige Personen, insbesondere auch der Ausbildungs- und Beschäftigungsduldung und des Chancenaufenthaltsrechts",
-   "Keine Arbeitserlaubnis außerhalb verpflichtender gemeinnütziger Arbeitsgelegenheiten mehr für Asylantragsteller und abgelehnte Asylbewerber"
+   "Keine Arbeitserlaubnis außerhalb verpflichtender gemeinnütziger Arbeitsgelegenheiten mehr für Asylantragsteller und abgelehnte Asylbewerber",
+   "Abschaffung aller Bleiberechtsregelungen für ausreisepflichtige Personen, insbesondere auch der Ausbildungs- und Beschäftigungsduldung und des Chancenaufenthaltsrechts"
   ],
   "marks": [
    "Ausbildungs- und Beschäftigungsduldung",
@@ -119,7 +119,7 @@
   "icon": "clipboard",
   "title": "Wer arbeiten kann und 6 Monate Bürgergeld bekommt, soll gemeinnützig arbeiten.",
   "simple": "Wer arbeiten könnte, aber nach 6 Monaten immer noch Bürgergeld bekommt, soll „gemeinnützige Arbeit“ machen müssen – also Arbeit für die Allgemeinheit, die man sich nicht aussucht.",
-  "you": "Rutscht zum Beispiel ein Elternteil von dir nach dem Arbeitslosengeld ins Bürgergeld und findet dort ein halbes Jahr lang keinen neuen Job, müsste er oder sie gemeinnützige Arbeit machen, die das Amt vorgibt – auch wenn er oder sie weiter einen passenden Job sucht.",
+  "you": "Rutscht zum Beispiel ein Elternteil von dir nach dem Arbeitslosengeld ins Bürgergeld und findet dort ein halbes Jahr lang keinen neuen Job, könnte er oder sie zu gemeinnütziger Arbeit verpflichtet werden – auch wenn er oder sie weiter einen passenden Job sucht.",
   "quote": [
    "[…] erwerbsfähige Bürgergeldempfänger, die nach 6 Monaten noch immer im Leistungsbezug sind, zu gemeinnütziger Arbeit heranziehen […]"
   ],
@@ -147,7 +147,7 @@
   "icon": "gem",
   "title": "Weg mit der Erbschaftsteuer, auch bei Millionen-Erbschaften.",
   "simple": "Wenn jemand stirbt und sehr viel Geld, Häuser oder Firmen vererbt, zahlen die Erben heute Steuern. Kinder zahlen aber erst, wenn sie von einem Elternteil mehr als 400.000 € erben. Die AfD will diese Steuer ganz abschaffen. Auch die Vermögensteuer, die seit 1997 nicht mehr erhoben wird, soll endgültig weg.",
-  "you": "Die Abschaffung hilft vor allem sehr reichen Familien. Den Bundesländern würden Milliarden fehlen – und die bezahlen zum Beispiel die Polizei, Lehrerinnen und Lehrer und die Hochschulen.",
+  "you": "Die Abschaffung würde vor allem sehr reichen Familien helfen. Den Bundesländern würden Milliarden fehlen – und die bezahlen zum Beispiel die Polizei, Lehrerinnen und Lehrer und die Hochschulen.",
   "quote": [
    "Die AfD will die derzeit zur Erhebung ausgesetzte Vermögensteuer sowie die Erbschaftssteuer abschaffen."
   ],
@@ -167,7 +167,7 @@
   "icon": "key",
   "title": "Die AfD will keine Mietpreisbremse.",
   "simple": "In vielen Städten sind Wohnungen sehr teuer. Die Mietpreisbremse sorgt dafür, dass Vermieter bei einer neuen Vermietung nicht beliebig viel verlangen dürfen. Die AfD lehnt sie ab. Statt neue Sozialwohnungen zu bauen, will sie lieber mehr Wohngeld zahlen.",
-  "you": "Sucht zum Beispiel dein Enkel seine erste eigene Wohnung oder willst du selbst in eine kleinere ziehen, könnte die Miete höher sein – weil die Preisgrenze für neue Mietverträge in teuren Städten wegfällt.",
+  "you": "Sucht zum Beispiel dein Enkel seine erste eigene Wohnung oder willst du selbst in eine kleinere ziehen, könnte die Miete höher sein – weil die Preisgrenze für neue Mietverträge in teuren Städten wegfallen würde.",
   "quote": [
    "Der bisherige soziale Wohnungsbau ist gescheitert, er kann nur einen Bruchteil der Berechtigten erreichen.",
    "Die AfD steht für ein ausgewogenes Mietrecht und lehnt staatliche Überregulierungen sowie Investitionshemmnisse wie die Mietpreisbremse oder den Mietendeckel ab."
@@ -220,11 +220,11 @@
   "icon": "factory",
   "title": "Mehr Kohle, wieder Atomkraft, wieder Gas aus Russland.",
   "simple": "Kohlekraftwerke sollen weiterlaufen, es sollen sogar mehr werden. Alte Atomkraftwerke sollen wieder angeschaltet werden. Die Gasleitung Nord Stream aus Russland soll wieder benutzt werden. Neue Windräder und Solarfelder auf Feldern und in Wäldern sollen sofort gestoppt werden.",
-  "you": "Mehr Kohle bedeutet mehr CO₂ und schmutzigere Luft – schlecht vor allem für Menschen mit Asthma, Herz- oder Lungenkrankheiten. Und Deutschland könnte wieder abhängig werden von Gas aus Russland – dem Land, das die Ukraine angegriffen hat.",
+  "you": "Mehr Kohle würde mehr CO₂ und mehr Schadstoffe in der Luft bedeuten. Das könnte vor allem Menschen mit Asthma, Herz- oder Lungenkrankheiten schaden. Und Deutschland könnte wieder abhängig werden von Gas aus Russland – dem Land, das die Ukraine angegriffen hat.",
   "quote": [
+   "Wir werden die großflächigen Naturzerstörungen durch Windkraft- und Photovoltaikanlagen in Wäldern, Feldern und auf Ackerflächen sofort beenden.",
    "Die verbliebene und noch intakte Leitung von Nord Stream 2 (Strang B) soll so schnell wie möglich in Betrieb genommen werden.",
-   "Den geplanten Ausstieg aus der Braunkohleverstromung wird es mit der AfD nicht geben. Neben dem kurzfristig notwendigen Ausbau von Kohlekraftwerken planen wir den Wiedereinstieg in die Kernenergie.",
-   "Wir werden die großflächigen Naturzerstörungen durch Windkraft- und Photovoltaikanlagen in Wäldern, Feldern und auf Ackerflächen sofort beenden."
+   "Den geplanten Ausstieg aus der Braunkohleverstromung wird es mit der AfD nicht geben. Neben dem kurzfristig notwendigen Ausbau von Kohlekraftwerken planen wir den Wiedereinstieg in die Kernenergie."
   ],
   "marks": [
    "Nord Stream 2",
@@ -427,7 +427,7 @@
   "icon": "homeeuro",
   "title": "Geld fürs Zuhausebleiben, dann braucht es weniger Kita-Plätze.",
   "simple": "Die AfD will Eltern ein „Betreuungsgehalt“ zahlen, wenn sie ihr Kind bis zum 3. Geburtstag selbst zu Hause betreuen. Ihr Ziel: Eine Familie soll von einem einzigen Gehalt leben können. Die AfD schreibt selbst, dass dann weniger Kita-Plätze gebraucht werden.\n\nAn anderer Stelle fordert sie aber auch genügend Kita-Plätze – mit Vorrang für Familien, in denen beide Eltern arbeiten, und für arbeitende Alleinerziehende.",
-  "you": "Das klingt erst mal nach mehr Geld. Aber meistens bleiben die Mütter zu Hause. Wer jahrelang nicht im Beruf ist, verdient danach oft weniger und bekommt später weniger Rente – das merken viele Frauen heute im Alter.",
+  "you": "Das klingt erst mal nach mehr Geld. Aber wahrscheinlich würden meistens die Mütter zu Hause bleiben, so wie heute bei der Elternzeit. Wer länger aussetzt, als die Elternzeit dauert, verdient danach oft dauerhaft weniger. Das könnte später auch die Rente kleiner machen.",
   "quote": [
    "Familien sollten idealerweise von einem Gehalt leben können und nicht auf eine Doppelberufstätigkeit angewiesen sein.",
    "Das Betreuungsgehalt für Eltern bzw. Großeltern soll etwa dem durchschnittlichen Nettolohn vor Geburt des ersten Kindes entsprechen.",
@@ -468,7 +468,7 @@
   "icon": "stetho",
   "title": "In der Beratung vor einer Abtreibung sollen Ultraschallbilder gezeigt werden.",
   "simple": "Wer schwanger ist und überlegt, das Kind nicht zu bekommen, muss vorher zu einer Pflicht-Beratung. Die AfD will, dass dort Ultraschallbilder des Kindes gezeigt werden. Die Beratung soll dem „Schutz des ungeborenen Lebens“ dienen.",
-  "you": "Wird deine Tochter, Enkelin, Freundin – oder du selbst – ungewollt schwanger, würden in der Pflicht-Beratung Ultraschallbilder gezeigt. Das kann zusätzlich Druck machen – obwohl die Beratung laut Gesetz ergebnisoffen sein soll.",
+  "you": "Wird deine Tochter, Enkelin, Freundin – oder du selbst – ungewollt schwanger, würden in der Pflicht-Beratung Ultraschallbilder gezeigt. Das könnte zusätzlich Druck machen – obwohl die Beratung laut Gesetz ergebnisoffen sein soll.",
   "quote": [
    "Während der Schwangerschaftskonfliktberatung sollen den Müttern Ultraschallaufnahmen des Kindes gezeigt werden, damit sie sich über den Entwicklungsstand des Kindes im Klaren sind.",
    "Wir lehnen alle Bestrebungen ab, Abtreibungen zu einem Menschenrecht zu erklären."
@@ -612,7 +612,7 @@
   "icon": "syringe",
   "title": "Die Masern-Impfpflicht für Kinder soll weg.",
   "simple": "Seit 2020 müssen Kinder gegen Masern geimpft sein, bevor sie in die Kita oder Schule gehen. Die AfD will diese Pflicht streichen. Sie ist gegen jede Impfpflicht.",
-  "you": "Masern sind sehr ansteckend. Sind weniger Kinder geimpft, breiten sie sich in Kitas und Schulen leichter aus – gefährlich vor allem für Babys, kranke Menschen und alle, die selbst nicht geimpft werden können.",
+  "you": "Masern sind sehr ansteckend. Sind weniger Kinder geimpft, könnten sie sich in Kitas und Schulen leichter ausbreiten – gefährlich vor allem für Babys, kranke Menschen und alle, die selbst nicht geimpft werden können.",
   "quote": [
    "Daher setzen wir uns gegen jede Form von Impfpflicht oder Impfnötigung ein.",
    "Die faktische Masern-Impfpflicht für Kinder und Lehrpersonal wollen wir daher streichen."
@@ -677,7 +677,7 @@
   "icon": "phone",
   "title": "Kein Staatsgeld für Faktenchecker und weg mit „Zensurvorschriften“ im Netz.",
   "simple": "Plattformen wie TikTok oder Instagram löschen oder kennzeichnen heute Hass-Posts und Falschmeldungen – teils, weil Gesetze es verlangen. Die AfD nennt solche Regeln „Zensur“ und will sie abschaffen. Das Löschen von „Hate Speech“ verstoße gegen die Meinungsfreiheit, soweit es über strafbare Beleidigungen hinausgeht. Faktenprüfer sollen kein Geld vom Staat bekommen.",
-  "you": "In deinem Feed – und in Nachrichten, die Freunde oder Familie weiterleiten – könnten mehr Hass-Kommentare und Falschmeldungen stehen bleiben. Und es wäre schwerer herauszufinden, was stimmt.",
+  "you": "In deinem Feed – und in Nachrichten, die Freunde oder Familie weiterleiten – könnten mehr Hass-Kommentare und Falschmeldungen stehen bleiben. Und es könnte schwerer werden, herauszufinden, was stimmt.",
   "quote": [
    "Staatliche Zensurvorschriften und staatlich aufgezwungene Abkommen mit privaten Unternehmen, die Zensurmaßnahmen durchführen, werden wir umgehend abschaffen.",
    "Selbst ernannte „Faktenprüfer“ und Meinungswächter dürfen keine staatliche Finanzierung erhalten."
