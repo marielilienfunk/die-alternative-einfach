@@ -147,9 +147,8 @@
   .back h4{font-size:12px;font-weight:500;color:var(--muted);margin:18px 0 4px}
   .quote{font-size:17px;line-height:1.42;letter-spacing:-.015em;font-weight:500;margin:6px 0 0}
   .quote p{margin:0 0 .65em}
-  .quote p:first-child::before{content:"„"}
-  .quote p:last-child::after{content:"“"}
-  .quote .gap{display:inline-block;color:var(--muted);font-size:13px;margin:0 0 .6em;background:var(--soft);border-radius:999px;padding:1px 9px}
+  .quote p+p{padding-top:.65em;border-top:1px solid #e6e6e6}
+  .quote .qp{display:inline-block;color:#555;font-size:12px;letter-spacing:0;background:var(--soft);border-radius:999px;padding:1px 9px;text-decoration:none;white-space:nowrap}
   .note{margin-top:12px;font-size:13px;line-height:1.45;color:#111;background:#e3f4fc;border-radius:16px;padding:12px 14px}
   .note b{font-weight:600}
   .src{margin-top:auto;padding-top:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px;color:var(--afd);font-weight:500}
@@ -209,7 +208,7 @@
 <header class="hero">
   <div>
     <h1>Einfach gesagt.<br>Wörtlich zitiert.<br><span style="background:linear-gradient(transparent 60%,var(--marker) 60%)">Aufgedeckt.</span></h1>
-    <p class="lead">Die AfD hat ihre Pläne auf 177 Seiten in schwieriger Sprache aufgeschrieben. Wir haben sie übersetzt: Was will die Partei, und was hieße das für dich? Damit niemand sagt, das sei erfunden, steht auf der Rückseite jeder Karte das Original, mit Seitenzahl.</p>
+    <p class="lead">Die AfD hat ihre Pläne auf 177 Seiten in schwieriger Sprache aufgeschrieben. Wir haben sie in eigenen Worten erklärt: Was will die Partei, und was hieße das für dich? Damit niemand sagt, das sei erfunden, steht auf der Rückseite jeder Karte das Original, mit Seitenzahl.</p>
     <div class="heft"><a class="btn" href="AfD-Wahlprogramm-einfach-erklaert.pdf" download><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Alle Karten als PDF-Heft</a></div>
     <p class="hero-note">45 Seiten zum Ausdrucken und Weiterschicken.</p>
   </div>
@@ -252,8 +251,8 @@
     </div>
     <div class="box">
       <h3>Was ist von uns?</h3>
-      <p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Übersetzung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden.</p>
-      <p>Wo das Original gekürzt ist, steht […].</p>
+      <p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Zusammenfassung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden.</p>
+      <p>Jede zitierte Stelle steht einzeln in Anführungszeichen, mit eigener Seitenzahl. Wo wir eine Stelle gekürzt haben, steht […]. Die gelben Markierungen sind von uns.</p>
     </div>
     <div class="box">
       <h3>Selbst nachlesen</h3>
@@ -311,7 +310,7 @@ CARDS.forEach((d, i) => {
   const cat = CATS[d.cat];
   const pages = "S. " + d.page.join(", ");
   const markUp = q => { let h = esc(q); (d.marks || []).forEach(m => { const em = esc(m); const i = h.indexOf(em); if (i > -1) h = h.slice(0, i) + "<mark>" + em + "</mark>" + h.slice(i + em.length); }); return h; };
-  const quote = d.quote.map(q => "<p>" + markUp(q) + "</p>").join('<span class="gap">[…]</span>');
+  const quote = d.quote.map((q, n) => `<p>„${markUp(q)}“ <a class="qp" href="${PDF}#page=${d.qpage[n] + 1}" target="_blank" rel="noopener">S. ${d.qpage[n]} ↗</a></p>`).join("");
   const el = document.createElement("article");
   el.className = "card";
   el.dataset.cat = d.cat;
@@ -330,7 +329,7 @@ CARDS.forEach((d, i) => {
             <button class="more m-simple" type="button" data-t="simple" aria-expanded="false" aria-controls="s-${i}"><i aria-hidden="true">+</i><span>Mehr</span></button>
             <button class="more m-you you-btn" type="button" data-t="you" aria-expanded="false" aria-controls="y-${i}"><i aria-hidden="true">+</i><span>Was heißt das für dich?</span></button>
           </div>
-          <div class="reveal r-simple" id="s-${i}" hidden><div><div class="you"><p class="simple">${esc(d.simple).split("\n\n").join('</p><p class="simple">')}</p></div></div></div>
+          <div class="reveal r-simple" id="s-${i}" hidden><div><div class="you"><span class="tag">In unseren Worten</span><p class="simple">${esc(d.simple).split("\n\n").join('</p><p class="simple">')}</p></div></div></div>
           <div class="reveal r-you" id="y-${i}" hidden><div><div class="you"><span class="tag">Unsere Einschätzung</span><p>${esc(d.you).split("\n\n").join("</p><p>")}</p></div></div></div>
           <span class="flip-btn" aria-hidden="true">Aufdecken: So steht’s im Programm<span class="fc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg></span></span>
         </div>
@@ -340,7 +339,7 @@ CARDS.forEach((d, i) => {
         <h4>Aufgedeckt · Originaltext AfD-Wahlprogramm 2025</h4>
         <div class="quote">${quote}</div>
         ${d.note ? `<div class="note"><b>Hintergrund:</b> ${esc(d.note).split("\n\n").join('<span class="pb"></span>')}${d.sources ? `<span class="nsrc">Quelle: ${d.sources.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])} ↗</a>`).join(" · ")}</span>` : ""}</div>` : ""}
-        <div class="src"><span>Wörtlich zitiert</span><a href="${PDF}#page=${d.pdfpage}" target="_blank" rel="noopener">Im PDF prüfen ↗</a></div>
+        <div class="src"><span>Wörtlich zitiert, Markierungen von uns</span><a href="${PDF}#page=${d.pdfpage}" target="_blank" rel="noopener">Im PDF prüfen ↗</a></div>
       </div>
     </div>`;
   const toggle = () => { const on = el.classList.toggle("flipped"); el.setAttribute("aria-pressed", on); };

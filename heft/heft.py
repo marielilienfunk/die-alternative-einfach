@@ -82,14 +82,14 @@ how = f'''
 <section class="pg how">
   <span class="kicker">So liest du dieses Heft</span>
   <h2 class="big">Eine Seite,<br>eine Forderung.</h2>
-  <p class="lead">Die AfD hat ihre Pläne auf 177 Seiten in schwieriger Sprache aufgeschrieben. Wir haben sie übersetzt: Was will die Partei, und was hieße das für dich? Damit niemand sagt, das sei erfunden, steht auf jeder Seite auch das Original – mit Seitenzahl.</p>
+  <p class="lead">Die AfD hat ihre Pläne auf 177 Seiten in schwieriger Sprache aufgeschrieben. Wir haben sie in eigenen Worten erklärt: Was will die Partei, und was hieße das für dich? Damit niemand sagt, das sei erfunden, steht auf jeder Seite auch das Original – mit Seitenzahl.</p>
   <div class="steps">
     <div class="step"><b>1</b><div class="demo d1"><h5>Was will die AfD?</h5><p>Die Forderung in einfachen Worten.</p></div><p>Erst lesen, worum es geht.</p></div>
     <div class="step"><b>2</b><div class="demo d2"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Was sich für dich, deine Familie oder Freunde ändern würde.</p></div><p>Dann überlegen, wen es trifft.</p></div>
     <div class="step"><b>3</b><div class="demo d3"><h5>So steht’s im Programm · S. 101</h5><p>„… heißt <mark>Remigration</mark> …“</p></div><p>Zum Schluss selbst prüfen: Das steht wirklich so drin.</p></div>
   </div>
   <div class="legend"><h5>Zeichenerklärung</h5>
-    <div class="lg"><span class="sym"><span class="mk">Wort</span></span><span class="eq">=</span><p>Die wichtigsten Wörter im Originaltext sind <b>gelb markiert</b>.</p></div>
+    <div class="lg"><span class="sym"><span class="mk">Wort</span></span><span class="eq">=</span><p>Die wichtigsten Wörter im Originaltext haben wir <b>gelb markiert</b>.</p></div>
     <div class="lg"><span class="sym"><span class="gp">[…]</span></span><span class="eq">=</span><p>Hier haben wir das Zitat <b>gekürzt</b>.</p></div>
   </div>
   {foot(2)}
@@ -131,7 +131,7 @@ pages = []
 for i, d in enumerate(CARDS):
     name, bg = CATS[d["cat"]]
     sp = "S. " + ", ".join(map(str, d["page"]))
-    quote = '<span class="gap">[…]</span>'.join(f"<p>{marked(d, q)}</p>" for q in d["quote"])
+    quote = "".join(f'<p>„{marked(d, q)}“ <span class="qp">S. {s}</span></p>' for q, s in zip(d["quote"], d["qpage"]))
     note = f'<div class="note"><b>Hintergrund:</b> {esc(d["note"]).replace(chr(10)*2, PB)}{srcs(d)}</div>' if d.get("note") else ""
     n = first_card_page + i
     size = len(d["simple"]) + len(d["you"]) + len(" ".join(d["quote"])) + len(d.get("note", ""))
@@ -145,14 +145,14 @@ for i, d in enumerate(CARDS):
     <h2>{esc(d["title"])}</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>{esc(d["simple"]).replace(chr(10)*2, PP)}</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>{esc(d["simple"]).replace(chr(10)*2, PP)}</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>{esc(d["you"]).replace(chr(10)*2, PP)}</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">{sp}</span></div>
     <div class="quote">{quote}</div>
     {note}
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   {foot(n)}
 </section>''')
@@ -166,7 +166,7 @@ info = f'''
   <span class="kicker">Über dieses Heft</span>
   <h2 class="big">Woher kommt<br>das alles?</h2>
   <div class="ibox"><h4>Steht das wirklich so drin?</h4><p>Ja. Jedes Zitat ist <b>wörtlich</b> aus dem „Programm der Alternative für Deutschland für die Wahl zum 21. Deutschen Bundestag“. Die AfD hat es am 11. und 12. Januar 2025 in Riesa beschlossen. Bei jedem Zitat steht die Seitenzahl im Original.</p></div>
-  <div class="ibox"><h4>Was ist von uns?</h4><p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Übersetzung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden. Wo das Original gekürzt ist, steht […].</p></div>
+  <div class="ibox"><h4>Was ist von uns?</h4><p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Zusammenfassung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden. Jede zitierte Stelle steht einzeln in Anführungszeichen, mit eigener Seitenzahl. Wo wir eine Stelle gekürzt haben, steht […].</p></div>
   <div class="ibox"><h4>Selbst nachlesen</h4>
     <div class="lnk"><span>Das ganze Wahlprogramm (PDF, afd.de)</span><a href="{PDF}">{url(PDF)}</a></div>
     <div class="lnk"><span>Die AfD erklärt von der Bundeszentrale für politische Bildung</span><a href="{BPB}">{url(BPB)}</a></div>
@@ -286,9 +286,8 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .flip svg{width:4mm;height:4mm}
 .quote{font-size:10.5pt;line-height:1.5;font-weight:400}
 .quote p{margin:0 0 .5em}
-.quote p:first-child::before{content:"„"}
-.quote p:last-child::after{content:"“"}
-.quote .gap{display:inline-block;color:var(--muted);font-size:9pt;margin:0 0 .5em;background:var(--soft);border-radius:99px;padding:.3mm 2.5mm}
+.quote p+p{padding-top:.5em;border-top:.25mm solid #e6e6e6}
+.quote .qp{display:inline-block;color:#555;font-size:8pt;background:var(--soft);border-radius:99px;padding:.2mm 2.2mm;white-space:nowrap}
 .note{margin-top:3mm;font-size:9.5pt;line-height:1.45;background:#e3f4fc;border-radius:4mm;padding:3.5mm 4.5mm}
 .src{margin-top:3mm;font-size:7pt;color:var(--muted);font-weight:400;letter-spacing:.01em}
 .src a{color:#fff;background:var(--afd);font-weight:600;text-decoration:none;padding:1.8mm 3.5mm;border-radius:2.5mm}

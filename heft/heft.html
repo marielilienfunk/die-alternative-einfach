@@ -96,9 +96,8 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .flip svg{width:4mm;height:4mm}
 .quote{font-size:10.5pt;line-height:1.5;font-weight:400}
 .quote p{margin:0 0 .5em}
-.quote p:first-child::before{content:"„"}
-.quote p:last-child::after{content:"“"}
-.quote .gap{display:inline-block;color:var(--muted);font-size:9pt;margin:0 0 .5em;background:var(--soft);border-radius:99px;padding:.3mm 2.5mm}
+.quote p+p{padding-top:.5em;border-top:.25mm solid #e6e6e6}
+.quote .qp{display:inline-block;color:#555;font-size:8pt;background:var(--soft);border-radius:99px;padding:.2mm 2.2mm;white-space:nowrap}
 .note{margin-top:3mm;font-size:9.5pt;line-height:1.45;background:#e3f4fc;border-radius:4mm;padding:3.5mm 4.5mm}
 .src{margin-top:3mm;font-size:7pt;color:var(--muted);font-weight:400;letter-spacing:.01em}
 .src a{color:#fff;background:var(--afd);font-weight:600;text-decoration:none;padding:1.8mm 3.5mm;border-radius:2.5mm}
@@ -152,14 +151,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 <section class="pg how">
   <span class="kicker">So liest du dieses Heft</span>
   <h2 class="big">Eine Seite,<br>eine Forderung.</h2>
-  <p class="lead">Die AfD hat ihre Pläne auf 177 Seiten in schwieriger Sprache aufgeschrieben. Wir haben sie übersetzt: Was will die Partei, und was hieße das für dich? Damit niemand sagt, das sei erfunden, steht auf jeder Seite auch das Original – mit Seitenzahl.</p>
+  <p class="lead">Die AfD hat ihre Pläne auf 177 Seiten in schwieriger Sprache aufgeschrieben. Wir haben sie in eigenen Worten erklärt: Was will die Partei, und was hieße das für dich? Damit niemand sagt, das sei erfunden, steht auf jeder Seite auch das Original – mit Seitenzahl.</p>
   <div class="steps">
     <div class="step"><b>1</b><div class="demo d1"><h5>Was will die AfD?</h5><p>Die Forderung in einfachen Worten.</p></div><p>Erst lesen, worum es geht.</p></div>
     <div class="step"><b>2</b><div class="demo d2"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Was sich für dich, deine Familie oder Freunde ändern würde.</p></div><p>Dann überlegen, wen es trifft.</p></div>
     <div class="step"><b>3</b><div class="demo d3"><h5>So steht’s im Programm · S. 101</h5><p>„… heißt <mark>Remigration</mark> …“</p></div><p>Zum Schluss selbst prüfen: Das steht wirklich so drin.</p></div>
   </div>
   <div class="legend"><h5>Zeichenerklärung</h5>
-    <div class="lg"><span class="sym"><span class="mk">Wort</span></span><span class="eq">=</span><p>Die wichtigsten Wörter im Originaltext sind <b>gelb markiert</b>.</p></div>
+    <div class="lg"><span class="sym"><span class="mk">Wort</span></span><span class="eq">=</span><p>Die wichtigsten Wörter im Originaltext haben wir <b>gelb markiert</b>.</p></div>
     <div class="lg"><span class="sym"><span class="gp">[…]</span></span><span class="eq">=</span><p>Hier haben wir das Zitat <b>gekürzt</b>.</p></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>2</span></div>
@@ -167,7 +166,7 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 <section class="pg toc">
   <span class="kicker">Inhalt</span>
   <h2 class="big toc-h">40 Forderungen in 11 Themen.</h2>
-  <div class="cols"><div><div class="tg"><h6><span class="dot" style="background:#a8b6e6"></span>Migration</h6><a class="row" href="#k0"><span>Fluchtgrund fällt weg? Dann sollen Geflüchtete zurück.</span><i>4</i></a><a class="row" href="#k1"><span>In Deutschland geboren heißt nicht mehr automatisch deutsch.</span><i>5</i></a><a class="row" href="#k2"><span>Kein persönliches Recht auf Asyl mehr im Grundgesetz.</span><i>6</i></a><a class="row" href="#k3"><span>Kein Geld mehr vom Staat für Rettungsschiffe im Mittelmeer.</span><i>7</i></a><a class="row" href="#k4"><span>Asyl abgelehnt, aber in der Ausbildung? Dann soll trotzdem abgeschoben werden.</span><i>8</i></a></div><div class="tg"><h6><span class="dot" style="background:#8fcdf0"></span>Geld &amp; Arbeit</h6><a class="row" href="#k5"><span>Ohne deutschen Pass: Bürgergeld erst nach 10 Jahren Arbeit.</span><i>9</i></a><a class="row" href="#k6"><span>Wer arbeiten kann und 6 Monate Bürgergeld bekommt, soll gemeinnützig arbeiten.</span><i>10</i></a><a class="row" href="#k7"><span>Raus aus dem Euro, wieder eigenes deutsches Geld.</span><i>11</i></a><a class="row" href="#k8"><span>Weg mit der Erbschaftsteuer, auch bei Millionen-Erbschaften.</span><i>12</i></a><a class="row" href="#k9"><span>Die AfD will keine Mietpreisbremse.</span><i>13</i></a><a class="row" href="#k10"><span>100 Euro im Monat fürs Baby, aber nur mit deutschem Pass.</span><i>14</i></a></div><div class="tg"><h6><span class="dot" style="background:#d4e57a"></span>Klima &amp; Energie</h6><a class="row" href="#k11"><span>Wie viel Einfluss hat der Mensch auf den Klimawandel? Für die AfD ist das ungeklärt.</span><i>15</i></a><a class="row" href="#k12"><span>Mehr Kohle, wieder Atomkraft, wieder Gas aus Russland.</span><i>16</i></a><a class="row" href="#k13"><span>Windkraft: kein weiterer Ausbau.</span><i>17</i></a></div><div class="tg"><h6><span class="dot" style="background:#4fb2e6"></span>Europa &amp; Welt</h6><a class="row" href="#k14"><span>Die Wirtschafts-Strafen gegen Russland sollen sofort enden.</span><i>18</i></a><a class="row" href="#k15"><span>Die EU, wie wir sie kennen, soll es nicht mehr geben.</span><i>19</i></a></div><div class="tg"><h6><span class="dot" style="background:#c9b0f0"></span>Demokratie</h6><a class="row" href="#k16"><span>Den Verfassungsschutz umbauen, der die AfD selbst beobachtet.</span><i>20</i></a><a class="row" href="#k17"><span>Volksabstimmungen wie in der Schweiz.</span><i>21</i></a></div><div class="tg"><h6><span class="dot" style="background:#f2a6a2"></span>Jugend &amp; Schule</h6><a class="row" href="#k18"><span>Schon 12-Jährige sollen vor Gericht bestraft werden können.</span><i>22</i></a><a class="row" href="#k19"><span>Die Wehrpflicht soll zurückkommen.</span><i>23</i></a><a class="row" href="#k20"><span>Kinder mit Förderbedarf sollen in der Regel wieder auf Förderschulen.</span><i>24</i></a><a class="row" href="#k21"><span>Keine extra Kinderrechte im Grundgesetz.</span><i>25</i></a></div></div><div><div class="tg"><h6><span class="dot" style="background:#eaa7d6"></span>Frauen</h6><a class="row" href="#k22"><span>Weg mit Frauenquoten und mit Gleichstellungs­beauftragten an Hochschulen.</span><i>26</i></a><a class="row" href="#k23"><span>Geld fürs Zuhausebleiben, dann braucht es weniger Kita-Plätze.</span><i>27</i></a><a class="row" href="#k24"><span>Gendern soll in Ämtern verboten werden.</span><i>28</i></a><a class="row" href="#k25"><span>In der Beratung vor einer Abtreibung sollen Ultraschallbilder gezeigt werden.</span><i>29</i></a></div><div class="tg"><h6><span class="dot" style="background:#a6e0c8"></span>Queer</h6><a class="row" href="#k26"><span>Vater, Mutter, Kinder: Das Familienbild der AfD.</span><i>30</i></a><a class="row" href="#k27"><span>Gesetze gegen Diskriminierung bei privaten Verträgen? Die AfD lehnt sie ab.</span><i>31</i></a><a class="row" href="#k28"><span>Lernen über sexuelle Vielfalt? Laut AfD „verunsichert“ das Kinder.</span><i>32</i></a><a class="row" href="#k29"><span>Geschlecht im Ausweis ändern: Der einfache Weg übers Amt soll weg.</span><i>33</i></a><a class="row" href="#k30"><span>Trans-Jugendliche: Geschlechtsangleichende Behandlungen erst ab 18.</span><i>34</i></a></div><div class="tg"><h6><span class="dot" style="background:#e6d3b3"></span>Religion</h6><a class="row" href="#k31"><span>Kein Kopftuch mehr in der Schule.</span><i>35</i></a><a class="row" href="#k32"><span>Keine neuen Minarette, kein Gebetsruf.</span><i>36</i></a><a class="row" href="#k33"><span>Kein Islamunterricht in der Schule.</span><i>37</i></a></div><div class="tg"><h6><span class="dot" style="background:#f8bd8c"></span>Gesundheit</h6><a class="row" href="#k34"><span>Die Masern-Impfpflicht für Kinder soll weg.</span><i>38</i></a><a class="row" href="#k35"><span>Die Freigabe von Cannabis soll wieder weg.</span><i>39</i></a><a class="row" href="#k36"><span>Wenn sich die WHO nicht verändert, will die AfD raus.</span><i>40</i></a></div><div class="tg"><h6><span class="dot" style="background:#ffe38a"></span>Medien &amp; Kultur</h6><a class="row" href="#k37"><span>Kein Rundfunkbeitrag mehr und kleinere Sender bei ARD &amp; ZDF.</span><i>41</i></a><a class="row" href="#k38"><span>Kein Staatsgeld für Faktenchecker und weg mit „Zensurvorschriften“ im Netz.</span><i>42</i></a><a class="row" href="#k39"><span>Die AfD will verändern, woran Deutschland sich erinnert.</span><i>43</i></a></div></div></div>
+  <div class="cols"><div><div class="tg"><h6><span class="dot" style="background:#a8b6e6"></span>Migration</h6><a class="row" href="#k0"><span>Fluchtgrund fällt weg? Dann sollen Geflüchtete zurück.</span><i>4</i></a><a class="row" href="#k1"><span>In Deutschland geboren heißt nicht mehr automatisch deutsch.</span><i>5</i></a><a class="row" href="#k2"><span>Kein persönliches Recht auf Asyl mehr im Grundgesetz.</span><i>6</i></a><a class="row" href="#k3"><span>Kein Geld mehr vom Staat für Rettungsschiffe im Mittelmeer.</span><i>7</i></a><a class="row" href="#k4"><span>Asyl abgelehnt, aber in der Ausbildung? Dann soll trotzdem abgeschoben werden.</span><i>8</i></a></div><div class="tg"><h6><span class="dot" style="background:#8fcdf0"></span>Geld &amp; Arbeit</h6><a class="row" href="#k5"><span>Ohne deutschen Pass: Bürgergeld erst nach 10 Jahren Arbeit.</span><i>9</i></a><a class="row" href="#k6"><span>Wer arbeiten kann und 6 Monate Bürgergeld bekommt, soll gemeinnützig arbeiten.</span><i>10</i></a><a class="row" href="#k7"><span>Raus aus dem Euro, wieder eigenes deutsches Geld.</span><i>11</i></a><a class="row" href="#k8"><span>Weg mit der Erbschaftsteuer, auch bei Millionen-Erbschaften.</span><i>12</i></a><a class="row" href="#k9"><span>Die AfD will keine Mietpreisbremse.</span><i>13</i></a><a class="row" href="#k10"><span>100 Euro im Monat fürs Baby, aber nur mit deutschem Pass.</span><i>14</i></a></div><div class="tg"><h6><span class="dot" style="background:#d4e57a"></span>Klima &amp; Energie</h6><a class="row" href="#k11"><span>Wie viel Einfluss hat der Mensch auf den Klimawandel? Für die AfD ist das ungeklärt.</span><i>15</i></a><a class="row" href="#k12"><span>Mehr Kohle, wieder Atomkraft, wieder Gas aus Russland.</span><i>16</i></a><a class="row" href="#k13"><span>Windkraft: kein weiterer Ausbau.</span><i>17</i></a></div><div class="tg"><h6><span class="dot" style="background:#4fb2e6"></span>Europa &amp; Welt</h6><a class="row" href="#k14"><span>Die Wirtschafts-Strafen gegen Russland sollen sofort enden.</span><i>18</i></a><a class="row" href="#k15"><span>Die EU, wie wir sie kennen, soll es nicht mehr geben.</span><i>19</i></a></div><div class="tg"><h6><span class="dot" style="background:#c9b0f0"></span>Demokratie</h6><a class="row" href="#k16"><span>Den Verfassungsschutz umbauen, der die AfD selbst beobachtet.</span><i>20</i></a><a class="row" href="#k17"><span>Volksabstimmungen wie in der Schweiz.</span><i>21</i></a></div><div class="tg"><h6><span class="dot" style="background:#f2a6a2"></span>Jugend &amp; Schule</h6><a class="row" href="#k18"><span>Schon 12-Jährige sollen vor Gericht bestraft werden können.</span><i>22</i></a><a class="row" href="#k19"><span>Die Wehrpflicht soll zurückkommen.</span><i>23</i></a><a class="row" href="#k20"><span>Kinder mit Förderbedarf sollen in der Regel wieder auf Förderschulen.</span><i>24</i></a><a class="row" href="#k21"><span>Keine extra Kinderrechte im Grundgesetz.</span><i>25</i></a></div></div><div><div class="tg"><h6><span class="dot" style="background:#eaa7d6"></span>Frauen</h6><a class="row" href="#k22"><span>Weg mit Frauenquoten und mit Gleichstellungs­beauftragten an Hochschulen.</span><i>26</i></a><a class="row" href="#k23"><span>Geld fürs Zuhausebleiben, dann braucht es weniger Kita-Plätze.</span><i>27</i></a><a class="row" href="#k24"><span>Gendern soll in Ämtern verboten werden.</span><i>28</i></a><a class="row" href="#k25"><span>In der Beratung vor einer Abtreibung sollen Ultraschallbilder gezeigt werden.</span><i>29</i></a></div><div class="tg"><h6><span class="dot" style="background:#a6e0c8"></span>Queer</h6><a class="row" href="#k26"><span>Vater, Mutter, Kinder: Das Familienbild der AfD.</span><i>30</i></a><a class="row" href="#k27"><span>Gesetze gegen Diskriminierung bei privaten Verträgen? Die AfD lehnt sie ab.</span><i>31</i></a><a class="row" href="#k28"><span>Die AfD schreibt: „Sexualpädagogik der Vielfalt“ versucht, Kinder zu verunsichern.</span><i>32</i></a><a class="row" href="#k29"><span>Geschlecht im Ausweis ändern: Der einfache Weg übers Amt soll weg.</span><i>33</i></a><a class="row" href="#k30"><span>Trans-Jugendliche: Geschlechtsangleichende Behandlungen erst ab 18.</span><i>34</i></a></div><div class="tg"><h6><span class="dot" style="background:#e6d3b3"></span>Religion</h6><a class="row" href="#k31"><span>Kein Kopftuch mehr in der Schule.</span><i>35</i></a><a class="row" href="#k32"><span>Keine neuen Minarette, kein Gebetsruf.</span><i>36</i></a><a class="row" href="#k33"><span>Kein Islamunterricht in der Schule.</span><i>37</i></a></div><div class="tg"><h6><span class="dot" style="background:#f8bd8c"></span>Gesundheit</h6><a class="row" href="#k34"><span>Die Masern-Impfpflicht für Kinder soll weg.</span><i>38</i></a><a class="row" href="#k35"><span>Die Freigabe von Cannabis soll wieder weg.</span><i>39</i></a><a class="row" href="#k36"><span>Wenn sich die WHO nicht verändert, will die AfD raus.</span><i>40</i></a></div><div class="tg"><h6><span class="dot" style="background:#ffe38a"></span>Medien &amp; Kultur</h6><a class="row" href="#k37"><span>Kein Rundfunkbeitrag mehr und kleinere Sender bei ARD &amp; ZDF.</span><i>41</i></a><a class="row" href="#k38"><span>Kein Staatsgeld für Faktenchecker und weg mit „Zensurvorschriften“ im Netz.</span><i>42</i></a><a class="row" href="#k39"><span>Die AfD will verändern, woran Deutschland sich erinnert.</span><i>43</i></a></div></div></div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>3</span></div>
 </section>
 <section class="pg card long xlong xxlong" id="k0" style="--bg:#a8b6e6">
@@ -177,14 +176,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Fluchtgrund fällt weg? Dann sollen Geflüchtete zurück.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD nennt ihre Pläne zur Rückführung von Menschen „Remigration“.</p><p>Wer aus einem anderen Land nach Deutschland geflohen ist, soll nach den Vorstellungen der AfD seinen Schutzstatus verlieren, wenn der Grund für den Schutz entfallen ist. Als Beispiel nennt die Partei in ihrem Wahlprogramm Syrien.</p><p>Sie fordert, dass in solchen Fällen umgehend Verfahren eingeleitet werden, um den bisherigen Schutzstatus aufzuheben.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Die AfD nennt ihre Pläne zur Rückführung von Menschen „Remigration“.</p><p>Wer aus einem anderen Land nach Deutschland geflohen ist, soll nach den Vorstellungen der AfD seinen Schutzstatus verlieren, wenn der Grund für den Schutz entfallen ist. Als Beispiel nennt die Partei in ihrem Wahlprogramm Syrien.</p><p>Sie fordert, dass in solchen Fällen umgehend Verfahren eingeleitet werden, um den bisherigen Schutzstatus aufzuheben.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Vielleicht kennst du jemanden, der aus Syrien geflohen ist, inzwischen hier arbeitet, Freunde gefunden oder eine Familie gegründet hat.</p><p>Nach den Plänen der AfD könnte dieser Mensch seinen bisherigen Schutzstatus verlieren, wenn der ursprüngliche Fluchtgrund nicht mehr besteht.</p><p>Ob die Person tatsächlich Deutschland verlassen müsste, würde auch von ihrer individuellen rechtlichen Situation abhängen.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 101</span></div>
-    <div class="quote"><p>Unser Maßnahmenkatalog zur Umkehr dieses migrationspolitischen Staatsversagens heißt <mark>Remigration</mark></p><span class="gap">[…]</span><p>Wenn der Fluchtgrund entfällt – wie aktuell in Syrien –, <mark>endet der Schutzanspruch</mark>, der zeitlich begrenzt ist und keinesfalls eine Anwartschaft auf eine dauerhafte Einwanderung begründet. Hierzu sind <mark>umgehend Widerrufsverfahren einzuleiten</mark></p></div>
+    <div class="quote"><p>„Unser Maßnahmenkatalog zur Umkehr dieses migrationspolitischen Staatsversagens heißt <mark>Remigration</mark> […]“ <span class="qp">S. 101</span></p><p>„Wenn der Fluchtgrund entfällt – wie aktuell in Syrien –, <mark>endet der Schutzanspruch</mark>, der zeitlich begrenzt ist und keinesfalls eine Anwartschaft auf eine dauerhafte Einwanderung begründet. Hierzu sind <mark>umgehend Widerrufsverfahren einzuleiten</mark> […]“ <span class="qp">S. 101</span></p></div>
     <div class="note"><b>Hintergrund:</b> Der Begriff Remigration wurde zum Unwort des Jahres 2023 gewählt. Die Jury kritisierte, dass er in rechten und rechtsextremen Kreisen auch zur beschönigenden Beschreibung von Forderungen nach zwangsweiser Ausweisung von Menschen mit Migrationsgeschichte verwendet wird.<span class="pb"></span>Im Bundestagswahlprogramm bezieht die AfD ihre konkreten Rückführungsforderungen unter anderem auf ausreisepflichtige Menschen, Geflüchtete mit entfallenem Schutzgrund und bestimmte ausländische Straftäter.<span class="nsrc">Quelle: Philipps-Universität Marburg: Unwort des Jahres 2023: www.uni-marburg.de/<wbr>de/<wbr>aktuelles/<wbr>news/<wbr>2024/<wbr>unwort-des-jahres-2023-remigration · AfD-Wahlprogramm 2025, S. 101–108: www.afd.de/<wbr>wp-content/<wbr>uploads/<wbr>2025/<wbr>02/<wbr>AfD_Bundestagswahlprogramm2025_web.pdf</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>4</span></div>
 </section>
@@ -195,14 +194,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>In Deutschland geboren heißt nicht mehr automatisch deutsch.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute wird ein Kind ausländischer Eltern, das in Deutschland geboren wird, oft automatisch Deutsch (wenn ein Elternteil seit mindestens 5 Jahren rechtmäßig hier lebt und dauerhaft bleiben darf). Die AfD will das abschaffen. Deutsch soll man vor allem durch deutsche Eltern sein.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Heute wird ein Kind ausländischer Eltern, das in Deutschland geboren wird, oft automatisch Deutsch (wenn ein Elternteil seit mindestens 5 Jahren rechtmäßig hier lebt und dauerhaft bleiben darf). Die AfD will das abschaffen. Deutsch soll man vor allem durch deutsche Eltern sein.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Bekommt jemand aus deiner Familie ein Kind und haben beide Eltern keinen deutschen Pass, wäre das Baby kein Deutscher und keine Deutsche – auch wenn es hier geboren ist. Einbürgern ginge frühestens nach 10 Jahren, und nur, wenn ein Amt es will. Ein Recht darauf gäbe es nicht mehr.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 110</span></div>
-    <div class="quote"><p><mark>zu dem Rechtszustand zurückkehren, wie er bis 1990 bestanden hat</mark>, also dem Erwerb der deutschen Staatsangehörigkeit durch Geburt als Kind zumindest eines deutschen Elternteils sowie als Ermessensentscheidung im Interesse des Gemeinwesens.</p><span class="gap">[…]</span><p>Den Erwerb der deutschen Staatsangehörigkeit durch Geburt im Inland für Kinder ausländischer Eltern werden wir ebenso wie den Einbürgerungsanspruch wegen längeren Aufenthalts im Inland <mark>wieder abschaffen</mark>.</p></div>
+    <div class="quote"><p>„[…] <mark>zu dem Rechtszustand zurückkehren, wie er bis 1990 bestanden hat</mark>, also dem Erwerb der deutschen Staatsangehörigkeit durch Geburt als Kind zumindest eines deutschen Elternteils sowie als Ermessensentscheidung im Interesse des Gemeinwesens.“ <span class="qp">S. 110</span></p><p>„Den Erwerb der deutschen Staatsangehörigkeit durch Geburt im Inland für Kinder ausländischer Eltern werden wir ebenso wie den Einbürgerungsanspruch wegen längeren Aufenthalts im Inland <mark>wieder abschaffen</mark>.“ <span class="qp">S. 110</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>5</span></div>
 </section>
@@ -213,14 +212,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Kein persönliches Recht auf Asyl mehr im Grundgesetz.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Im Grundgesetz steht heute: „Politisch Verfolgte genießen Asylrecht.“ Das ist ein persönliches Recht. Wer politisch verfolgt wird, kann sich selbst darauf berufen und vor Gericht dafür klagen.</p><p>Die AfD will dieses persönliche Recht umwandeln: in eine „institutionelle Garantie“ oder in ein einfaches Gesetz. Bei einer institutionellen Garantie bietet der Staat Asyl zwar an, aber der einzelne Mensch hat keinen eigenen Anspruch darauf. Ein einfaches Gesetz kann der Bundestag mit einfacher Mehrheit ändern. Für das Grundgesetz braucht es zwei Drittel.</p><p>Außerdem sollen Asylanträge künftig außerhalb Deutschlands gestellt werden.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Im Grundgesetz steht heute: „Politisch Verfolgte genießen Asylrecht.“ Das ist ein persönliches Recht. Wer politisch verfolgt wird, kann sich selbst darauf berufen und vor Gericht dafür klagen.</p><p>Die AfD will dieses persönliche Recht umwandeln: in eine „institutionelle Garantie“ oder in ein einfaches Gesetz. Bei einer institutionellen Garantie bietet der Staat Asyl zwar an, aber der einzelne Mensch hat keinen eigenen Anspruch darauf. Ein einfaches Gesetz kann der Bundestag mit einfacher Mehrheit ändern. Für das Grundgesetz braucht es zwei Drittel.</p><p>Außerdem sollen Asylanträge künftig außerhalb Deutschlands gestellt werden.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Familien, die vor politischer Verfolgung fliehen – so wie vielleicht jemand in deiner Klasse oder jemand, der zu dir kommt und sich um dich und deinen Haushalt kümmert –, hätten keinen im Grundgesetz garantierten Anspruch mehr auf Schutz.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 103</span></div>
-    <div class="quote"><p><mark>Umwandlung des individuellen Asylrechts</mark> hin zu einer institutionellen Garantie oder einer einfachgesetzlichen Regelung</p><span class="gap">[…]</span><p>Wir werden uns dafür einsetzen, dass Asylverfahren und Anträge auf subsidiären Schutz zukünftig <mark>außerhalb Deutschlands</mark> gestellt und bearbeitet werden</p></div>
+    <div class="quote"><p>„<mark>Umwandlung des individuellen Asylrechts</mark> hin zu einer institutionellen Garantie oder einer einfachgesetzlichen Regelung“ <span class="qp">S. 103</span></p><p>„Wir werden uns dafür einsetzen, dass Asylverfahren und Anträge auf subsidiären Schutz zukünftig <mark>außerhalb Deutschlands</mark> gestellt und bearbeitet werden“ <span class="qp">S. 103</span></p></div>
     <div class="note"><b>Hintergrund:</b> Das Asylrecht steht seit 1949 im Grundgesetz. Es ist eine Lehre aus der Nazi-Zeit, als viele Menschen aus Deutschland fliehen mussten und von anderen Ländern abgewiesen wurden.<span class="nsrc">Quelle: Bundeszentrale für politische Bildung: Wie ist das Asylrecht entstanden?: www.bpb.de/<wbr>themen/<wbr>migration-integration/<wbr>kurzdossiers/<wbr>224641/<wbr>wie-ist-das-asylrecht-entstanden</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>6</span></div>
 </section>
@@ -231,14 +230,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Kein Geld mehr vom Staat für Rettungsschiffe im Mittelmeer.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Viele Menschen versuchen, in kleinen Booten über das Mittelmeer nach Europa zu kommen. Freiwillige retten mit Schiffen Menschen, die sonst ertrinken würden. Die AfD will die staatliche Förderung dafür sofort stoppen. Gerettete sollen in die „Maghreb-Staaten“ gebracht werden. Das sind Länder in Nordafrika, zum Beispiel Marokko oder Tunesien.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Viele Menschen versuchen, in kleinen Booten über das Mittelmeer nach Europa zu kommen. Freiwillige retten mit Schiffen Menschen, die sonst ertrinken würden. Die AfD will die staatliche Förderung dafür sofort stoppen. Gerettete sollen in die „Maghreb-Staaten“ gebracht werden. Das sind Länder in Nordafrika, zum Beispiel Marokko oder Tunesien.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Für dich ändert sich direkt wenig. Es geht um die Frage, ob Deutschland mithilft, Menschen vor dem Ertrinken zu retten.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 104</span></div>
-    <div class="quote"><p>Wir werden die Förderung für die sogenannte zivile Seenotrettung im Mittelmeer <mark>sofort einstellen</mark> und mit den <mark>Maghreb-Staaten</mark> Abkommen abschließen, welche die <mark>Verbringung von geretteten Migranten</mark> in die betreffenden Staaten sicherstellen</p></div>
+    <div class="quote"><p>„Wir werden die Förderung für die sogenannte zivile Seenotrettung im Mittelmeer <mark>sofort einstellen</mark> und mit den <mark>Maghreb-Staaten</mark> Abkommen abschließen, welche die <mark>Verbringung von geretteten Migranten</mark> in die betreffenden Staaten sicherstellen“ <span class="qp">S. 104</span></p></div>
     <div class="note"><b>Hintergrund:</b> Laut der UN-Organisation für Migration (IOM) sind seit 2014 mehr als 30.000 Menschen im Mittelmeer gestorben oder verschwunden.<span class="nsrc">Quelle: IOM, Missing Migrants Project: Mittelmeer: missingmigrants.iom.int/<wbr>region/<wbr>mediterranean</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>7</span></div>
 </section>
@@ -249,14 +248,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Asyl abgelehnt, aber in der Ausbildung? Dann soll trotzdem abgeschoben werden.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute gilt: Wer als Geflüchtete oder Geflüchteter kein Asyl bekommt, aber eine Ausbildung macht oder fest arbeitet, wird oft nicht abgeschoben. Die AfD will diese Regeln abschaffen. Menschen im Asylverfahren und abgelehnte Asylbewerber sollen außerdem keine normale Arbeit mehr annehmen dürfen – nur Pflicht-Arbeit für die Allgemeinheit.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Heute gilt: Wer als Geflüchtete oder Geflüchteter kein Asyl bekommt, aber eine Ausbildung macht oder fest arbeitet, wird oft nicht abgeschoben. Die AfD will diese Regeln abschaffen. Menschen im Asylverfahren und abgelehnte Asylbewerber sollen außerdem keine normale Arbeit mehr annehmen dürfen – nur Pflicht-Arbeit für die Allgemeinheit.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Ein junger Mann ohne Bleiberecht, der beim Bäcker um die Ecke lernt, oder eine Auszubildende in der Autowerkstatt, deren Asylantrag abgelehnt wurde, könnten mitten in der Ausbildung abgeschoben werden. Dem Betrieb fehlt dann jemand – und Fachkräfte fehlen ohnehin.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 104, 107</span></div>
-    <div class="quote"><p>Abschaffung aller Bleiberechtsregelungen für ausreisepflichtige Personen, insbesondere auch der <mark>Ausbildungs- und Beschäftigungsduldung</mark> und des Chancenaufenthaltsrechts</p><span class="gap">[…]</span><p><mark>Keine Arbeitserlaubnis</mark> außerhalb verpflichtender gemeinnütziger Arbeitsgelegenheiten mehr für Asylantragsteller und abgelehnte Asylbewerber</p></div>
+    <div class="quote"><p>„Abschaffung aller Bleiberechtsregelungen für ausreisepflichtige Personen, insbesondere auch der <mark>Ausbildungs- und Beschäftigungsduldung</mark> und des Chancenaufenthaltsrechts“ <span class="qp">S. 107</span></p><p>„<mark>Keine Arbeitserlaubnis</mark> außerhalb verpflichtender gemeinnütziger Arbeitsgelegenheiten mehr für Asylantragsteller und abgelehnte Asylbewerber“ <span class="qp">S. 104</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>8</span></div>
 </section>
@@ -267,14 +266,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Ohne deutschen Pass: Bürgergeld erst nach 10 Jahren Arbeit.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Bürgergeld (seit Juli 2026 heißt es Grundsicherung) ist Geld vom Staat für Menschen, die nicht genug zum Leben haben. Wer keinen deutschen Pass hat, soll es nur bekommen, wenn er vorher 10 Jahre lang gearbeitet hat – und dann höchstens ein Jahr lang.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Bürgergeld (seit Juli 2026 heißt es Grundsicherung) ist Geld vom Staat für Menschen, die nicht genug zum Leben haben. Wer keinen deutschen Pass hat, soll es nur bekommen, wenn er vorher 10 Jahre lang gearbeitet hat – und dann höchstens ein Jahr lang.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Stell dir vor, die Frau deines Sohnes – die Mutter deiner Enkel – hat keinen deutschen Pass, arbeitet 6 Jahre hier, zahlt Steuern und verliert dann den Job. Ist das Arbeitslosengeld aufgebraucht, bekäme sie kein Bürgergeld.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 25</span></div>
-    <div class="quote"><p>eine sozialversicherungspflichtige Erwerbstätigkeit ohne „aufstockende“ Sozialleistungen von <mark>mindestens zehn Jahren</mark> in Deutschland zur Voraussetzung für den Bürgergeld-Bezug ausländischer Staatsangehöriger machen und ihren Bürgergeld-Bezug <mark>auf ein Jahr begrenzen</mark></p></div>
+    <div class="quote"><p>„[…] eine sozialversicherungspflichtige Erwerbstätigkeit ohne „aufstockende“ Sozialleistungen von <mark>mindestens zehn Jahren</mark> in Deutschland zur Voraussetzung für den Bürgergeld-Bezug ausländischer Staatsangehöriger machen und ihren Bürgergeld-Bezug <mark>auf ein Jahr begrenzen</mark> […]“ <span class="qp">S. 25</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>9</span></div>
 </section>
@@ -285,14 +284,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Wer arbeiten kann und 6 Monate Bürgergeld bekommt, soll gemeinnützig arbeiten.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Wer arbeiten könnte, aber nach 6 Monaten immer noch Bürgergeld bekommt, soll „gemeinnützige Arbeit“ machen müssen – also Arbeit für die Allgemeinheit, die man sich nicht aussucht.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Wer arbeiten könnte, aber nach 6 Monaten immer noch Bürgergeld bekommt, soll „gemeinnützige Arbeit“ machen müssen – also Arbeit für die Allgemeinheit, die man sich nicht aussucht.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Rutscht zum Beispiel ein Elternteil von dir nach dem Arbeitslosengeld ins Bürgergeld und findet dort ein halbes Jahr lang keinen neuen Job, müsste er oder sie gemeinnützige Arbeit machen, die das Amt vorgibt – auch wenn er oder sie weiter einen passenden Job sucht.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 25</span></div>
-    <div class="quote"><p>erwerbsfähige Bürgergeldempfänger, die nach 6 Monaten noch immer im Leistungsbezug sind, <mark>zu gemeinnütziger Arbeit heranziehen</mark></p></div>
+    <div class="quote"><p>„[…] erwerbsfähige Bürgergeldempfänger, die nach 6 Monaten noch immer im Leistungsbezug sind, <mark>zu gemeinnütziger Arbeit heranziehen</mark> […]“ <span class="qp">S. 25</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>10</span></div>
 </section>
@@ -303,14 +302,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Raus aus dem Euro, wieder eigenes deutsches Geld.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will, dass Deutschland aus dem Euro austritt und wieder eigenes Geld einführt – vielleicht mit dem Euro daneben. Sie schreibt selbst, dass der Wechsel Belastungen bringen würde.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Die AfD will, dass Deutschland aus dem Euro austritt und wieder eigenes Geld einführt – vielleicht mit dem Euro daneben. Sie schreibt selbst, dass der Wechsel Belastungen bringen würde.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Dein Erspartes, deine Rente, die Preise im Supermarkt, der Urlaub im Ausland: vieles könnte umgestellt werden. Wie viel das neue Geld wert wäre, weiß vorher niemand.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 62</span></div>
-    <div class="quote"><p>Der AfD ist bewusst, dass die Wiedereinführung einer stabilen nationalen Währung <mark>nicht ohne Umstellungsbelastungen</mark> erfolgen kann.</p><span class="gap">[…]</span><p>Deshalb muss Deutschland diese „Transferunion“ aufkündigen und den Irrweg der Dauerrettung durch <mark>Wiedereinführung einer nationalen Währung beenden</mark>, ggf. unter paralleler Beibehaltung des Euro oder einer flexiblen ECU-ähnlichen Verrechnungseinheit.</p></div>
+    <div class="quote"><p>„Der AfD ist bewusst, dass die Wiedereinführung einer stabilen nationalen Währung <mark>nicht ohne Umstellungsbelastungen</mark> erfolgen kann.“ <span class="qp">S. 62</span></p><p>„Deshalb muss Deutschland diese „Transferunion“ aufkündigen und den Irrweg der Dauerrettung durch <mark>Wiedereinführung einer nationalen Währung beenden</mark>, ggf. unter paralleler Beibehaltung des Euro oder einer flexiblen ECU-ähnlichen Verrechnungseinheit.“ <span class="qp">S. 62</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>11</span></div>
 </section>
@@ -321,14 +320,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Weg mit der Erbschaftsteuer, auch bei Millionen-Erbschaften.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Wenn jemand stirbt und sehr viel Geld, Häuser oder Firmen vererbt, zahlen die Erben heute Steuern. Kinder zahlen aber erst, wenn sie von einem Elternteil mehr als 400.000 € erben. Die AfD will diese Steuer ganz abschaffen. Auch die Vermögensteuer, die seit 1997 nicht mehr erhoben wird, soll endgültig weg.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Wenn jemand stirbt und sehr viel Geld, Häuser oder Firmen vererbt, zahlen die Erben heute Steuern. Kinder zahlen aber erst, wenn sie von einem Elternteil mehr als 400.000 € erben. Die AfD will diese Steuer ganz abschaffen. Auch die Vermögensteuer, die seit 1997 nicht mehr erhoben wird, soll endgültig weg.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Die Abschaffung hilft vor allem sehr reichen Familien. Den Bundesländern würden Milliarden fehlen – und die bezahlen zum Beispiel die Polizei, Lehrerinnen und Lehrer und die Hochschulen.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 60</span></div>
-    <div class="quote"><p>Die AfD will die derzeit zur Erhebung ausgesetzte Vermögensteuer sowie die <mark>Erbschaftssteuer abschaffen</mark>.</p></div>
-    
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="quote"><p>„Die AfD will die derzeit zur Erhebung ausgesetzte Vermögensteuer sowie die <mark>Erbschaftssteuer abschaffen</mark>.“ <span class="qp">S. 60</span></p></div>
+    <div class="note"><b>Hintergrund:</b> 2025 wurden in Deutschland 21,4 Milliarden Euro Erbschaft- und Schenkungsteuer festgesetzt. Diese Steuer steht den Bundesländern zu.<span class="nsrc">Quelle: Statistisches Bundesamt, Pressemitteilung 306/2026: www.destatis.de/<wbr>DE/<wbr>Presse/<wbr>Pressemitteilungen/<wbr>2026/<wbr>08/<wbr>PD26_306_736.html</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>12</span></div>
 </section>
@@ -339,14 +338,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Die AfD will keine Mietpreisbremse.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>In vielen Städten sind Wohnungen sehr teuer. Die Mietpreisbremse sorgt dafür, dass Vermieter bei einer neuen Vermietung nicht beliebig viel verlangen dürfen. Die AfD lehnt sie ab. Statt neue Sozialwohnungen zu bauen, will sie lieber mehr Wohngeld zahlen.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>In vielen Städten sind Wohnungen sehr teuer. Die Mietpreisbremse sorgt dafür, dass Vermieter bei einer neuen Vermietung nicht beliebig viel verlangen dürfen. Die AfD lehnt sie ab. Statt neue Sozialwohnungen zu bauen, will sie lieber mehr Wohngeld zahlen.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Sucht zum Beispiel dein Enkel seine erste eigene Wohnung oder willst du selbst in eine kleinere ziehen, könnte die Miete höher sein – weil die Preisgrenze für neue Mietverträge in teuren Städten wegfällt.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 37, 38</span></div>
-    <div class="quote"><p>Der bisherige <mark>soziale Wohnungsbau ist gescheitert</mark>, er kann nur einen Bruchteil der Berechtigten erreichen.</p><span class="gap">[…]</span><p>Die AfD steht für ein ausgewogenes Mietrecht und lehnt staatliche Überregulierungen sowie Investitionshemmnisse wie die <mark>Mietpreisbremse</mark> oder den Mietendeckel ab.</p></div>
+    <div class="quote"><p>„Der bisherige <mark>soziale Wohnungsbau ist gescheitert</mark>, er kann nur einen Bruchteil der Berechtigten erreichen.“ <span class="qp">S. 37</span></p><p>„Die AfD steht für ein ausgewogenes Mietrecht und lehnt staatliche Überregulierungen sowie Investitionshemmnisse wie die <mark>Mietpreisbremse</mark> oder den Mietendeckel ab.“ <span class="qp">S. 38</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>13</span></div>
 </section>
@@ -357,14 +356,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>100 Euro im Monat fürs Baby, aber nur mit deutschem Pass.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will für jedes neugeborene Kind ein Sparkonto für die Rente anlegen. Der Staat zahlt bis zum 18. Geburtstag jeden Monat 100 Euro ein. Das gilt aber nur für Kinder mit deutschem Pass. An das Geld kommt man erst mit 65.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Die AfD will für jedes neugeborene Kind ein Sparkonto für die Rente anlegen. Der Staat zahlt bis zum 18. Geburtstag jeden Monat 100 Euro ein. Das gilt aber nur für Kinder mit deutschem Pass. An das Geld kommt man erst mit 65.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Für dich gilt das nicht mehr – nur für Neugeborene. Aber: Zwei Babys, die am selben Tag im selben Krankenhaus geboren werden, würden unterschiedlich behandelt. Eins bekommt über 21.000 Euro angespart, das andere nichts – nur wegen des Passes.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 19</span></div>
-    <div class="quote"><p>Für jedes neugeborene Kind <mark>mit deutscher Staatsangehörigkeit</mark> und dauerhaftem Aufenthalt in Deutschland wird ein individuelles Altersvorsorge-Depot eingerichtet. Bis zum vollendeten 18. Lebensjahr sollen <mark>monatlich 100 Euro</mark> aus Steuermitteln in einen ETF-Sparplan oder Aktienfonds-Sparplan eingezahlt werden.</p><span class="gap">[…]</span><p>Die Auszahlung erfolgt ab dem 65. Lebensjahr über einen Auszahlplan, wobei bis dahin eine Verwendung des Kapitals ausgeschlossen ist.</p></div>
+    <div class="quote"><p>„Für jedes neugeborene Kind <mark>mit deutscher Staatsangehörigkeit</mark> und dauerhaftem Aufenthalt in Deutschland wird ein individuelles Altersvorsorge-Depot eingerichtet. Bis zum vollendeten 18. Lebensjahr sollen <mark>monatlich 100 Euro</mark> aus Steuermitteln in einen ETF-Sparplan oder Aktienfonds-Sparplan eingezahlt werden.“ <span class="qp">S. 19</span></p><p>„Die Auszahlung erfolgt ab dem 65. Lebensjahr über einen Auszahlplan, wobei bis dahin eine Verwendung des Kapitals ausgeschlossen ist.“ <span class="qp">S. 19</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>14</span></div>
 </section>
@@ -375,14 +374,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Wie viel Einfluss hat der Mensch auf den Klimawandel? Für die AfD ist das ungeklärt.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Der Weltklimarat sagt: Der Mensch erwärmt die Erde, vor allem durch die Nutzung von Kohle, Öl und Gas. Die AfD hält die Frage, wie groß der Anteil des Menschen am Klimawandel ist, für wissenschaftlich ungeklärt.</p><p>Sie lehnt politische Maßnahmen ab, die sie als angeblichen Klimaschutz bezeichnet, und will aus dem Pariser Klimaabkommen aussteigen. Darin haben sich viele Länder darauf geeinigt, die Erderwärmung zu begrenzen.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Der Weltklimarat sagt: Der Mensch erwärmt die Erde, vor allem durch die Nutzung von Kohle, Öl und Gas. Die AfD hält die Frage, wie groß der Anteil des Menschen am Klimawandel ist, für wissenschaftlich ungeklärt.</p><p>Sie lehnt politische Maßnahmen ab, die sie als angeblichen Klimaschutz bezeichnet, und will aus dem Pariser Klimaabkommen aussteigen. Darin haben sich viele Länder darauf geeinigt, die Erderwärmung zu begrenzen.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Hitzesommer, Dürren und Überschwemmungen treffen schon heute viele Menschen. Ältere Menschen leiden besonders unter großer Hitze.</p><p>Wenn Deutschland Maßnahmen zum Klimaschutz zurücknimmt, könnte es schwieriger werden, den Ausstoß von klimaschädlichen Gasen zu senken und die Erderwärmung zu bremsen.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 77, 79</span></div>
-    <div class="quote"><p>Die Frage nach dem Anteil des Menschen an diesem ist <mark>wissenschaftlich ungeklärt</mark>.</p><span class="gap">[…]</span><p>Die AfD lehnt daher jede Politik und jede Steuer ab, die sich auf angeblichen Klimaschutz beruft, denn <mark>das Klima kann der Mensch nicht schützen</mark>. Wir wollen zudem <mark>aus dem Pariser Klimaabkommen aussteigen</mark>.</p></div>
+    <div class="quote"><p>„Die Frage nach dem Anteil des Menschen an diesem ist <mark>wissenschaftlich ungeklärt</mark>.“ <span class="qp">S. 77</span></p><p>„Die AfD lehnt […] jede Politik und jede Steuer ab, die sich auf angeblichen Klimaschutz beruft, denn <mark>das Klima kann der Mensch nicht schützen</mark>. Wir wollen zudem <mark>aus dem Pariser Klimaabkommen aussteigen</mark>.“ <span class="qp">S. 79</span></p></div>
     <div class="note"><b>Hintergrund:</b> Der Weltklimarat IPCC stellte 2021 fest, dass der menschliche Einfluss die Atmosphäre, die Meere und das Land eindeutig erwärmt hat.<span class="nsrc">Quelle: IPCC, Sechster Sachstandsbericht 2021, Zusammenfassung: www.ipcc.ch/<wbr>report/<wbr>ar6/<wbr>wg1/<wbr>chapter/<wbr>summary-for-policymakers</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>15</span></div>
 </section>
@@ -393,14 +392,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Mehr Kohle, wieder Atomkraft, wieder Gas aus Russland.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Kohlekraftwerke sollen weiterlaufen, es sollen sogar mehr werden. Alte Atomkraftwerke sollen wieder angeschaltet werden. Die Gasleitung Nord Stream aus Russland soll wieder benutzt werden. Neue Windräder und Solarfelder auf Feldern und in Wäldern sollen sofort gestoppt werden.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Kohlekraftwerke sollen weiterlaufen, es sollen sogar mehr werden. Alte Atomkraftwerke sollen wieder angeschaltet werden. Die Gasleitung Nord Stream aus Russland soll wieder benutzt werden. Neue Windräder und Solarfelder auf Feldern und in Wäldern sollen sofort gestoppt werden.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Mehr Kohle bedeutet mehr CO₂ und schmutzigere Luft – schlecht vor allem für Menschen mit Asthma, Herz- oder Lungenkrankheiten. Und Deutschland könnte wieder abhängig werden von Gas aus Russland – dem Land, das die Ukraine angegriffen hat.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 39, 41</span></div>
-    <div class="quote"><p>Die verbliebene und noch intakte Leitung von <mark>Nord Stream 2</mark> (Strang B) soll so schnell wie möglich in Betrieb genommen werden.</p><span class="gap">[…]</span><p>Den geplanten Ausstieg aus der Braunkohleverstromung wird es mit der AfD nicht geben. Neben dem kurzfristig notwendigen <mark>Ausbau von Kohlekraftwerken</mark> planen wir den <mark>Wiedereinstieg in die Kernenergie</mark>.</p><span class="gap">[…]</span><p>Wir werden die großflächigen Naturzerstörungen durch Windkraft- und Photovoltaikanlagen in Wäldern, Feldern und auf Ackerflächen <mark>sofort beenden</mark>.</p></div>
+    <div class="quote"><p>„Die verbliebene und noch intakte Leitung von <mark>Nord Stream 2</mark> (Strang B) soll so schnell wie möglich in Betrieb genommen werden.“ <span class="qp">S. 41</span></p><p>„Den geplanten Ausstieg aus der Braunkohleverstromung wird es mit der AfD nicht geben. Neben dem kurzfristig notwendigen <mark>Ausbau von Kohlekraftwerken</mark> planen wir den <mark>Wiedereinstieg in die Kernenergie</mark>.“ <span class="qp">S. 41</span></p><p>„Wir werden die großflächigen Naturzerstörungen durch Windkraft- und Photovoltaikanlagen in Wäldern, Feldern und auf Ackerflächen <mark>sofort beenden</mark>.“ <span class="qp">S. 39</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>16</span></div>
 </section>
@@ -411,14 +410,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Windkraft: kein weiterer Ausbau.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Windräder und Solaranlagen machen Strom ohne Abgase, die das Klima aufheizen. Die AfD will keine neuen Windräder mehr bauen. Sie schreibt, Windkraft schade Tieren mehr als jede andere Energie. Auch Solaranlagen auf Feldern lehnt sie ab.</p></div>
-    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Der Strom käme dann mehr aus Kohle und Gas. Das heizt das Klima weiter auf – mit Folgen, die du in deinem Leben noch spüren wirst: mehr Hitze, Dürre und Unwetter.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Windräder und Solaranlagen machen Strom ohne Abgase, die das Klima aufheizen. Die AfD will keine neuen Windräder mehr bauen. Sie schreibt, Windkraft schade Tieren mehr als jede andere Energie. Auch Solaranlagen auf Feldern lehnt sie ab.</p></div>
+    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Der Strom könnte dann länger aus Kohle und Gas kommen. Das würde das Klima weiter aufheizen – und Hitze, Dürre und Unwetter könnten zunehmen. Die AfD will allerdings auch wieder Atomkraftwerke nutzen.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 80</span></div>
-    <div class="quote"><p>Keine andere Energieform fordert einen solch hohen <mark>Blutzoll</mark> in der Tierwelt wie die Windkraftindustrie.</p><span class="gap">[…]</span><p>Deshalb <mark>lehnen wir den weiteren Ausbau der Windenergie ab</mark>.</p></div>
+    <div class="quote"><p>„Keine andere Energieform fordert einen solch hohen <mark>Blutzoll</mark> in der Tierwelt wie die Windkraftindustrie.“ <span class="qp">S. 80</span></p><p>„Deshalb <mark>lehnen wir den weiteren Ausbau der Windenergie ab</mark>.“ <span class="qp">S. 80</span></p></div>
     <div class="note"><b>Hintergrund:</b> Laut Naturschutzbund NABU sterben in Deutschland an Glasscheiben geschätzt bis zu 100 Millionen Vögel pro Jahr – an Windrädern sind es nach Schätzungen rund 100.000.<span class="nsrc">Quelle: NABU: Glasscheiben: www.nabu.de/<wbr>natur-und-artenwissen/<wbr>voegel/<wbr>gefahren-fuer-voegel/<wbr>glas-wird-zur-toedlichen-vogelfalle · NABU: Windenergieanlagen: www.nabu.de/<wbr>natur-und-artenwissen/<wbr>voegel/<wbr>gefahren-fuer-voegel/<wbr>100000-tote-voegel-durch-windraeder</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>17</span></div>
 </section>
@@ -429,14 +428,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Die Wirtschafts-Strafen gegen Russland sollen sofort enden.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Weil Russland 2022 die Ukraine überfallen hat, haben Deutschland und die EU Russland bestraft – zum Beispiel mit Handelsverboten. Das nennt man Sanktionen. Die AfD will sie sofort aufheben. Sie nennt Russland einen „zuverlässigen Lieferanten“ günstiger Energie.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Weil Russland 2022 die Ukraine überfallen hat, haben Deutschland und die EU Russland bestraft – zum Beispiel mit Handelsverboten. Das nennt man Sanktionen. Die AfD will sie sofort aufheben. Sie schreibt, Russland sei „über Jahrzehnte ein zuverlässiger Lieferant“ gewesen und habe für bezahlbare Energie gesorgt.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Für Russland hätte der Angriffskrieg dann weniger Folgen. Deutschland würde dabei gegen die gemeinsame Linie seiner Partner in Europa handeln.</p></div>
   </div>
   <div class="back">
-    <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 92</span></div>
-    <div class="quote"><p>Zur Wiederherstellung des ungestörten Handels mit Russland gehören die <mark>sofortige Aufhebung der Wirtschaftssanktionen gegen Russland</mark> sowie die Instandsetzung der Nord Stream-Leitungen.</p></div>
+    <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 91, 92</span></div>
+    <div class="quote"><p>„Zur Wiederherstellung des ungestörten Handels mit Russland gehören die <mark>sofortige Aufhebung der Wirtschaftssanktionen gegen Russland</mark> sowie die Instandsetzung der Nord Stream-Leitungen.“ <span class="qp">S. 92</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>18</span></div>
 </section>
@@ -447,14 +446,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Die EU, wie wir sie kennen, soll es nicht mehr geben.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will die Europäische Union durch einen neuen, viel lockereren „Bund europäischer Nationen“ ersetzen. Als gemeinsame Aufgaben nennt sie vier Bereiche: einen gemeinsamen Markt, den Schutz der Außengrenzen, Sicherheit und die „Bewahrung der europäischen Kulturen“. Alles andere entscheidet jedes Land wieder allein.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Die AfD will die Europäische Union durch einen neuen, viel lockereren „Bund europäischer Nationen“ ersetzen. Als gemeinsame Aufgaben nennt sie vier Bereiche: einen gemeinsamen Markt, den Schutz der Außengrenzen, Sicherheit und die „Bewahrung der europäischen Kulturen und Identitäten“. Alles andere entscheidet jedes Land wieder allein.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Heute regelt die EU zum Beispiel das Austauschprogramm Erasmus für Schüler, Azubis und Studierende, dass Handy-Roaming im EU-Urlaub nichts extra kostet und viele Regeln zum Verbraucherschutz. Ob es das im neuen „Bund“ noch gäbe, lässt das Programm offen.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 140</span></div>
-    <div class="quote"><p>Daher streben wir einen <mark>„Bund europäischer Nationen“</mark> an, eine neu zu gründende europäische Wirtschafts- und Interessengemeinschaft, in der die Souveränität der Mitgliedstaaten gewahrt ist und nur dort zusammengearbeitet wird, wo echte gemeinsame Interessen bestehen. <mark>Alle anderen Bereiche gehen zurück in die Zuständigkeit der Nationalstaaten.</mark></p></div>
+    <div class="quote"><p>„Daher streben wir einen <mark>„Bund europäischer Nationen“</mark> an, eine neu zu gründende europäische Wirtschafts- und Interessengemeinschaft, in der die Souveränität der Mitgliedstaaten gewahrt ist und nur dort zusammengearbeitet wird, wo echte gemeinsame Interessen bestehen. <mark>Alle anderen Bereiche gehen zurück in die Zuständigkeit der Nationalstaaten.</mark>“ <span class="qp">S. 140</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>19</span></div>
 </section>
@@ -465,14 +464,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Den Verfassungsschutz umbauen, der die AfD selbst beobachtet.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Der Verfassungsschutz ist eine Behörde, die unter anderem untersucht, ob Gruppen oder Parteien unsere demokratische Grundordnung gefährden.</p><p>Die AfD kritisiert die Arbeit dieser Behörde und will sie grundlegend verändern. Bis dahin sollen alle im Parlament vertretenen Fraktionen die Behörde kontrollieren können.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Der Verfassungsschutz ist eine Behörde, die unter anderem untersucht, ob Gruppen oder Parteien unsere demokratische Grundordnung gefährden.</p><p>Die AfD kritisiert die Arbeit dieser Behörde und will sie grundlegend verändern. Bis dahin sollen alle im Parlament vertretenen Fraktionen die Behörde kontrollieren können.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Der Verfassungsschutz soll helfen, Gefahren für unsere Demokratie frühzeitig zu erkennen.</p><p>Je nachdem, wie die von der AfD geforderte Reform umgesetzt würde, könnte diese Aufgabe erschwert werden. Entscheidend wäre, wie unabhängig die Behörde danach arbeiten könnte.</p><p>Das betrifft alle Menschen, die in einer funktionierenden Demokratie leben möchten.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 138</span></div>
-    <div class="quote"><p>Der behördlich organisierte Verfassungsschutz ist <mark>zum Regierungsschutz degeneriert</mark> und wird in seiner jetzigen Form seinen ursprünglichen Aufgaben nicht mehr gerecht. Er ist <mark>grundsätzlich zu reformieren</mark>.</p></div>
+    <div class="quote"><p>„Der behördlich organisierte Verfassungsschutz ist <mark>zum Regierungsschutz degeneriert</mark> und wird in seiner jetzigen Form seinen ursprünglichen Aufgaben nicht mehr gerecht. Er ist <mark>grundsätzlich zu reformieren</mark>.“ <span class="qp">S. 138</span></p></div>
     <div class="note"><b>Hintergrund:</b> Das Oberverwaltungsgericht Münster bestätigte im Mai 2024, dass die AfD als rechtsextremistischer Verdachtsfall beobachtet werden darf. Das Bundesverwaltungsgericht wies die Beschwerden gegen die Nichtzulassung der Revision 2025 zurück.<span class="pb"></span>Eine weitergehende Einstufung der Bundespartei als gesichert rechtsextremistisch wurde durch eine Eilentscheidung des Verwaltungsgerichts Köln im Februar 2026 vorläufig untersagt.<span class="nsrc">Quelle: Legal Tribune Online: OVG Münster, Mai 2024: www.lto.de/<wbr>recht/<wbr>nachrichten/<wbr>n/<wbr>ovg-muenster-5-a1216-22-5-a1217-22-5-a1218-22-afd-verdachtsfall-rechtsextremismus-verfassungsschutz-einstufung-reaktionen · Bundesverwaltungsgericht, Pressemitteilung 54/2025: www.bverwg.de/<wbr>de/<wbr>pm/<wbr>2025/<wbr>54 · Legal Tribune Online: VG Köln, Februar 2026: www.lto.de/<wbr>recht/<wbr>nachrichten/<wbr>n/<wbr>13l110925-vg-koeln-stoppt-hochstufung-afd-als-gesichert-rechtsextrem</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>20</span></div>
 </section>
@@ -483,14 +482,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Volksabstimmungen wie in der Schweiz.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute entscheidet über Bundesgesetze der Bundestag. Die AfD will, dass alle Wahlberechtigten direkt über Gesetze abstimmen können – wie in der Schweiz. Auch über Änderungen am Grundgesetz soll das Volk abstimmen können.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Heute entscheidet über Bundesgesetze der Bundestag. Die AfD will, dass alle Wahlberechtigten direkt über Gesetze abstimmen können – wie in der Schweiz. Auch über Änderungen am Grundgesetz soll das Volk abstimmen können.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Alle Deutschen ab 18 könnten nicht nur wählen, sondern auch direkt über Gesetze abstimmen – und Gesetze des Bundestags wieder kippen. Als „Lehre“ nennt die AfD dabei die Wiedervereinigung, das Nein zur EU-Verfassung in Frankreich und den Niederlanden – und den Brexit, nach dem Großbritannien die EU verlassen hat.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 130</span></div>
-    <div class="quote"><p>Wir fordern Volksentscheide <mark>nach Schweizer Vorbild</mark> auch für Deutschland.</p><span class="gap">[…]</span><p>Das ist die Lehre aus der Wiedervereinigung, aus der Ablehnung des „EU-Verfassungsvertrags“ durch das französische und das niederländische Volk und der Entscheidung der Bürger des Vereinigten Königreichs, <mark>aus der Europäischen Union auszutreten</mark>.</p><span class="gap">[…]</span><p>Ohne Zustimmung des Volkes darf das Grundgesetz nicht geändert und kein bedeutsamer völkerrechtlicher Vertrag geschlossen werden.</p></div>
+    <div class="quote"><p>„Wir fordern Volksentscheide <mark>nach Schweizer Vorbild</mark> auch für Deutschland.“ <span class="qp">S. 130</span></p><p>„Das ist die Lehre aus der Wiedervereinigung, aus der Ablehnung des „EU-Verfassungsvertrags“ durch das französische und das niederländische Volk und der Entscheidung der Bürger des Vereinigten Königreichs, <mark>aus der Europäischen Union auszutreten</mark>.“ <span class="qp">S. 130</span></p><p>„Ohne Zustimmung des Volkes darf das Grundgesetz nicht geändert und kein bedeutsamer völkerrechtlicher Vertrag geschlossen werden.“ <span class="qp">S. 130</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>21</span></div>
 </section>
@@ -501,14 +500,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Schon 12-Jährige sollen vor Gericht bestraft werden können.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute kann man in Deutschland erst ab 14 Jahren für eine Straftat bestraft werden. Die AfD will das auf 12 Jahre senken. Und wer 18 ist, soll sofort wie ein Erwachsener behandelt werden.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Heute kann man in Deutschland erst ab 14 Jahren für eine Straftat bestraft werden. Die AfD will das auf 12 Jahre senken. Und wer 18 ist, soll sofort wie ein Erwachsener behandelt werden.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Ob du selbst 12 bist oder Kinder und Enkel in dem Alter hast: Mit 12 könnte man dann vor ein Jugendgericht kommen. Heute gibt es in diesem Alter stattdessen Hilfe vom Jugendamt.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 118</span></div>
-    <div class="quote"><p><mark>Herabsetzung der Strafmündigkeit auf 12 Jahre</mark></p><span class="gap">[…]</span><p>Anwendbarkeit des Jugendstrafrechts <mark>nur noch auf Jugendliche bis zur Vollendung des 18. Lebensjahrs</mark></p></div>
+    <div class="quote"><p>„<mark>Herabsetzung der Strafmündigkeit auf 12 Jahre</mark>“ <span class="qp">S. 118</span></p><p>„Anwendbarkeit des Jugendstrafrechts <mark>nur noch auf Jugendliche bis zur Vollendung des 18. Lebensjahrs</mark>“ <span class="qp">S. 118</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>22</span></div>
 </section>
@@ -519,14 +518,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Die Wehrpflicht soll zurückkommen.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Bis 2011 mussten junge Männer in Deutschland zur Bundeswehr – oder einen Ersatzdienst machen, zum Beispiel im Krankenhaus. Die AfD will diese Pflicht wieder einführen.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Bis 2011 mussten junge Männer in Deutschland zur Bundeswehr – oder einen Ersatzdienst machen, zum Beispiel im Krankenhaus. Die AfD will diese Pflicht wieder einführen.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Dein Sohn, Enkel oder Neffe – oder du selbst, wenn du ein Junge bist – müsste nach der Schule wahrscheinlich Wehrdienst oder Ersatzdienst leisten. Ob auch Frauen müssten, sagt die AfD nicht ausdrücklich. Sie verweist auf die „aktuelle Gesetzeslage“ – und danach gilt die Wehrpflicht nur für Männer.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 88</span></div>
-    <div class="quote"><p>Daher wollen wir die <mark>Wehrpflicht wieder einsetzen</mark>. Diese beinhaltet gemäß aktueller Gesetzeslage auch den Ersatzdienst.</p></div>
+    <div class="quote"><p>„Daher wollen wir die <mark>Wehrpflicht wieder einsetzen</mark>. Diese beinhaltet gemäß aktueller Gesetzeslage auch den Ersatzdienst.“ <span class="qp">S. 88</span></p></div>
     <div class="note"><b>Hintergrund:</b> Seit Januar 2026 müssen junge Männer mit 18 einen Fragebogen der Bundeswehr ausfüllen. Der Wehrdienst selbst ist bisher freiwillig. Wehrpflicht heißt dagegen: Man muss den Dienst leisten.<span class="nsrc">Quelle: Bundesregierung: Fragen und Antworten zum neuen Wehrdienst: www.bundesregierung.de/<wbr>breg-de/<wbr>service/<wbr>fragen-und-anworten/<wbr>antworten-zum-neuen-wehrdienst-2397476</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>23</span></div>
 </section>
@@ -537,14 +536,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Kinder mit Förderbedarf sollen in der Regel wieder auf Förderschulen.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute lernen viele Kinder mit und ohne Behinderung zusammen in einer Klasse. Das heißt Inklusion. Die AfD will, dass Kinder, die besondere Förderung brauchen, normalerweise wieder auf eine Förderschule gehen.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Heute lernen viele Kinder mit und ohne Behinderung zusammen in einer Klasse. Das heißt Inklusion. Die AfD will, dass Kinder, die besondere Förderung brauchen, normalerweise wieder auf eine Förderschule gehen.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Ein Kind, das zum Beispiel im Rollstuhl sitzt oder Lernschwierigkeiten hat – vielleicht dein Enkel, das Nachbarskind oder jemand aus deiner Klasse –, würde dann wahrscheinlich auf eine eigene Schule gehen, getrennt von den anderen.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 159, 160</span></div>
-    <div class="quote"><p>darf aber Schüler und Lehrer nicht überfordern und die Mitschüler nicht am Lernfortschritt hindern.</p><span class="gap">[…]</span><p>Die Förderschule sollte <mark>wieder zum Regelfall</mark> für Schüler mit sonderpädagogischem Förderbedarf werden.</p></div>
+    <div class="quote"><p>„Eine Inklusion muss mit Augenmaß erfolgen, den Kindern Erfolgserlebnisse ermöglichen, darf aber Schüler und Lehrer nicht überfordern und die Mitschüler nicht am Lernfortschritt hindern.“ <span class="qp">S. 159</span></p><p>„Die Förderschule sollte <mark>wieder zum Regelfall</mark> für Schüler mit sonderpädagogischem Förderbedarf werden.“ <span class="qp">S. 160</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>24</span></div>
 </section>
@@ -555,14 +554,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Keine extra Kinderrechte im Grundgesetz.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Viele wollen die Rechte von Kindern extra ins Grundgesetz schreiben, das wichtigste Gesetz in Deutschland. Die AfD ist dagegen. Sie schreibt sogar von einem „als Kinderrechte-Aufklärung getarnten Ausspielen“ der Kinder gegen ihre Eltern.</p></div>
-    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Es geht um die Rechte von Kindern, zum Beispiel gehört zu werden, wenn etwas über sie entschieden wird. Die AfD sieht darin vor allem „Durchgriffsrechte des Staates“ gegen die Erziehungsrechte der Eltern.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Viele wollen die Rechte von Kindern extra ins Grundgesetz schreiben, das wichtigste Gesetz in Deutschland. Die AfD ist dagegen. Sie begründet das damit, dass Kinder schon alle Grundrechte haben. Außerdem sieht sie darin „Durchgriffsrechte des Staates“ gegen die Erziehungsrechte der Eltern.</p><p>An anderer Stelle schreibt sie, ein „als Kinderrechte-Aufklärung getarntes Ausspielen“ der Kinder gegen ihre Eltern gefährde den Zusammenhalt in Familien.</p></div>
+    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Es geht um die Rechte von Kindern, zum Beispiel gehört zu werden, wenn etwas über sie entschieden wird. Nach dem Willen der AfD würde dafür nichts Neues ins Grundgesetz geschrieben.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 145, 146</span></div>
-    <div class="quote"><p>Durch Trans-Gender-Hype, Frühsexualisierung und ein als Kinderrechte-Aufklärung getarntes <mark>Ausspielen der Jugendlichen und Kinder gegen ihre Eltern</mark> wird der Zusammenhalt in den Familien gefährdet.</p><span class="gap">[…]</span><p>Kinderrechte sollen <mark>nicht ins Grundgesetz aufgenommen</mark> werden, da Kinder bereits Träger aller Grundrechte sind. Letztlich stellen „Kinderrechte“ auch Durchgriffsrechte des Staates gegen die Erziehungsrechte der Eltern dar.</p></div>
+    <div class="quote"><p>„Durch Trans-Gender-Hype, Frühsexualisierung und ein als Kinderrechte-Aufklärung getarntes <mark>Ausspielen der Jugendlichen und Kinder gegen ihre Eltern</mark> wird der Zusammenhalt in den Familien gefährdet.“ <span class="qp">S. 145</span></p><p>„Kinderrechte sollen <mark>nicht ins Grundgesetz aufgenommen</mark> werden, da Kinder bereits Träger aller Grundrechte sind. Letztlich stellen „Kinderrechte“ auch Durchgriffsrechte des Staates gegen die Erziehungsrechte der Eltern dar.“ <span class="qp">S. 146</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>25</span></div>
 </section>
@@ -573,32 +572,32 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Weg mit Frauenquoten und mit Gleichstellungs­beauftragten an Hochschulen.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Damit Frauen im Beruf die gleichen Chancen haben, gibt es Regeln – zum Beispiel, dass in den Chefetagen großer Firmen auch Frauen sitzen müssen. Die AfD nennt solche Quoten „willkürlich“ und will die Gesetze dafür aufheben. An Hochschulen sollen außerdem die Gleichstellungsbeauftragten abgeschafft werden: Das sind die Ansprechpersonen, wenn jemand wegen des Geschlechts benachteiligt wird.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Damit Frauen im Beruf die gleichen Chancen haben, gibt es Regeln – zum Beispiel, dass in den Chefetagen großer Firmen auch Frauen sitzen müssen. Die AfD nennt solche Quoten „willkürlich“ und will die Gesetze dafür aufheben. An Hochschulen sollen außerdem die Gleichstellungsbeauftragten abgeschafft werden: Das sind die Ansprechpersonen, wenn jemand wegen des Geschlechts benachteiligt wird.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Wirst du, deine Tochter oder deine Kollegin im Job als Frau unfair behandelt, gäbe es weniger Regeln, die schützen – und weniger Menschen, deren Aufgabe es ist, zu helfen.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 133, 163</span></div>
-    <div class="quote"><p>Jedoch kann es in einem freiheitlichen Rechtsstaat niemals legitimes Ziel staatlichen Handelns sein, in willkürlich abgegrenzten gesellschaftlichen Teilbereichen eine ebenso willkürlich festgesetzte „<mark>Geschlechterquote</mark>“ zu erzwingen.</p><span class="gap">[…]</span><p>Gesetze, die solches vorschreiben, sind verfassungswidrig und abzulehnen. Die AfD wird sich im Deutschen Bundestag <mark>für ihre Aufhebung einsetzen</mark>.</p><span class="gap">[…]</span><p><mark>Gleichstellungsbeauftragte sind abzuschaffen</mark>.</p></div>
+    <div class="quote"><p>„Jedoch kann es in einem freiheitlichen Rechtsstaat niemals legitimes Ziel staatlichen Handelns sein, in willkürlich abgegrenzten gesellschaftlichen Teilbereichen eine ebenso willkürlich festgesetzte „<mark>Geschlechterquote</mark>“ zu erzwingen.“ <span class="qp">S. 133</span></p><p>„Gesetze, die solches vorschreiben, sind verfassungswidrig und abzulehnen. Die AfD wird sich im Deutschen Bundestag <mark>für ihre Aufhebung einsetzen</mark>.“ <span class="qp">S. 133</span></p><p>„<mark>Gleichstellungsbeauftragte sind abzuschaffen</mark>.“ <span class="qp">S. 163</span></p></div>
     <div class="note"><b>Hintergrund:</b> Im Grundgesetz (Artikel 3) steht: „Der Staat fördert die tatsächliche Durchsetzung der Gleichberechtigung von Frauen und Männern und wirkt auf die Beseitigung bestehender Nachteile hin.“<span class="nsrc">Quelle: Grundgesetz, Artikel 3: www.gesetze-im-internet.de/<wbr>gg/<wbr>art_3.html</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>26</span></div>
 </section>
-<section class="pg card" id="k23" style="--bg:#eaa7d6">
+<section class="pg card long" id="k23" style="--bg:#eaa7d6">
   <div class="panel">
     <div class="ptop"><span class="pill">Frauen</span><span class="num">24 / 40</span></div>
     <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path stroke-width="1.15" d="M14 11.6a2.6 2.6 0 1 0 0 4.8M9.3 13.3h3.4M9.3 14.8h3.4"/></svg>
     <h2>Geld fürs Zuhausebleiben, dann braucht es weniger Kita-Plätze.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will Eltern ein „Betreuungsgehalt“ zahlen, wenn sie ihr Kind bis zum 3. Geburtstag selbst zu Hause betreuen. Ihr Ziel: Eine Familie soll von einem einzigen Gehalt leben können. Die AfD schreibt selbst, dass dann weniger Kita-Plätze gebraucht werden.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Die AfD will Eltern ein „Betreuungsgehalt“ zahlen, wenn sie ihr Kind bis zum 3. Geburtstag selbst zu Hause betreuen. Ihr Ziel: Eine Familie soll von einem einzigen Gehalt leben können. Die AfD schreibt selbst, dass dann weniger Kita-Plätze gebraucht werden.</p><p>An anderer Stelle fordert sie aber auch genügend Kita-Plätze – mit Vorrang für Familien, in denen beide Eltern arbeiten, und für arbeitende Alleinerziehende.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Das klingt erst mal nach mehr Geld. Aber meistens bleiben die Mütter zu Hause. Wer jahrelang nicht im Beruf ist, verdient danach oft weniger und bekommt später weniger Rente – das merken viele Frauen heute im Alter.</p></div>
   </div>
   <div class="back">
-    <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 147, 148, 152</span></div>
-    <div class="quote"><p>Familien sollten idealerweise <mark>von einem Gehalt leben</mark> können und <mark>nicht auf eine Doppelberufstätigkeit angewiesen</mark> sein.</p><span class="gap">[…]</span><p>Das Betreuungsgehalt für Eltern bzw. Großeltern soll etwa dem durchschnittlichen Nettolohn vor Geburt des ersten Kindes entsprechen.</p><span class="gap">[…]</span><p>Der bestehende Fachkräftemangel kann vor allem durch das von uns geforderte Betreuungsgehalt reduziert werden, das die <mark>Nachfrage nach Kita-Plätzen deutlich senken</mark> wird.</p></div>
-    
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 20, 147, 148, 152</span></div>
+    <div class="quote"><p>„Familien sollten idealerweise <mark>von einem Gehalt leben</mark> können und <mark>nicht auf eine Doppelberufstätigkeit angewiesen</mark> sein.“ <span class="qp">S. 147</span></p><p>„Das Betreuungsgehalt für Eltern bzw. Großeltern soll etwa dem durchschnittlichen Nettolohn vor Geburt des ersten Kindes entsprechen.“ <span class="qp">S. 148</span></p><p>„Der bestehende Fachkräftemangel kann vor allem durch das von uns geforderte Betreuungsgehalt reduziert werden, das die <mark>Nachfrage nach Kita-Plätzen deutlich senken</mark> wird.“ <span class="qp">S. 152</span></p></div>
+    <div class="note"><b>Hintergrund:</b> 2025 waren 45,8 Prozent der erwerbstätigen Mütter mit einem Kind unter 3 Jahren in Elternzeit, bei den Vätern waren es 3,0 Prozent.<span class="nsrc">Quelle: Statistisches Bundesamt: Personen in Elternzeit: www.destatis.de/<wbr>DE/<wbr>Themen/<wbr>Arbeit/<wbr>Arbeitsmarkt/<wbr>Qualitaet-Arbeit/<wbr>Dimension-3/<wbr>elternzeit.html</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>27</span></div>
 </section>
@@ -609,14 +608,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Gendern soll in Ämtern verboten werden.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Gendern heißt: so schreiben oder sprechen, dass ausdrücklich alle gemeint sind – zum Beispiel mit Sternchen wie bei „Lehrer*innen“. Die AfD nennt das „ideologische Verrenkungen“. In Behörden und anderen öffentlichen Einrichtungen soll es verboten werden.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Gendern heißt: so schreiben oder sprechen, dass ausdrücklich alle gemeint sind – zum Beispiel mit Sternchen wie bei „Lehrer*innen“. Die AfD nennt das „ideologische Verrenkungen“. In Behörden und anderen öffentlichen Einrichtungen soll es verboten werden.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Wer bei einer Stadt oder einer anderen staatlichen Stelle arbeitet, dürfte in offiziellen Texten nicht gendern – auch wenn er oder sie es will. Das betrifft alle im öffentlichen Dienst, vom Bürgeramt bis zur Schule.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 172</span></div>
-    <div class="quote"><p><mark>Ideologische Verrenkungen</mark> wie die angeblich gendergerechte Sprache haben dagegen in Deutschland nichts verloren; ihr Gebrauch soll in öffentlichen Einrichtungen und staatlichen Stellen zur Wahrung einer ideologiefreien Verständigung <mark>untersagt werden</mark>.</p></div>
+    <div class="quote"><p>„<mark>Ideologische Verrenkungen</mark> wie die angeblich gendergerechte Sprache haben dagegen in Deutschland nichts verloren; ihr Gebrauch soll in öffentlichen Einrichtungen und staatlichen Stellen zur Wahrung einer ideologiefreien Verständigung <mark>untersagt werden</mark>.“ <span class="qp">S. 172</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>28</span></div>
 </section>
@@ -627,14 +626,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>In der Beratung vor einer Abtreibung sollen Ultraschallbilder gezeigt werden.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Wer schwanger ist und überlegt, das Kind nicht zu bekommen, muss vorher zu einer Pflicht-Beratung. Die AfD will, dass dort Ultraschallbilder des Kindes gezeigt werden. Die Beratung soll dem „Schutz des ungeborenen Lebens“ dienen.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Wer schwanger ist und überlegt, das Kind nicht zu bekommen, muss vorher zu einer Pflicht-Beratung. Die AfD will, dass dort Ultraschallbilder des Kindes gezeigt werden. Die Beratung soll dem „Schutz des ungeborenen Lebens“ dienen.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Wird deine Tochter, Enkelin, Freundin – oder du selbst – ungewollt schwanger, würden in der Pflicht-Beratung Ultraschallbilder gezeigt. Das kann zusätzlich Druck machen – obwohl die Beratung laut Gesetz ergebnisoffen sein soll.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 150</span></div>
-    <div class="quote"><p>Während der Schwangerschaftskonfliktberatung sollen den Müttern <mark>Ultraschallaufnahmen des Kindes gezeigt</mark> werden, damit sie sich über den Entwicklungsstand des Kindes im Klaren sind.</p><span class="gap">[…]</span><p>Wir lehnen alle Bestrebungen ab, <mark>Abtreibungen zu einem Menschenrecht zu erklären</mark>.</p></div>
+    <div class="quote"><p>„Während der Schwangerschaftskonfliktberatung sollen den Müttern <mark>Ultraschallaufnahmen des Kindes gezeigt</mark> werden, damit sie sich über den Entwicklungsstand des Kindes im Klaren sind.“ <span class="qp">S. 150</span></p><p>„Wir lehnen alle Bestrebungen ab, <mark>Abtreibungen zu einem Menschenrecht zu erklären</mark>.“ <span class="qp">S. 150</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>29</span></div>
 </section>
@@ -645,32 +644,32 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Vater, Mutter, Kinder: Das Familienbild der AfD.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD stellt die Familie aus Vater, Mutter und Kindern in den Mittelpunkt ihrer Familienpolitik.</p><p>Sie will laut Programm auch Alleinerziehende, Patchworkfamilien, Pflege- und Adoptivfamilien unterstützen. Familien mit zwei Mamas oder zwei Papas werden in diesem Abschnitt nicht ausdrücklich genannt.</p><p>Außerdem sollen Kinder in der Schule etwas über Ehe, Partnerschaft und Familienzusammenhalt lernen.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Die AfD stellt die Familie aus Vater, Mutter und Kindern in den Mittelpunkt ihrer Familienpolitik.</p><p>Sie will laut Programm auch Alleinerziehende, Patchworkfamilien, Pflege- und Adoptivfamilien unterstützen. Familien mit zwei Mamas oder zwei Papas werden in diesem Abschnitt nicht ausdrücklich genannt.</p><p>Außerdem sollen Kinder in der Schule etwas über Ehe, Partnerschaft und Familienzusammenhalt lernen.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Wenn du in einer Familie mit zwei Mamas oder zwei Papas lebst oder solche Familien in deinem Umfeld kennst, findest du diese Familienform im beschriebenen Leitbild der AfD nicht ausdrücklich wieder.</p><p>Ob und wie gleichgeschlechtliche Elternpaare künftig gefördert würden, wird in diesem Abschnitt nicht genauer erklärt.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 144</span></div>
-    <div class="quote"><p>Die Familie, bestehend aus <mark>Vater, Mutter und Kindern</mark>, ist die Keimzelle der Gesellschaft.</p></div>
+    <div class="quote"><p>„Die Familie, bestehend aus <mark>Vater, Mutter und Kindern</mark>, ist die Keimzelle der Gesellschaft.“ <span class="qp">S. 144</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>30</span></div>
 </section>
-<section class="pg card long" id="k27" style="--bg:#a6e0c8">
+<section class="pg card long xlong" id="k27" style="--bg:#a6e0c8">
   <div class="panel">
     <div class="ptop"><span class="pill">Queer</span><span class="num">28 / 40</span></div>
     <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M12 15.6s-3.4-2-3.4-4.3a1.8 1.8 0 0 1 3.4-.9 1.8 1.8 0 0 1 3.4.9c0 2.3-3.4 4.3-3.4 4.3z"/></svg>
     <h2>Gesetze gegen Diskriminierung bei privaten Verträgen? Die AfD lehnt sie ab.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>In Deutschland gibt es das Allgemeine Gleichbehandlungsgesetz, kurz AGG. Es schützt Menschen zum Beispiel bei der Arbeitssuche davor, wegen ihrer Herkunft, ihres Geschlechts, ihrer sexuellen Orientierung oder einer Behinderung benachteiligt zu werden.</p><p>Die AfD lehnt solche Gesetze im privaten Rechtsverkehr ab. Sie findet, dass Menschen grundsätzlich selbst entscheiden dürfen sollen, mit wem sie Verträge abschließen.</p><p>Die Pflicht des Staates, seine Bürger gleichzubehandeln, stellt die AfD in diesem Abschnitt nicht infrage.</p></div>
-    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Stell dir vor, ein Arbeitgeber möchte deine Tochter, deinen schwulen Enkel oder einen Menschen mit Behinderung aus genau diesem Grund nicht einstellen.</p><p>Würden die entsprechenden Schutzregeln abgeschafft, könnte es für diese Menschen schwieriger werden, sich rechtlich gegen eine solche Benachteiligung zu wehren.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>In Deutschland gibt es das Allgemeine Gleichbehandlungsgesetz, kurz AGG. Es schützt Menschen zum Beispiel bei der Arbeitssuche davor, wegen ihrer Herkunft, ihres Geschlechts, ihrer sexuellen Orientierung oder einer Behinderung benachteiligt zu werden.</p><p>Die AfD lehnt solche Gesetze im privaten Rechtsverkehr ab. Sie findet, dass Menschen grundsätzlich selbst entscheiden dürfen sollen, mit wem sie Verträge abschließen.</p><p>Die Pflicht des Staates, seine Bürger gleichzubehandeln, stellt die AfD in diesem Abschnitt nicht infrage.</p></div>
+    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Stell dir vor, ein Arbeitgeber möchte deine Tochter, deinen schwulen Enkel oder einen Menschen mit Behinderung aus genau diesem Grund nicht einstellen.</p><p>Würden die entsprechenden Schutzregeln abgeschafft, könnte es für diese Menschen schwieriger werden, sich rechtlich gegen eine solche Benachteiligung zu wehren.</p><p>Was die Pläne der AfD für queere Menschen bedeuten, steckt aus unserer Sicht in Forderungen wie dieser.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 133</span></div>
-    <div class="quote"><p>Deshalb lehnen wir sog. „<mark>Antidiskriminierungsgesetze</mark>“ ab. Zentraler Grundwert einer freiheitlichen Zivilrechtsordnung ist die Vertragsabschlussfreiheit, also die Freiheit jedes Einzelnen, selbst darüber zu entscheiden, <mark>ob er mit anderen Bürgern in rechtliche Beziehungen treten will oder nicht</mark>.</p></div>
-    <div class="note"><b>Hintergrund:</b> Die Wörter „homosexuell“, „schwul“ oder „lesbisch“ kommen im ganzen Wahlprogramm kein einziges Mal vor. Was die AfD für queere Menschen plant, steckt in anderen Forderungen – wie dieser.<span class="nsrc">Quelle: Eigene Volltextsuche im AfD-Wahlprogramm 2025: www.afd.de/<wbr>wp-content/<wbr>uploads/<wbr>2025/<wbr>02/<wbr>AfD_Bundestagswahlprogramm2025_web.pdf</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="quote"><p>„Deshalb lehnen wir sog. „<mark>Antidiskriminierungsgesetze</mark>“ ab. Zentraler Grundwert einer freiheitlichen Zivilrechtsordnung ist die Vertragsabschlussfreiheit, also die Freiheit jedes Einzelnen, selbst darüber zu entscheiden, <mark>ob er mit anderen Bürgern in rechtliche Beziehungen treten will oder nicht</mark>.“ <span class="qp">S. 133</span></p></div>
+    <div class="note"><b>Hintergrund:</b> Die Wörter „homosexuell“, „schwul“ oder „lesbisch“ kommen im ganzen Wahlprogramm kein einziges Mal vor.<span class="nsrc">Quelle: Eigene Volltextsuche im AfD-Wahlprogramm 2025: www.afd.de/<wbr>wp-content/<wbr>uploads/<wbr>2025/<wbr>02/<wbr>AfD_Bundestagswahlprogramm2025_web.pdf</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>31</span></div>
 </section>
@@ -678,17 +677,17 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
   <div class="panel">
     <div class="ptop"><span class="pill">Queer</span><span class="num">29 / 40</span></div>
     <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11.2C10.3 10 7.8 9.6 4.5 10v9.5c3.3-.4 5.8 0 7.5 1.2 1.7-1.2 4.2-1.6 7.5-1.2V10c-3.3-.4-5.8 0-7.5 1.2zM12 11.2v9.5"/><path d="M12 7.8S8.6 5.9 8.6 3.7a1.8 1.8 0 0 1 3.4-.9 1.8 1.8 0 0 1 3.4.9c0 2.2-3.4 4.1-3.4 4.1z"/></svg>
-    <h2>Lernen über sexuelle Vielfalt? Laut AfD „verunsichert“ das Kinder.</h2>
+    <h2>Die AfD schreibt: „Sexualpädagogik der Vielfalt“ versucht, Kinder zu verunsichern.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>In vielen Schulen lernt man: Manche Jungen lieben Jungen, manche Mädchen lieben Mädchen – und das ist okay. Fachleute nennen das „Sexualpädagogik der Vielfalt“. Die AfD schreibt, sie würde Kinder „verunsichern“ und in ihrer Entwicklung stören. Staatliches Geld für das, was sie „Frühsexualisierung“ und „Genderideologie“ nennt, soll gestrichen werden.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>In vielen Schulen lernt man: Manche Jungen lieben Jungen, manche Mädchen lieben Mädchen – und das ist okay. Fachleute nennen das „Sexualpädagogik der Vielfalt“. Die AfD schreibt, sie versuche, Kinder „in Bezug auf ihre sexuelle Identität zu verunsichern“, und störe sie massiv in ihrer Entwicklung. Staatliches Geld für das, was sie „Frühsexualisierung“ und „Genderideologie“ nennt, soll gestrichen werden.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Ist ein Kind schwul, lesbisch oder sich noch unsicher – vielleicht du selbst, dein Kind oder dein Enkel –, würde es in der Schule wahrscheinlich weniger darüber hören und seltener erfahren, dass das ganz normal ist.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 151, 152</span></div>
-    <div class="quote"><p>Es darf keine Indoktrination von Kindern und Jugendlichen durch Trans-Kult, Frühsexualisierung und Genderideologie geben. <mark>Jede staatliche Förderung dafür muss eingestellt werden</mark>.</p><span class="gap">[…]</span><p>Die „Sexualpädagogik der Vielfalt“ versucht, Kinder in Bezug auf ihre sexuelle Identität <mark>zu verunsichern</mark> und Geschlechterrollen aufzulösen. Sie werden dadurch <mark>massiv in ihrer Entwicklung gestört</mark>.</p></div>
+    <div class="quote"><p>„Es darf keine Indoktrination von Kindern und Jugendlichen durch Trans-Kult, Frühsexualisierung und Genderideologie geben. <mark>Jede staatliche Förderung dafür muss eingestellt werden</mark>.“ <span class="qp">S. 151</span></p><p>„Die „Sexualpädagogik der Vielfalt“ versucht, Kinder in Bezug auf ihre sexuelle Identität <mark>zu verunsichern</mark> und Geschlechterrollen aufzulösen. Sie werden dadurch <mark>massiv in ihrer Entwicklung gestört</mark>.“ <span class="qp">S. 152</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>32</span></div>
 </section>
@@ -699,14 +698,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Geschlecht im Ausweis ändern: Der einfache Weg übers Amt soll weg.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Seit November 2024 können trans, inter und nicht-binäre Menschen ihren Vornamen und ihr Geschlecht im Ausweis beim Standesamt ändern lassen – ohne Gericht und ohne Gutachten. Die AfD will dieses Gesetz „vollumfänglich“ zurücknehmen. Für sie gibt es nur zwei Geschlechter.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Seit November 2024 können trans, inter und nicht-binäre Menschen ihren Vornamen und ihr Geschlecht im Ausweis beim Standesamt ändern lassen – ohne Gericht und ohne Gutachten. Die AfD will dieses Gesetz „vollumfänglich“ zurücknehmen. Für sie gibt es nur zwei Geschlechter.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Bist du trans oder nicht-binär, wäre der einfache Weg zum richtigen Namen im Ausweis wieder weg. Vor dem neuen Gesetz brauchte man dafür ein Gerichtsverfahren und zwei Gutachten. Ob genau das wieder gelten soll, sagt die AfD nicht.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 151</span></div>
-    <div class="quote"><p>Das Selbstbestimmungsgesetz, welches am 01. November 2024 das Transsexuellengesetz von 1980 abgelöst hat, ist <mark>vollumfänglich zurückzunehmen</mark>.</p><span class="gap">[…]</span><p>Die Realität der <mark>Zweigeschlechtlichkeit</mark> muss wieder anerkannt werden, auch wenn das Geschlecht bei einer verschwindend geringen Anzahl von Menschen nicht eindeutig zugeordnet werden kann.</p></div>
+    <div class="quote"><p>„Das Selbstbestimmungsgesetz, welches am 01. November 2024 das Transsexuellengesetz von 1980 abgelöst hat, ist <mark>vollumfänglich zurückzunehmen</mark>.“ <span class="qp">S. 151</span></p><p>„Die Realität der <mark>Zweigeschlechtlichkeit</mark> muss wieder anerkannt werden, auch wenn das Geschlecht bei einer verschwindend geringen Anzahl von Menschen nicht eindeutig zugeordnet werden kann.“ <span class="qp">S. 151</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>33</span></div>
 </section>
@@ -717,14 +716,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Trans-Jugendliche: Geschlechtsangleichende Behandlungen erst ab 18.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Manche Jugendliche merken, dass das Geschlecht, das bei ihrer Geburt eingetragen wurde, nicht zu ihrer eigenen Geschlechtsidentität passt. Diese Menschen können trans sein.</p><p>Die AfD will den Einsatz von Pubertätsblockern zur Geschlechtsangleichung verbieten.</p><p>Medizinische Behandlungen zur Geschlechtsangleichung sollen nach ihren Vorstellungen erst ab dem 18. Geburtstag stattfinden. Vorher sollen psychologische Beratungsgespräche erfolgen.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Manche Jugendliche merken, dass das Geschlecht, das bei ihrer Geburt eingetragen wurde, nicht zu ihrer eigenen Geschlechtsidentität passt. Diese Menschen können trans sein.</p><p>Die AfD will den Einsatz von Pubertätsblockern zur Geschlechtsangleichung verbieten.</p><p>Medizinische Behandlungen zur Geschlechtsangleichung sollen nach ihren Vorstellungen erst ab dem 18. Geburtstag stattfinden. Vorher sollen psychologische Beratungsgespräche erfolgen.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Ist dein Kind, dein Enkelkind oder jemand aus deinem Freundeskreis trans, müsste diese Person bei Umsetzung der Forderung mit medizinischen Behandlungen zur Geschlechtsangleichung bis zur Volljährigkeit warten.</p><p>Das würde auch dann gelten, wenn die behandelnden Ärzte und die Eltern eine frühere Behandlung befürworten.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 30, 150, 151</span></div>
-    <div class="quote"><p>Deshalb werden wir <mark>Pubertätsblocker</mark> und nicht medizinisch indizierte Eingriffe zur Änderung des Geschlechts <mark>verbieten</mark>.</p><span class="gap">[…]</span><p>Kinder und Jugendliche werden durch einen <mark>Trans-Kult</mark> in Kita, Schule, Medien, im Internet und durch Gleichaltrige manipuliert.</p><span class="gap">[…]</span><p>Die Behandlung hinsichtlich einer Geschlechtsumwandlung darf nur unter strenger ärztlicher Betreuung und <mark>erst ab Volljährigkeit</mark> stattfinden.</p></div>
+    <div class="quote"><p>„Deshalb werden wir <mark>Pubertätsblocker</mark> und nicht medizinisch indizierte Eingriffe zur Änderung des Geschlechts <mark>verbieten</mark>.“ <span class="qp">S. 30</span></p><p>„Kinder und Jugendliche werden durch einen <mark>Trans-Kult</mark> in Kita, Schule, Medien, im Internet und durch Gleichaltrige manipuliert.“ <span class="qp">S. 150</span></p><p>„Die Behandlung hinsichtlich einer Geschlechtsumwandlung darf nur unter strenger ärztlicher Betreuung und <mark>erst ab Volljährigkeit</mark> stattfinden.“ <span class="qp">S. 151</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>34</span></div>
 </section>
@@ -735,14 +734,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Kein Kopftuch mehr in der Schule.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will verbieten, in Schulen und anderen öffentlichen Gebäuden ein Kopftuch zu tragen. Burka und Niqab (Gesichtsschleier) sollen überall in der Öffentlichkeit verboten werden.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Die AfD will verbieten, in Schulen und anderen öffentlichen Gebäuden ein Kopftuch zu tragen. Burka und Niqab (Gesichtsschleier) sollen überall in der Öffentlichkeit verboten werden.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Trägt deine Mitschülerin, deine Tochter oder die Lehrerin deiner Enkel ein Kopftuch, dürfte sie das in der Schule nicht mehr. Das Programm unterscheidet nicht zwischen Lehrerinnen und Schülerinnen.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 125</span></div>
-    <div class="quote"><p>Wir fordern ein <mark>Kopftuchverbot</mark> in öffentlichen Einrichtungen und <mark>insbesondere in Schulen</mark> nach dem Vorbild anderer europäischer Länder.</p></div>
+    <div class="quote"><p>„Wir fordern ein <mark>Kopftuchverbot</mark> in öffentlichen Einrichtungen und <mark>insbesondere in Schulen</mark> nach dem Vorbild anderer europäischer Länder.“ <span class="qp">S. 125</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>35</span></div>
 </section>
@@ -753,14 +752,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Keine neuen Minarette, kein Gebetsruf.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Ein Minarett ist der Turm einer Moschee. Der Muezzinruf ist der Gebetsruf – so ähnlich wie bei Kirchen die Glocken. Die AfD will den Bau von Minaretten und den Gebetsruf verbieten. Ihre Überschrift dazu: Sie will sich der „weiteren Ausbreitung des Islam“ entgegenstellen.</p></div>
-    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Für Musliminnen und Muslime – vielleicht deine Nachbarn, Kollegen oder Freundinnen – würden strengere Regeln gelten als für Christen. Im Grundgesetz steht aber: Jede Religion darf frei ausgeübt werden.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Ein Minarett ist der Turm einer Moschee. Der Muezzinruf ist der Gebetsruf – so ähnlich wie bei Kirchen die Glocken. Die AfD will den Bau von Minaretten und den Gebetsruf verbieten. Ihre Überschrift dazu: Sie will sich der „weiteren Ausbreitung des Islam“ entgegenstellen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Für Musliminnen und Muslime – vielleicht deine Nachbarn, Kollegen oder Freundinnen – würden strengere Regeln gelten als für Christen. Im Grundgesetz (Artikel 4) steht aber: „Die ungestörte Religionsausübung wird gewährleistet.“</p></div>
   </div>
   <div class="back">
-    <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 5, 124</span></div>
-    <div class="quote"><p>Einer weiteren <mark>Ausbreitung des Islam</mark> treten wir entgegen</p><span class="gap">[…]</span><p>Der Bau von <mark>Minaretten</mark> und der <mark>Muezzinruf</mark> sind <mark>zu untersagen</mark>.</p></div>
+    <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 123, 124</span></div>
+    <div class="quote"><p>„Einer weiteren <mark>Ausbreitung des Islam</mark> treten wir entgegen“ <span class="qp">S. 123</span></p><p>„Der Bau von <mark>Minaretten</mark> und der <mark>Muezzinruf</mark> sind <mark>zu untersagen</mark>.“ <span class="qp">S. 124</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>36</span></div>
 </section>
@@ -771,14 +770,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Kein Islamunterricht in der Schule.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>In vielen Schulen gibt es Religionsunterricht: evangelisch, katholisch – und an manchen Schulen auch islamisch. Die AfD lehnt Islamunterricht ab. Muslimische Kinder sollen außerdem keine Ausnahmen bekommen, zum Beispiel beim Schwimmunterricht.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>In vielen Schulen gibt es Religionsunterricht: evangelisch, katholisch – und an manchen Schulen auch islamisch. Die AfD lehnt Islamunterricht ab. Muslimische Kinder sollen außerdem keine Ausnahmen bekommen, zum Beispiel beim Schwimmunterricht.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Christliche Kinder hätten weiter ihren Religionsunterricht – muslimische Kinder nicht.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 162</span></div>
-    <div class="quote"><p>Muslimischen Schülern dürfen <mark>keine Sonderrechte</mark> aufgrund ihres Glaubens wie z. B. die Befreiung vom Schwimm- und Sportunterricht gewährt werden.</p><span class="gap">[…]</span><p><mark>Den Islamunterricht lehnt die AfD ab</mark>.</p></div>
+    <div class="quote"><p>„Muslimischen Schülern dürfen <mark>keine Sonderrechte</mark> aufgrund ihres Glaubens wie z. B. die Befreiung vom Schwimm- und Sportunterricht gewährt werden.“ <span class="qp">S. 162</span></p><p>„<mark>Den Islamunterricht lehnt die AfD ab</mark>.“ <span class="qp">S. 162</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>37</span></div>
 </section>
@@ -789,14 +788,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Die Masern-Impfpflicht für Kinder soll weg.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Seit 2020 müssen Kinder gegen Masern geimpft sein, bevor sie in die Kita oder Schule gehen. Die AfD will diese Pflicht streichen. Sie ist gegen jede Impfpflicht.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Seit 2020 müssen Kinder gegen Masern geimpft sein, bevor sie in die Kita oder Schule gehen. Die AfD will diese Pflicht streichen. Sie ist gegen jede Impfpflicht.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Masern sind sehr ansteckend. Sind weniger Kinder geimpft, breiten sie sich in Kitas und Schulen leichter aus – gefährlich vor allem für Babys, kranke Menschen und alle, die selbst nicht geimpft werden können.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 32</span></div>
-    <div class="quote"><p>Daher setzen wir uns <mark>gegen jede Form von Impfpflicht</mark> oder Impfnötigung ein.</p><span class="gap">[…]</span><p>Die faktische <mark>Masern-Impfpflicht für Kinder</mark> und Lehrpersonal wollen wir daher streichen.</p></div>
+    <div class="quote"><p>„Daher setzen wir uns <mark>gegen jede Form von Impfpflicht</mark> oder Impfnötigung ein.“ <span class="qp">S. 32</span></p><p>„Die faktische <mark>Masern-Impfpflicht für Kinder</mark> und Lehrpersonal wollen wir daher streichen.“ <span class="qp">S. 32</span></p></div>
     <div class="note"><b>Hintergrund:</b> Masern gehören zu den ansteckendsten Krankheiten überhaupt. Sie können zu schweren Folgen wie Lungen- oder Gehirnentzündung führen.<span class="nsrc">Quelle: Bundesgesundheitsministerium: Fragen und Antworten zu Masern: www.bundesgesundheitsministerium.de/<wbr>service/<wbr>begriffe-von-a-z/<wbr>m/<wbr>masern/<wbr>faq-masern.html</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>38</span></div>
 </section>
@@ -807,14 +806,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Die Freigabe von Cannabis soll wieder weg.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Seit April 2024 dürfen Erwachsene in Deutschland Cannabis besitzen und in kleinen Mengen selbst anbauen. Für Jugendliche unter 18 bleibt es verboten. Die AfD will die Freigabe sofort zurücknehmen – nur als Medizin soll es erlaubt bleiben.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Seit April 2024 dürfen Erwachsene in Deutschland Cannabis besitzen und in kleinen Mengen selbst anbauen. Für Jugendliche unter 18 bleibt es verboten. Die AfD will die Freigabe sofort zurücknehmen – nur als Medizin soll es erlaubt bleiben.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Wer erwachsen ist und kifft, könnte sich wieder strafbar machen – egal ob mit 25 oder mit 70. Unter 18 ist Cannabis sowieso verboten.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 31</span></div>
-    <div class="quote"><p>Die Freigabe des Cannabiskonsums außerhalb bestimmter medizinischer Indikationen halten wir für einen <mark>Fehler, der umgehend korrigiert werden muss</mark>.</p></div>
+    <div class="quote"><p>„Die Freigabe des Cannabiskonsums außerhalb bestimmter medizinischer Indikationen halten wir für einen <mark>Fehler, der umgehend korrigiert werden muss</mark>.“ <span class="qp">S. 31</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>39</span></div>
 </section>
@@ -825,14 +824,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Wenn sich die WHO nicht verändert, will die AfD raus.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Die WHO ist die Weltgesundheitsorganisation der Vereinten Nationen. Sie hilft Ländern dabei, gemeinsam Krankheiten und Seuchen zu bekämpfen.</p><p>Die AfD will, dass die WHO anders finanziert wird. Sie soll ihr Geld hauptsächlich von ihren Mitgliedsländern statt von privaten Geldgebern bekommen.</p><p>Sollte die geforderte Reform nicht möglich sein, will die AfD, dass Deutschland aus der WHO austritt.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Die WHO ist die Weltgesundheitsorganisation der Vereinten Nationen. Sie hilft Ländern dabei, gemeinsam Krankheiten und Seuchen zu bekämpfen.</p><p>Die AfD will, dass die WHO anders finanziert wird. Sie soll ihr Geld hauptsächlich von ihren Mitgliedsländern statt von privaten Geldgebern bekommen.</p><p>Sollte die geforderte Reform nicht möglich sein, will die AfD, dass Deutschland aus der WHO austritt.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Wenn Deutschland tatsächlich austritt, wäre es bei einer nächsten Pandemie nicht mehr Mitglied der Organisation, über die viele Länder bei der Bekämpfung von Krankheiten zusammenarbeiten.</p><p>Wie Deutschland dann mit anderen Ländern zusammenarbeiten würde, erklärt das Wahlprogramm nicht genauer.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 29</span></div>
-    <div class="quote"><p>Sollte diese Reform nicht möglich sein, sprechen wir uns für einen <mark>Austritt Deutschlands aus der WHO</mark> aus.</p></div>
+    <div class="quote"><p>„Sollte diese Reform nicht möglich sein, sprechen wir uns für einen <mark>Austritt Deutschlands aus der WHO</mark> aus.“ <span class="qp">S. 29</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>40</span></div>
 </section>
@@ -843,14 +842,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Kein Rundfunkbeitrag mehr und kleinere Sender bei ARD &amp; ZDF.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will den Rundfunkbeitrag abschaffen. Der öffentlich-rechtliche Rundfunk (ARD, ZDF, Deutschlandfunk) soll grundlegend umgebaut und „verschlankt“ werden. Die AfD schreibt, der Rundfunk nutze seine Macht „gezielt zur Meinungsmache bis hin zur Manipulation“.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Die AfD will den Rundfunkbeitrag abschaffen. Der öffentlich-rechtliche Rundfunk (ARD, ZDF, Deutschlandfunk) soll grundlegend umgebaut und „verschlankt“ werden. Die AfD schreibt, der Rundfunk nutze seine Macht „gezielt zur Meinungsmache bis hin zur Manipulation“.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Dein Haushalt würde rund 18 € im Monat sparen. Aber ob es Sendungen wie den Tatort, die Sendung mit der Maus oder große Sportübertragungen so noch gibt, wäre unsicher. Übrig bleiben soll nur eine „Grundversorgung“.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 36, 174</span></div>
-    <div class="quote"><p>So sind die Grunderwerbsteuer für Selbstnutzer, die Grundsteuer und der <mark>Rundfunkbeitrag (GEZ) aufzuheben</mark></p><span class="gap">[…]</span><p>Der strukturell, personell und finanziell eng mit den etablierten Parteien vernetzte Apparat nutzt diese Macht entgegen den Anforderungen des Medienstaatsvertrags gezielt zur Meinungsmache bis hin zur <mark>Manipulation</mark>.</p><span class="gap">[…]</span><p>Er muss grundlegend reformiert, <mark>verschlankt</mark> und entideologisiert werden.</p></div>
+    <div class="quote"><p>„So sind die Grunderwerbsteuer für Selbstnutzer, die Grundsteuer und der <mark>Rundfunkbeitrag (GEZ) aufzuheben</mark> […]“ <span class="qp">S. 36</span></p><p>„Der strukturell, personell und finanziell eng mit den etablierten Parteien vernetzte Apparat nutzt diese Macht entgegen den Anforderungen des Medienstaatsvertrags gezielt zur Meinungsmache bis hin zur <mark>Manipulation</mark>.“ <span class="qp">S. 174</span></p><p>„Er muss grundlegend reformiert, <mark>verschlankt</mark> und entideologisiert werden.“ <span class="qp">S. 174</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>41</span></div>
 </section>
@@ -861,14 +860,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Kein Staatsgeld für Faktenchecker und weg mit „Zensurvorschriften“ im Netz.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>Plattformen wie TikTok oder Instagram löschen oder kennzeichnen heute Hass-Posts und Falschmeldungen – teils, weil Gesetze es verlangen. Die AfD nennt solche Regeln „Zensur“ und will sie abschaffen. Das Löschen von „Hate Speech“ verstoße gegen die Meinungsfreiheit, soweit es über strafbare Beleidigungen hinausgeht. Faktenprüfer sollen kein Geld vom Staat bekommen.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>Plattformen wie TikTok oder Instagram löschen oder kennzeichnen heute Hass-Posts und Falschmeldungen – teils, weil Gesetze es verlangen. Die AfD nennt solche Regeln „Zensur“ und will sie abschaffen. Das Löschen von „Hate Speech“ verstoße gegen die Meinungsfreiheit, soweit es über strafbare Beleidigungen hinausgeht. Faktenprüfer sollen kein Geld vom Staat bekommen.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>In deinem Feed – und in Nachrichten, die Freunde oder Familie weiterleiten – könnten mehr Hass-Kommentare und Falschmeldungen stehen bleiben. Und es wäre schwerer herauszufinden, was stimmt.</p></div>
   </div>
   <div class="back">
-    <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 131</span></div>
-    <div class="quote"><p>Staatliche Zensurvorschriften und staatlich aufgezwungene Abkommen mit privaten Unternehmen, die Zensurmaßnahmen durchführen, werden wir <mark>umgehend abschaffen</mark>.</p><span class="gap">[…]</span><p>Selbst ernannte „Faktenprüfer“ und Meinungswächter dürfen <mark>keine staatliche Finanzierung</mark> erhalten.</p></div>
+    <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 131, 132</span></div>
+    <div class="quote"><p>„Staatliche Zensurvorschriften und staatlich aufgezwungene Abkommen mit privaten Unternehmen, die Zensurmaßnahmen durchführen, werden wir <mark>umgehend abschaffen</mark>.“ <span class="qp">S. 131</span></p><p>„Selbst ernannte „Faktenprüfer“ und Meinungswächter dürfen <mark>keine staatliche Finanzierung</mark> erhalten.“ <span class="qp">S. 131</span></p></div>
     
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>42</span></div>
 </section>
@@ -879,14 +878,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
     <h2>Die AfD will verändern, woran Deutschland sich erinnert.</h2>
   </div>
   <div class="two">
-    <div class="box simple"><h5>Was will die AfD?</h5><p>In Deutschland wird viel an die Verbrechen der Nazi-Zeit erinnert – in Schulen, an Gedenktagen und durch Denkmäler. Damit solche Verbrechen nicht vergessen werden.</p><p>Die AfD will, dass neben den „Tiefpunkten“ auch stärker an die „Höhepunkte“ der deutschen Geschichte erinnert wird. Sie lehnt Straßenumbenennungen und die Entfernung von Denkmälern ab, wenn sie darin eine politisch motivierte Umdeutung der Geschichte sieht.</p><p>Außerdem ist sie gegen eine pauschale Rückgabe von Sammlungsgegenständen aus der Kolonialzeit.</p></div>
+    <div class="box simple"><h5>Was will die AfD? <span class="tag">In unseren Worten</span></h5><p>In Deutschland wird viel an die Verbrechen der Nazi-Zeit erinnert – in Schulen, an Gedenktagen und durch Denkmäler. Damit solche Verbrechen nicht vergessen werden.</p><p>Die AfD will, dass neben den „Tiefpunkten“ auch stärker an die „Höhepunkte“ der deutschen Geschichte erinnert wird. Sie lehnt Straßenumbenennungen und die Entfernung von Denkmälern ab, wenn sie darin eine politisch motivierte Umdeutung der Geschichte sieht.</p><p>Außerdem ist sie gegen eine pauschale Rückgabe von Sammlungsgegenständen aus der Kolonialzeit.</p></div>
     <div class="box you"><h5>Was heißt das für dich? <span class="tag">Unsere Einschätzung</span></h5><p>Im Geschichtsunterricht, in Museen und an Gedenktagen könnten sich die Schwerpunkte verändern. Die AfD schreibt dazu: „Ein Volk ohne Nationalbewusstsein kann auf die Dauer nicht bestehen.“</p><p>Welche konkreten Änderungen daraus entstehen würden, steht nicht im Detail im Programm.</p></div>
   </div>
   <div class="back">
     <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">S. 171, 172</span></div>
-    <div class="quote"><p>Die deutsche Geschichte ist in ihrer Gänze zu würdigen. Die offizielle Erinnerungskultur darf sich nicht nur auf die <mark>Tiefpunkte</mark> unserer Geschichte konzentrieren, sie muss auch die Höhepunkte im Blick haben. Ein Volk ohne <mark>Nationalbewusstsein</mark> kann auf die Dauer nicht bestehen.</p><span class="gap">[…]</span><p>Wir wenden uns gegen die zunehmend aggressiven Versuche einer ideologisch geprägten, moralisierenden Umdeutung der Geschichte, die sich an der Schleifung von Denkmälern und <mark>Umbenennung von Straßen</mark> festmacht.</p><span class="gap">[…]</span><p>Die AfD wendet sich auch gegen eine <mark>pauschale Rückgabe</mark> von Sammlungsgütern aus kolonialen Kontexten.</p></div>
+    <div class="quote"><p>„Die deutsche Geschichte ist in ihrer Gänze zu würdigen. Die offizielle Erinnerungskultur darf sich nicht nur auf die <mark>Tiefpunkte</mark> unserer Geschichte konzentrieren, sie muss auch die Höhepunkte im Blick haben. Ein Volk ohne <mark>Nationalbewusstsein</mark> kann auf die Dauer nicht bestehen.“ <span class="qp">S. 171</span></p><p>„Wir wenden uns gegen die zunehmend aggressiven Versuche einer ideologisch geprägten, moralisierenden Umdeutung der Geschichte, die sich an der Schleifung von Denkmälern und <mark>Umbenennung von Straßen</mark> festmacht.“ <span class="qp">S. 171</span></p><p>„Die AfD wendet sich auch gegen eine <mark>pauschale Rückgabe</mark> von Sammlungsgütern aus kolonialen Kontexten.“ <span class="qp">S. 172</span></p></div>
     <div class="note"><b>Hintergrund:</b> Der AfD-Politiker Björn Höcke forderte 2017 in einer Rede eine „erinnerungspolitische Wende um 180 Grad“. Seine Aussagen zum Berliner Holocaust-Mahnmal lösten heftige Kritik aus.<span class="nsrc">Quelle: evangelisch.de (epd): Bundesregierung verurteilt Rede von Björn Höcke, 20.01.2017: www.evangelisch.de/<wbr>inhalte/<wbr>141858/<wbr>20-01-2017/<wbr>bundesregierung-verurteilt-rede-von-bjoern-hoecke</span></div>
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025, Markierungen von uns</span></div>
   </div>
   <div class="foot"><a href="https://die-alternative-erklaert.de">die-alternative-erklaert.de</a><span>43</span></div>
 </section>
@@ -894,7 +893,7 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
   <span class="kicker">Über dieses Heft</span>
   <h2 class="big">Woher kommt<br>das alles?</h2>
   <div class="ibox"><h4>Steht das wirklich so drin?</h4><p>Ja. Jedes Zitat ist <b>wörtlich</b> aus dem „Programm der Alternative für Deutschland für die Wahl zum 21. Deutschen Bundestag“. Die AfD hat es am 11. und 12. Januar 2025 in Riesa beschlossen. Bei jedem Zitat steht die Seitenzahl im Original.</p></div>
-  <div class="ibox"><h4>Was ist von uns?</h4><p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Übersetzung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden. Wo das Original gekürzt ist, steht […].</p></div>
+  <div class="ibox"><h4>Was ist von uns?</h4><p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Zusammenfassung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden. Jede zitierte Stelle steht einzeln in Anführungszeichen, mit eigener Seitenzahl. Wo wir eine Stelle gekürzt haben, steht […].</p></div>
   <div class="ibox"><h4>Selbst nachlesen</h4>
     <div class="lnk"><span>Das ganze Wahlprogramm (PDF, afd.de)</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf">www.afd.de/<wbr>wp-content/<wbr>uploads/<wbr>2025/<wbr>02/<wbr>AfD_Bundestagswahlprogramm2025_web.pdf</a></div>
     <div class="lnk"><span>Die AfD erklärt von der Bundeszentrale für politische Bildung</span><a href="https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558919/alternative-fuer-deutschland/">www.bpb.de/<wbr>themen/<wbr>parteien/<wbr>wer-steht-zur-wahl/<wbr>bundestagswahl-2025/<wbr>558919/<wbr>alternative-fuer-deutschland</a></div>
