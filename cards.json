@@ -90,7 +90,7 @@
   "icon": "chefhat",
   "title": "Asyl abgelehnt, aber in der Ausbildung? Dann soll trotzdem abgeschoben werden.",
   "simple": "Heute gilt: Wer als Geflüchtete oder Geflüchteter kein Asyl bekommt, aber eine Ausbildung macht oder fest arbeitet, wird oft nicht abgeschoben. Die AfD will diese Regeln abschaffen. Menschen im Asylverfahren und abgelehnte Asylbewerber sollen außerdem keine normale Arbeit mehr annehmen dürfen – nur Pflicht-Arbeit für die Allgemeinheit.",
-  "you": "Ein junger Mann ohne Bleiberecht, der beim Bäcker um die Ecke lernt, oder eine Auszubildende in der Autowerkstatt, deren Asylantrag abgelehnt wurde, könnten mitten in der Ausbildung abgeschoben werden. Dem Betrieb fehlt dann jemand – und Fachkräfte fehlen ohnehin.",
+  "you": "Ein junger Mann ohne Bleiberecht, der beim Bäcker um die Ecke lernt, oder eine Auszubildende in der Autowerkstatt, deren Asylantrag abgelehnt wurde, könnten mitten in der Ausbildung abgeschoben werden. Dem Betrieb würde dann jemand fehlen.",
   "quote": [
    "Keine Arbeitserlaubnis außerhalb verpflichtender gemeinnütziger Arbeitsgelegenheiten mehr für Asylantragsteller und abgelehnte Asylbewerber",
    "Abschaffung aller Bleiberechtsregelungen für ausreisepflichtige Personen, insbesondere auch der Ausbildungs- und Beschäftigungsduldung und des Chancenaufenthaltsrechts"
@@ -202,7 +202,7 @@
    "Die Frage nach dem Anteil des Menschen an diesem ist wissenschaftlich ungeklärt.",
    "Die AfD lehnt […] jede Politik und jede Steuer ab, die sich auf angeblichen Klimaschutz beruft, denn das Klima kann der Mensch nicht schützen. Wir wollen zudem aus dem Pariser Klimaabkommen aussteigen."
   ],
-  "note": "Der Weltklimarat IPCC stellte 2021 fest, dass der menschliche Einfluss die Atmosphäre, die Meere und das Land eindeutig erwärmt hat.",
+  "note": "Der Weltklimarat IPCC stellte 2021 fest, dass der menschliche Einfluss die Atmosphäre, die Meere und das Land eindeutig erwärmt hat.\n\nLaut Robert Koch-Institut starben 2026 in Deutschland bis zum 9. August geschätzt rund 14.000 Menschen durch Hitze.",
   "marks": [
    "wissenschaftlich ungeklärt",
    "das Klima kann der Mensch nicht schützen",
@@ -212,6 +212,10 @@
    [
     "IPCC, Sechster Sachstandsbericht 2021, Zusammenfassung",
     "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+   ],
+   [
+    "ZDFheute zum RKI-Wochenbericht, 20.08.2026",
+    "https://www.zdfheute.de/panorama/rki-hitzetote-todesfaelle-100.html"
    ]
   ]
  },
@@ -231,6 +235,13 @@
    "Ausbau von Kohlekraftwerken",
    "Wiedereinstieg in die Kernenergie",
    "sofort beenden"
+  ],
+  "note": "Laut einer Studie für das Umweltbundesamt machen Schadstoffe aus Kohlekraftwerken Menschen krank, vor allem an Herz und Kreislauf.",
+  "sources": [
+   [
+    "Umweltbundesamt, Texte 83/2024",
+    "https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/texte_83_2024_untersuchung_krankheitslast_durch_kohlekraftwerke.pdf"
+   ]
   ]
  },
  {
@@ -446,6 +457,10 @@
    [
     "Statistisches Bundesamt: Personen in Elternzeit",
     "https://www.destatis.de/DE/Themen/Arbeit/Arbeitsmarkt/Qualitaet-Arbeit/Dimension-3/elternzeit.html"
+   ],
+   [
+    "DIW Berlin, 18.11.2015",
+    "https://www.diw.de/de/diw_01.c.520075.de/themen_nachrichten/lange_auszeiten_nach_der_geburt_schmaelern_stundenlohn_von_muettern_dauerhaft_kurze_nicht.html"
    ]
   ]
  },
@@ -670,6 +685,13 @@
    "Rundfunkbeitrag (GEZ) aufzuheben",
    "Manipulation",
    "verschlankt"
+  ],
+  "note": "Der Rundfunkbeitrag beträgt 18,36 Euro im Monat pro Wohnung.",
+  "sources": [
+   [
+    "Rundfunkbeitrag, offizielle Seite",
+    "https://www.rundfunkbeitrag.de/"
+   ]
   ]
  },
  {
